@@ -1,1 +1,7 @@
-{ "photos": {} }
+{
+ "photos": {
+  "ezri-konsa": "https://images.fotmob.com/image_resources/playerimages/710159.png",
+  "marc-guehi": "https://images.fotmob.com/image_resources/playerimages/844425.png",
+  "alexander-isak": "https://images.fotmob.com/image_resources/playerimages/690107.png"
+ }
+}

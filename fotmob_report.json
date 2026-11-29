@@ -1,0 +1,41 @@
+{
+ "at": "2026-11-29T18:34:15.526Z",
+ "results": [
+  {
+   "slug": "ezri-konsa",
+   "n": 1,
+   "top": [
+    "{\"text\":\"Ezri Konsa|710159\",\"score\":301054,\"payload\":{\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"710159\",\"newsLanguages\":[],\"isCoach\":false,\"teamId\":9825,\"teamName\":\"Arsenal\"}}"
+   ],
+   "id": "710159",
+   "name": "Ezri Konsa",
+   "bytes": 12732,
+   "status": "ok",
+   "url": "https://images.fotmob.com/image_resources/playerimages/710159.png"
+  },
+  {
+   "slug": "marc-guehi",
+   "n": 1,
+   "top": [
+    "{\"text\":\"Marc Guéhi|844425\",\"score\":301094,\"payload\":{\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"844425\",\"newsLanguages\":[],\"isCoach\":false,\"teamId\":8456,\"teamName\":\"Manchester City\"}}"
+   ],
+   "id": "844425",
+   "name": "Marc Guéhi",
+   "bytes": 12254,
+   "status": "ok",
+   "url": "https://images.fotmob.com/image_resources/playerimages/844425.png"
+  },
+  {
+   "slug": "alexander-isak",
+   "n": 1,
+   "top": [
+    "{\"text\":\"Alexander Isak|690107\",\"score\":301096,\"payload\":{\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"690107\",\"newsLanguages\":[],\"isCoach\":false,\"teamId\":8650,\"teamName\":\"Liverpool\"}}"
+   ],
+   "id": "690107",
+   "name": "Alexander Isak",
+   "bytes": 18050,
+   "status": "ok",
+   "url": "https://images.fotmob.com/image_resources/playerimages/690107.png"
+  }
+ ]
+}
