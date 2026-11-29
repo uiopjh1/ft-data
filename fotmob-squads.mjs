@@ -49,7 +49,7 @@ for (const [name, id0, term, cc] of LEAGUES) {
 }
 console.log('teams', teams.size);
 const prev = fs.existsSync('fotmob_players.json') ? JSON.parse(fs.readFileSync('fotmob_players.json', 'utf8')) : { players: [] };
-const okPrev = new Set((prev.players || []).map((p) => String(p.img).match(/(\d+)\.png/)?.[1]).filter(Boolean));
+const okPrev = new Set((prev.players || []).map((p) => String(p.i)).filter(Boolean));
 const players = [];
 const queue = [...teams.values()];
 const worker = async () => {
@@ -91,9 +91,10 @@ const w2 = async () => {
 };
 await Promise.all(Array.from({ length: 10 }, w2));
 const placeholder = new Set([...hashes].filter(([, n]) => n > 12).map(([h]) => h));
-const out = players.filter((p) => !bad.has(p._id) && !(p._h && placeholder.has(p._h))).map(({ _id, _h, ...p }) => p);
+// صيغة مضغوطة (e الاسم، t النادي، i رقم FotMob) لتقليل الحجم؛ التطبيق يوسّعها إلى نفس صيغة باقي الدوريات
+const out = players.filter((p) => !bad.has(p._id) && !(p._h && placeholder.has(p._h))).map((p) => ({ e: p.en, t: p.teamEn, i: p._id }));
 log.total = out.length; log.bad = bad.size; log.placeholders = placeholder.size;
 if (out.length < 500) { console.log('too few, not writing', JSON.stringify(log)); process.exit(1); }
-fs.writeFileSync('fotmob_players.json', JSON.stringify({ updated: new Date().toISOString(), players: out }));
+fs.writeFileSync('fotmob_players.json', JSON.stringify({ updated: new Date().toISOString(), compact: true, players: out }));
 fs.writeFileSync('fotmob_players_report.json', JSON.stringify(log, null, 1));
 console.log(JSON.stringify(log));
