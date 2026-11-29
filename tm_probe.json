@@ -1,0 +1,22 @@
+{
+ "https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Ezri+Konsa": {
+  "s": 202,
+  "len": 0,
+  "head": ""
+ },
+ "https://tmapi-alpha.transfermarkt.technology/player/340282": {
+  "s": 200,
+  "len": 1124,
+  "head": "{\"success\":true,\"message\":\"OK\",\"data\":{\"id\":\"340282\",\"name\":\"Richmond Duah\",\"firstName\":\"Richmond\",\"lastName\":\"Duah\",\"shortName\":\"R. Duah\",\"artistName\":\"\",\"displayName\":\"\",\"lifeDates\":{\"age\":33,\"dateOfBirth\":null,\"isDateOfBirthUnknown\":false,\"dateOfDeath\":null,\"isDateOfDeathUnknown\":false},\"birthPlaceDetails\":{\"placeOfBirth\":\"Hamburg\",\"countryOfBirthId\":40,\"placeOfBirthAdditionalInfo\":\"\",\"gender\":\"male\"},\"nationalityDetails\":{\"passportName\":\"\",\"nationalities\":{\"nationalityId\":null,\"secondNationa"
+ },
+ "https://tmapi-alpha.transfermarkt.technology/search?query=Konsa": {
+  "s": 404,
+  "len": 102,
+  "head": "{\"success\":false,\"message\":\"No route found for \\u0022GET http:\\/\\/tmapi.ham.tmnet.zone\\/search\\u0022\"}"
+ },
+ "https://www.transfermarkt.com/ceapi/transferHistory/list/340282": {
+  "s": 202,
+  "len": 0,
+  "head": ""
+ }
+}
