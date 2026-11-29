@@ -1,6 +1,14 @@
 {
- "t": "2026-11-29T01:06:44.061224",
+ "t": "2026-11-29T09:14:12.272991",
  "seen": [
+  {
+   "club": "Al Fateh",
+   "type": "sack",
+   "n": 1,
+   "hosts": [
+    "aawsat.com"
+   ]
+  },
   {
    "club": "Chelsea",
    "type": "sack",
@@ -11,18 +19,18 @@
   },
   {
    "club": "Arsenal",
-   "type": "sack",
-   "n": 1,
-   "hosts": [
-    "skysports.com"
-   ]
-  },
-  {
-   "club": "Arsenal",
    "type": "hire",
    "n": 1,
    "hosts": [
     "uk.sports.yahoo.com"
+   ]
+  },
+  {
+   "club": "Arsenal",
+   "type": "sack",
+   "n": 1,
+   "hosts": [
+    "skysports.com"
    ]
   },
   {
@@ -36,9 +44,10 @@
   {
    "club": "1. FC Union Berlin",
    "type": "sack",
-   "n": 1,
+   "n": 2,
    "hosts": [
-    "sports.yahoo.com"
+    "sports.yahoo.com",
+    "goal.com"
    ]
   },
   {
@@ -71,18 +80,18 @@
   },
   {
    "club": "Arsenal",
-   "type": "sack",
-   "n": 1,
-   "hosts": [
-    "skysports.com"
-   ]
-  },
-  {
-   "club": "Arsenal",
    "type": "hire",
    "n": 1,
    "hosts": [
     "uk.sports.yahoo.com"
+   ]
+  },
+  {
+   "club": "Arsenal",
+   "type": "sack",
+   "n": 1,
+   "hosts": [
+    "skysports.com"
    ]
   },
   {
@@ -96,9 +105,10 @@
   {
    "club": "1. FC Union Berlin",
    "type": "sack",
-   "n": 1,
+   "n": 2,
    "hosts": [
-    "sports.yahoo.com"
+    "sports.yahoo.com",
+    "goal.com"
    ]
   },
   {
