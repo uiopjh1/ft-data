@@ -1,7 +1,17 @@
 import fs from 'fs';
-const H = { 'user-agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Version/17.0 Safari/605.1.15', accept: '*/*' };
+const H = { 'user-agent': 'ft-app-probe/1.0 (football app)', accept: 'application/json' };
 const out = {};
-for (const u of ['https://www.transfermarkt.com/schnellsuche/ergebnis/schnellsuche?query=Ezri+Konsa','https://tmapi-alpha.transfermarkt.technology/player/340282','https://tmapi-alpha.transfermarkt.technology/search?query=Konsa','https://www.transfermarkt.com/ceapi/transferHistory/list/340282']) {
-  try { const r = await fetch(u, { headers: H }); const t = await r.text(); out[u] = { s: r.status, len: t.length, head: t.slice(0, 500) }; } catch (e) { out[u] = String(e.message); }
+const names = ['Ezri Konsa', 'Marc Guéhi', 'Alexander Isak', 'Bruno Guimarães'];
+for (const n of names) {
+  try {
+    const q = `SELECT ?p ?tm WHERE { ?p rdfs:label "${n}"@en; wdt:P2446 ?tm; wdt:P106 wd:Q937857 } LIMIT 3`;
+    const r = await fetch('https://query.wikidata.org/sparql?format=json&query=' + encodeURIComponent(q), { headers: H });
+    const j = await r.json();
+    out[n] = { tm: j.results.bindings.map((b) => b.tm.value) };
+    const id = out[n].tm[0];
+    if (id) { const a = await fetch('https://tmapi-alpha.transfermarkt.technology/player/' + id, { headers: H }); const t = await a.text(); out[n].api = t.slice(0, 3000); out[n].len = t.length; 
+      try { const jj = JSON.parse(t); out[n].keys = Object.keys(jj.data); } catch (e) {}
+    }
+  } catch (e) { out[n] = String(e.message); }
 }
-fs.writeFileSync('tm_probe.json', JSON.stringify(out, null, 1)); console.log(JSON.stringify(out, null, 1));
+fs.writeFileSync('tm_probe.json', JSON.stringify(out, null, 1)); console.log(JSON.stringify(out, null, 1).slice(0, 6000));
