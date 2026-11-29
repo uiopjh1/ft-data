@@ -1,0 +1,106 @@
+{
+ "leagues": {
+  "Qatar Stars League": [
+   "Qatar Stars League|535 {\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"535\",\"countryCode\":\"QAT\"}"
+  ],
+  "UAE Pro League": [
+   "Pro League|538 {\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"538\",\"countryCode\":\"UAE\"}"
+  ],
+  "Egyptian Premier League": [],
+  "Botola Pro": [
+   "Botola Pro|530 {\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"530\",\"countryCode\":\"MAR\"}"
+  ],
+  "Ligue 1 Algeria": [
+   "Ligue 1|516 {\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"516\",\"countryCode\":\"ALG\"}"
+  ],
+  "Tunisian Ligue 1": [],
+  "Super Lig": [
+   "Süper Lig|71 {\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"71\",\"countryCode\":\"TUR\"}",
+   "Super Liga|182 {\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"182\",\"countryCode\":\"SRB\"}",
+   "Super Liga Qualification|10583 {\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"10583\",\"countryCode\":\"SRB\"}"
+  ],
+  "Liga Portugal": [
+   "Liga Portugal|61 {\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"61\",\"countryCode\":\"POR\"}",
+   "Liga Portugal 2|185 {\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"185\",\"countryCode\":\"POR\"}",
+   "Liga Portugal Qualification|10215 {\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"10215\",\"countryCode\":\"POR\"}"
+  ],
+  "Belgian Pro League": [
+   "First Division A|40 {\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"40\",\"countryCode\":\"BEL\"}"
+  ],
+  "Scottish Premiership": [],
+  "MLS": [
+   "MLS|130 {\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"130\",\"countryCode\":\"USA\"}",
+   "MLS Next Pro|10282 {\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"10282\",\"countryCode\":\"USA\"}",
+   "MLS All-Star Game|13169 {\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"13169\",\"countryCode\":\"INT\"}"
+  ],
+  "Championship": [
+   "Championship|48 {\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"48\",\"countryCode\":\"ENG\"}",
+   "African Nations Championship|9428 {\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"9428\",\"countryCode\":\"INT\"}",
+   "ASEAN Championship|9265 {\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"9265\",\"countryCode\":\"INT\"}"
+  ],
+  "Liga MX": [
+   "Liga MX|230 {\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"230\",\"countryCode\":\"MEX\"}",
+   "Liga MX Femenil|9906 {\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"9906\",\"countryCode\":\"MEX\"}",
+   "NWSL x Liga MX|10649 {\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"10649\",\"countryCode\":\"INT\"}"
+  ],
+  "Brasileirao": [
+   "Série A|268 {\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"268\",\"countryCode\":\"BRA\"}",
+   "Série B|8814 {\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"8814\",\"countryCode\":\"BRA\"}"
+  ],
+  "Argentine Liga Profesional": [
+   "Liga Profesional|112 {\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"112\",\"countryCode\":\"ARG\"}"
+  ],
+  "J1 League": [
+   "J. League|223 {\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"223\",\"countryCode\":\"JPN\"}",
+   "J. League 2|8974 {\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"8974\",\"countryCode\":\"JPN\"}",
+   "J. League 3|9136 {\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"9136\",\"countryCode\":\"JPN\"}"
+  ],
+  "Iraq Stars League": [
+   "Stars League|524 {\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"524\",\"countryCode\":\"IRQ\"}",
+   "Stars League Relegation Playoff|10310 {\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"10310\",\"countryCode\":\"IRQ\"}"
+  ],
+  "Jordanian Pro League": [],
+  "Kuwait Premier League": [
+   "Premier League|529 {\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"529\",\"countryCode\":\"KUW\"}"
+  ],
+  "Saudi First Division": [
+   "Saudi First Division|10721 {\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"10721\",\"countryCode\":\"KSA\"}"
+  ],
+  "Rwanda Premier League": []
+ },
+ "league": {
+  "s": 200,
+  "len": 377186,
+  "head": "{\"tabs\":[\"overview\",\"table\",\"playoff\",\"fixtures\",\"stats\",\"seasons\"],\"allAvailableSeasons\":[\"2026/2027\",\"2025/2026\",\"2024/2025\",\"2023/2024\",\"2022/2023\",\"2021/2022\"],\"details\":{\"id\":9906,\"type\":\"league\",\"name\":\"Liga MX Femenil\",\"selectedSeason\":\"2026/2027\",\"latestSeason\":\"2026/2027\",\"shortName\":\"Liga MX Femenil\",\"country\":\"MEX\",\"gender\":\"female\",\"nationalTeamId\":5907,\"faqJSONLD\":null,\"breadcrumbJSONLD\":{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://www.fotmob.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\""
+ },
+ "leagueKeys": [
+  "tabs",
+  "allAvailableSeasons",
+  "details",
+  "seostr",
+  "QAData",
+  "table",
+  "transfers",
+  "overview",
+  "stats",
+  "fixtures",
+  "playoff",
+  "seasons"
+ ],
+ "tableKeys": "[{\"data\":{\"composite\":true,\"ccode\":\"MEX\",\"leagueId\":9906,\"pageUrl\":\"/leagues/9906/overview/liga-mx-femenil?season=2026-2027\",\"leagueName\":\"Liga MX Femenil\",\"legend\":[],\"tableFilterTypes\":[\"all\",\"home\",\"away\"],\"tables\":[{\"ccode\":\"MEX\",\"leagueId\":0,\"pageUrl\":\"/leagues/0/overview/group?season=2026-2027\",\"leagueName\":\"Group A\",\"legend\":null,\"table\":{\"all\":[{\"name\":\"Monterrey\",\"shortName\":\"Monterrey\",\"id\":980703,\"pageUrl\":\"/teams/980703/overview/monterrey\",\"deduction\":null,\"ongoing\":null,\"played\":14,\"wins\":12,\"draws\":1,\"losses\":1,\"scoresStr\":\"50-16\",\"goalConDiff\":34,\"pts\":37,\"idx\":1,\"qualColor\":nul",
+ "teamKeys": [
+  "tabs",
+  "allAvailableSeasons",
+  "details",
+  "seostr",
+  "QAData",
+  "table",
+  "transfers",
+  "overview",
+  "stats",
+  "fixtures",
+  "squad",
+  "history"
+ ],
+ "squad": "{\"squad\":[{\"title\":\"coach\",\"members\":[{\"id\":188060,\"height\":178,\"age\":38,\"dateOfBirth\":\"1988-01-18\",\"name\":\"Íñigo Pérez\",\"ccode\":\"ESP\",\"nationalTeamId\":6720,\"cname\":\"Spain\",\"role\":{\"key\":\"coach\",\"fallback\":\"Coach\"},\"excludeFromRanking\":true}]},{\"title\":\"keepers\",\"members\":[{\"id\":1187044,\"name\":\"Luíz Júnior\",\"shirtNumber\":1,\"ccode\":\"BRA\",\"nationalTeamId\":8256,\"cname\":\"Brazil\",\"role\":{\"key\":\"keeper_long\",\"fallback\":\"Keeper\"},\"positionId\":0,\"injury\":null,\"rating\":5.77,\"goals\":0,\"penalties\":0,\"assists\":0,\"rcards\":0,\"ycards\":0,\"excludeFromRanking\":true,\"positionIds\":\"11\",\"positionIdsDesc\":\"GK\",\"height\":192,\"age\":25,\"dateOfBirth\":\"2001-01-14\",\"transferValue\":13789262},{\"id\":1408547,\"name\":\"Rubén Gómez\",\"shirtNumber\":13,\"ccode\":\"ESP\",\"nationalTeamId\":6720,\"cname\":\"Spain\",\"role\":{\"key\":\"keeper_long\",\"fallback\":\"Keeper\"},\"positionId\":0,\"injury\":null,\"rating\":null,\"goals\":0,\"penalties\":0,\"assists\""
+}
