@@ -832,6 +832,14 @@
     "label": "الهبوط",
     "color": "#FF3B3B"
    }
+  ],
+  "bel.1": [
+   {
+    "from": -2,
+    "to": -1,
+    "label": "الهبوط",
+    "color": "#FF3B3B"
+   }
   ]
  },
  "orders": {
