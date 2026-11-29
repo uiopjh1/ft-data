@@ -1,41 +1,18 @@
 {
- "at": "2026-11-29T18:34:15.526Z",
+ "at": "2026-11-29T18:38:55.092Z",
  "results": [
   {
-   "slug": "ezri-konsa",
-   "n": 1,
+   "slug": "bruno-guimaraes",
+   "n": 2,
    "top": [
-    "{\"text\":\"Ezri Konsa|710159\",\"score\":301054,\"payload\":{\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"710159\",\"newsLanguages\":[],\"isCoach\":false,\"teamId\":9825,\"teamName\":\"Arsenal\"}}"
+    "{\"text\":\"Bruno Guimarães|850354\",\"score\":301078,\"payload\":{\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"850354\",\"newsLanguages\":[],\"isCoach\":false,\"teamId\":9825,\"teamName\":\"Arsenal\"}}",
+    "{\"text\":\"Bruno Guimaraes|1416577\",\"score\":300000,\"payload\":{\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"1416577\",\"newsLanguages\":[],\"isCoach\":false,\"teamId\":1530180,\"teamName\":\"AD Marco 09\"}}"
    ],
-   "id": "710159",
-   "name": "Ezri Konsa",
-   "bytes": 12732,
+   "id": "850354",
+   "name": "Bruno Guimarães",
+   "bytes": 11439,
    "status": "ok",
-   "url": "https://images.fotmob.com/image_resources/playerimages/710159.png"
-  },
-  {
-   "slug": "marc-guehi",
-   "n": 1,
-   "top": [
-    "{\"text\":\"Marc Guéhi|844425\",\"score\":301094,\"payload\":{\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"844425\",\"newsLanguages\":[],\"isCoach\":false,\"teamId\":8456,\"teamName\":\"Manchester City\"}}"
-   ],
-   "id": "844425",
-   "name": "Marc Guéhi",
-   "bytes": 12254,
-   "status": "ok",
-   "url": "https://images.fotmob.com/image_resources/playerimages/844425.png"
-  },
-  {
-   "slug": "alexander-isak",
-   "n": 1,
-   "top": [
-    "{\"text\":\"Alexander Isak|690107\",\"score\":301096,\"payload\":{\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"690107\",\"newsLanguages\":[],\"isCoach\":false,\"teamId\":8650,\"teamName\":\"Liverpool\"}}"
-   ],
-   "id": "690107",
-   "name": "Alexander Isak",
-   "bytes": 18050,
-   "status": "ok",
-   "url": "https://images.fotmob.com/image_resources/playerimages/690107.png"
+   "url": "https://images.fotmob.com/image_resources/playerimages/850354.png"
   }
  ]
 }
