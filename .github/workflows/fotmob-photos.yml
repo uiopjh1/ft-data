@@ -1,6 +1,10 @@
 name: fotmob-photos
 on:
   workflow_dispatch:
+    inputs:
+      want:
+        description: 'JSON list optional'
+        required: false
 permissions:
   contents: write
 jobs:
@@ -12,6 +16,8 @@ jobs:
         with:
           node-version: 20
       - run: node fotmob-photos.mjs
+        env:
+          WANT: ${{ github.event.inputs.want }}
       - run: |
           git config user.name "ft-bot"
           git config user.email "ft-bot@users.noreply.github.com"
