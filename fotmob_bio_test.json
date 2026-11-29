@@ -1,0 +1,138 @@
+[
+ {
+  "name": "Faisal Fallatah",
+  "club": "Al-Ahli",
+  "hit": {
+   "id": "2219280",
+   "text": "Faisal Fallatah|2219280",
+   "team": "Al Ahli"
+  },
+  "options": [
+   "Faisal Fallatah|2219280|Al Ahli|2219280"
+  ],
+  "birth": "2006-01-12T00:00:00.000Z",
+  "info": [
+   "Height=176 cm",
+   "Shirt=25",
+   "Age=20",
+   "Country=Saudi Arabia"
+  ]
+ },
+ {
+  "name": "Salman Al-Jadani",
+  "club": "Al-Ahli",
+  "hit": {
+   "id": "1877291",
+   "text": "Salman Al Jadani|1877291",
+   "team": "Al Ahli FC Under 21"
+  },
+  "options": [
+   "Salman Al Jadani|1877291|Al Ahli FC Under 21|1877291"
+  ],
+  "birth": "2004-06-18T00:00:00.000Z",
+  "info": [
+   "Height=186 cm",
+   "Age=22",
+   "Country=Saudi Arabia"
+  ]
+ },
+ {
+  "name": "Osama Al-Dughma",
+  "club": "Al-Ahli",
+  "hit": null,
+  "options": [
+   "Osama Al Daghmah|2487893|Al Ahli|2487893"
+  ]
+ },
+ {
+  "name": "Abdulaziz Al-Qarawi",
+  "club": "Al-Qadsiah",
+  "hit": null,
+  "options": []
+ },
+ {
+  "name": "Anas Al-Ahmadi",
+  "club": "Al-Qadsiah",
+  "hit": {
+   "id": "1794001",
+   "text": "Anas Al-Ahmadi|1794001",
+   "team": "Al Qadsiah"
+  },
+  "options": [
+   "Anas Al-Ahmadi|1794001|Al Qadsiah|1794001"
+  ],
+  "birth": "2005-02-14T00:00:00.000Z",
+  "info": [
+   "Age=21",
+   "Country=Saudi Arabia"
+  ]
+ },
+ {
+  "name": "Elias Abu Bakr Sheikh",
+  "club": "Al-Qadsiah",
+  "hit": null,
+  "options": []
+ },
+ {
+  "name": "Mohammed Al-Sarnokh",
+  "club": "Al-Hilal",
+  "hit": null,
+  "options": [
+   "Mohammed Al Sarnoukh|1879474|Al Hilal|1879474"
+  ]
+ },
+ {
+  "name": "Suhaib Al-Hosawi",
+  "club": "Al-Ittihad",
+  "hit": null,
+  "options": []
+ },
+ {
+  "name": "Desire Bian",
+  "club": "Neom",
+  "hit": null,
+  "options": []
+ },
+ {
+  "name": "Zasili Baika",
+  "club": "Neom",
+  "hit": null,
+  "options": []
+ },
+ {
+  "name": "Ahmed Al-Anazi",
+  "club": "Neom",
+  "hit": {
+   "id": "1946304",
+   "text": "Ahmed Al Anazi|1946304",
+   "team": "Neom SC"
+  },
+  "options": [
+   "Ahmed Al Anazi|2406175|Al Riyadh|2406175",
+   "Ahmed Al Anazi|1946304|Neom SC|1946304"
+  ],
+  "birth": "2004-02-24T00:00:00.000Z",
+  "info": [
+   "Shirt=22",
+   "Age=22",
+   "Country=Saudi Arabia"
+  ]
+ },
+ {
+  "name": "Mohammed Al-Darwish",
+  "club": "Al-Hazem",
+  "hit": {
+   "id": "2135002",
+   "text": "Mohammed Al-Darwish|2135002",
+   "team": "Al Hazem"
+  },
+  "options": [
+   "Mohammed Al-Darwish|2135002|Al Hazem|2135002"
+  ],
+  "birth": "2006-01-20T00:00:00.000Z",
+  "info": [
+   "Age=20",
+   "Country=Saudi Arabia"
+  ]
+ }
+]
