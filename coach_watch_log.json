@@ -1,6 +1,14 @@
 {
- "t": "2026-11-29T09:14:12.272991",
+ "t": "2026-11-29T18:07:37.974364",
  "seen": [
+  {
+   "club": "Al Nassr",
+   "type": "sack",
+   "n": 1,
+   "hosts": [
+    "goal.com"
+   ]
+  },
   {
    "club": "Al Fateh",
    "type": "sack",
@@ -19,18 +27,18 @@
   },
   {
    "club": "Arsenal",
-   "type": "hire",
-   "n": 1,
-   "hosts": [
-    "uk.sports.yahoo.com"
-   ]
-  },
-  {
-   "club": "Arsenal",
    "type": "sack",
    "n": 1,
    "hosts": [
     "skysports.com"
+   ]
+  },
+  {
+   "club": "Arsenal",
+   "type": "hire",
+   "n": 1,
+   "hosts": [
+    "uk.sports.yahoo.com"
    ]
   },
   {
@@ -80,18 +88,18 @@
   },
   {
    "club": "Arsenal",
-   "type": "hire",
-   "n": 1,
-   "hosts": [
-    "uk.sports.yahoo.com"
-   ]
-  },
-  {
-   "club": "Arsenal",
    "type": "sack",
    "n": 1,
    "hosts": [
     "skysports.com"
+   ]
+  },
+  {
+   "club": "Arsenal",
+   "type": "hire",
+   "n": 1,
+   "hosts": [
+    "uk.sports.yahoo.com"
    ]
   },
   {
