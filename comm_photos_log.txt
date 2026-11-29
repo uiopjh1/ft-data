@@ -19,6 +19,8 @@
 عباس هادي {'cands': 0, 'clusters': [], 'ok': False}
 عبد الله الغامدي {'cands': 3, 'clusters': [['eremnews.com']], 'ok': False}
 عبدالعزيز السبر {'cands': 0, 'clusters': [], 'ok': False}
+عبدالله السعدي {'cands': 0, 'clusters': [], 'ok': False}
+عبدالله الشهري {'cands': 0, 'clusters': [], 'ok': False}
 عبدالله المحيسن {'cands': 3, 'clusters': [['alarabiya.net'], ['alriyadh.com']], 'ok': False}
 عصام عبده {'cands': 3, 'clusters': [['ar.m.wikipedia.org']], 'ok': False}
 فهد عريشي {'cands': 0, 'clusters': [], 'ok': False}
@@ -26,7 +28,9 @@
 مؤمن حسن {'cands': 0, 'clusters': [], 'ok': False}
 ماهر المصطفى {'cands': 0, 'clusters': [], 'ok': False}
 مةسى عيد {'cands': 0, 'clusters': [], 'ok': False}
+محمد الخامسي {'cands': 0, 'clusters': [], 'ok': False}
 محمد الشاذلي {'cands': 0, 'clusters': [], 'ok': False}
+محمد الشامسي {'cands': 9, 'clusters': [['emaratalyoum.com'], ['emaratalyoum.com'], ['albayan.ae'], ['emaratalyoum.com']], 'ok': False}
 محمد الكواليني {'cands': 0, 'clusters': [], 'ok': False}
 محمد اليعقوبي {'cands': 0, 'clusters': [], 'ok': False}
 محمد مصباح {'cands': 0, 'clusters': [], 'ok': False}
@@ -36,6 +40,7 @@
 منتصر الأزهري {'cands': 0, 'clusters': [], 'ok': False}
 منير العتيبي {'cands': 0, 'clusters': [], 'ok': False}
 موسى عيد {'cands': 0, 'clusters': [], 'ok': False}
+نور الدين آيت علي {'cands': 0, 'clusters': [], 'ok': False}
 نوفل باشي {'cands': 0, 'clusters': [], 'ok': False}
 هامر الخوذيري {'cands': 0, 'clusters': [], 'ok': False}
 يزن اللبابنة {'cands': 0, 'clusters': [], 'ok': False}

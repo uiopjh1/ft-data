@@ -116,6 +116,16 @@
   "clusters": [],
   "ok": false
  },
+ "عبدالله السعدي": {
+  "cands": 0,
+  "clusters": [],
+  "ok": false
+ },
+ "عبدالله الشهري": {
+  "cands": 0,
+  "clusters": [],
+  "ok": false
+ },
  "عبدالله المحيسن": {
   "cands": 3,
   "clusters": [
@@ -162,9 +172,32 @@
   "clusters": [],
   "ok": false
  },
+ "محمد الخامسي": {
+  "cands": 0,
+  "clusters": [],
+  "ok": false
+ },
  "محمد الشاذلي": {
   "cands": 0,
   "clusters": [],
+  "ok": false
+ },
+ "محمد الشامسي": {
+  "cands": 9,
+  "clusters": [
+   [
+    "emaratalyoum.com"
+   ],
+   [
+    "emaratalyoum.com"
+   ],
+   [
+    "albayan.ae"
+   ],
+   [
+    "emaratalyoum.com"
+   ]
+  ],
   "ok": false
  },
  "محمد الكواليني": {
@@ -208,6 +241,11 @@
   "ok": false
  },
  "موسى عيد": {
+  "cands": 0,
+  "clusters": [],
+  "ok": false
+ },
+ "نور الدين آيت علي": {
   "cands": 0,
   "clusters": [],
   "ok": false
