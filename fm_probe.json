@@ -1,0 +1,20 @@
+{
+ "search": [
+  "Georges Mikautadze|1117069 {\"matchDate\":\"0001-01-01T00:00:00\",\"id\":\"1117069\",\"newsLanguages\":[],\"isCoach\":false,\"teamId\":10205,\"teamName\":\"Villarreal\"}"
+ ],
+ "https://www.fotmob.com/api/playerData?id=1117069": {
+  "s": 404,
+  "len": 0,
+  "head": ""
+ },
+ "https://apigw.fotmob.com/playerData?id=1117069": {
+  "s": 404,
+  "len": 0,
+  "head": ""
+ },
+ "https://www.fotmob.com/api/data/playerData?id=1117069": {
+  "s": 200,
+  "len": 131553,
+  "head": "{\"id\":1117069,\"name\":\"Georges Mikautadze\",\"birthDate\":{\"utcTime\":\"2000-10-31T00:00:00.000Z\",\"timezone\":\"UTC\"},\"contractEnd\":{\"utcTime\":\"2031-06-30T00:00:00.000Z\",\"timezone\":\"UTC\"},\"isCoach\":false,\"isCaptain\":false,\"gender\":\"male\",\"primaryTeam\":{\"teamId\":10205,\"teamName\":\"Villarreal\",\"onLoan\":false,\"teamColors\":{\"color\":\"#e19d00\",\"colorAlternate\":\"#FFE715\",\"colorAway\":\"#005187\",\"colorAwayAlternate\":\"#005eab\"}},\"positionDescription\":{\"positions\":[{\"strPos\":{\"label\":\"Attacking Midfielder\",\"key\":\"centerattackingmidfielder\"},\"strPosShort\":{\"label\":\"AM\",\"key\":\"centerattackingmidfielder_short\"},\"occurences\":1,\"position\":\"84\",\"isMainPosition\":false,\"pitchPositionData\":null},{\"strPos\":{\"label\":\"Strik"
+ }
+}
