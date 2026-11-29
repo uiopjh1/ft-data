@@ -1,6 +1,7 @@
 import fs from 'fs';
 const ids = { 'bruno': '208706', 'konsa': '199798', 'isak': '219168', 'guehi': '209036' };
 const B = 'https://resources.premierleague.com/';
+fs.mkdirSync('plt', { recursive: true });
 const rep = [];
 for (const [n, id] of Object.entries(ids)) {
   for (const [tag, u] of [['old110', B + `premierleague/photos/players/110x140/p${id}.png`], ['new110', B + `premierleague25/photos/players/110x140/${id}.png`], ['new250', B + `premierleague25/photos/players/250x250/${id}.png`]]) {
