@@ -1,0 +1,99 @@
+// صور لاعبي الدوريات الإضافية من FotMob (الدوريات التي ليس لها ملف صور رسمي). تُقرأ كلها من تشكيلات FotMob نفسها،
+// فالاسم والنادي والصورة من مصدر واحد (لا خلط بين لاعبين بنفس الاسم). التطبيق يطابق بالاسم + النادي كباقي الدوريات.
+import fs from 'fs';
+const H = { 'user-agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15', accept: 'application/json' };
+const slug = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+async function gj(u, tries = 3) {
+  for (let i = 0; i < tries; i++) {
+    try { const r = await fetch(u, { headers: H, signal: AbortSignal.timeout(30000) }); if (r.ok) return await r.json(); } catch (e) { /* إعادة */ }
+    await sleep(800 * (i + 1));
+  }
+  return null;
+}
+// [الاسم, رقم FotMob المعروف | null, نص البحث, رمز الدولة]
+const LEAGUES = [
+  ['Qatar Stars League', 535], ['UAE Pro League', 538], ['Botola Pro', 530], ['Algeria Ligue 1', 516],
+  ['Super Lig', 71], ['Liga Portugal', 61], ['Belgian Pro League', 40], ['MLS', 130], ['Championship', 48],
+  ['Liga MX', 230], ['Brasileirao', 268], ['Liga Profesional', 112], ['J1 League', 223],
+  ['Iraq Stars League', 524], ['Kuwait Premier League', 529], ['Saudi First Division', 10721],
+  ['Egypt', null, 'Premier League Egypt', 'EGY'], ['Tunisia', null, 'Ligue 1 Tunisia', 'TUN'], ['Scotland', null, 'Premiership Scotland', 'SCO'],
+  ['Jordan', null, 'Jordan League', 'JOR'], ['Oman', null, 'Oman Professional League', 'OMA'], ['Bahrain', null, 'Bahraini Premier League', 'BHR'],
+];
+const log = { leagues: [], skipped: [] };
+const teams = new Map();
+for (const [name, id0, term, cc] of LEAGUES) {
+  let id = id0;
+  if (!id) {
+    const j = await gj('https://apigw.fotmob.com/searchapi/suggest?term=' + encodeURIComponent(term) + '&lang=en');
+    const opts = [];
+    for (const g of (j && j.leagueSuggest) || []) for (const o of g.options || []) opts.push(o);
+    const hit = opts.find((o) => o.payload && o.payload.countryCode === cc && !/women|femenil|cup|2|qualif|relegation|playoff|u\d\d/i.test(o.text || ''));
+    if (hit) id = Number(hit.payload.id);
+  }
+  if (!id) { log.skipped.push(name); continue; }
+  const lg = await gj('https://www.fotmob.com/api/data/leagues?id=' + id);
+  const found = [];
+  const walk = (o, d = 0) => {
+    if (!o || d > 8) return;
+    if (Array.isArray(o)) { o.forEach((x) => walk(x, d + 1)); return; }
+    if (typeof o === 'object') {
+      if (o.id && o.name && o.pageUrl && /\/teams\//.test(o.pageUrl)) found.push({ id: o.id, name: o.name });
+      Object.values(o).forEach((x) => walk(x, d + 1));
+    }
+  };
+  walk(lg && lg.table);
+  found.forEach((t) => { if (!teams.has(t.id)) teams.set(t.id, { ...t, lg: name }); });
+  log.leagues.push({ name, id, teams: found.length });
+  await sleep(250);
+}
+console.log('teams', teams.size);
+const prev = fs.existsSync('fotmob_players.json') ? JSON.parse(fs.readFileSync('fotmob_players.json', 'utf8')) : { players: [] };
+const okPrev = new Set((prev.players || []).map((p) => String(p.img).match(/(\d+)\.png/)?.[1]).filter(Boolean));
+const players = [];
+const queue = [...teams.values()];
+const worker = async () => {
+  while (queue.length) {
+    const t = queue.shift();
+    const d = await gj('https://www.fotmob.com/api/data/teams?id=' + t.id);
+    const groups = (d && d.squad && d.squad.squad) || [];
+    for (const g of groups) {
+      if (/coach/i.test(g.title || '')) continue;
+      for (const m of g.members || []) {
+        if (!m.id || !m.name || m.role && /coach/i.test(m.role.key || '')) continue;
+        players.push({ slug: slug(m.name), en: m.name, ar: '', team: slug(t.name), teamEn: t.name, img: 'https://images.fotmob.com/image_resources/playerimages/' + m.id + '.png', _id: String(m.id) });
+      }
+    }
+    await sleep(200);
+  }
+};
+await Promise.all(Array.from({ length: 4 }, worker));
+console.log('players raw', players.length);
+// التحقق من وجود صورة فعلية: صور جديدة فقط، وصور الظل المتكررة (نفس المحتوى لأكثر من 12 لاعباً) تُستبعد
+const crypto = await import('crypto');
+const bad = new Set();
+const hashes = new Map();
+const todo = players.filter((p) => !okPrev.has(p._id));
+console.log('to check', todo.length);
+const q2 = todo.slice();
+const w2 = async () => {
+  while (q2.length) {
+    const p = q2.shift();
+    try {
+      const r = await fetch(p.img, { headers: H, signal: AbortSignal.timeout(20000) });
+      const b = Buffer.from(await r.arrayBuffer());
+      if (!r.ok || b.length < 4000) { bad.add(p._id); continue; }
+      const h = crypto.createHash('md5').update(b).digest('hex');
+      hashes.set(h, (hashes.get(h) || 0) + 1);
+      p._h = h;
+    } catch (e) { bad.add(p._id); }
+  }
+};
+await Promise.all(Array.from({ length: 10 }, w2));
+const placeholder = new Set([...hashes].filter(([, n]) => n > 12).map(([h]) => h));
+const out = players.filter((p) => !bad.has(p._id) && !(p._h && placeholder.has(p._h))).map(({ _id, _h, ...p }) => p);
+log.total = out.length; log.bad = bad.size; log.placeholders = placeholder.size;
+if (out.length < 500) { console.log('too few, not writing', JSON.stringify(log)); process.exit(1); }
+fs.writeFileSync('fotmob_players.json', JSON.stringify({ updated: new Date().toISOString(), players: out }));
+fs.writeFileSync('fotmob_players_report.json', JSON.stringify(log, null, 1));
+console.log(JSON.stringify(log));

@@ -1,19 +1,22 @@
-name: fm-probe
+name: fotmob-squads
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '41 2 * * *'
 permissions:
   contents: write
 jobs:
   run:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: node fm-probe.mjs
+      - run: node fotmob-squads.mjs
       - run: |
           git config user.name "ft-bot"
           git config user.email "ft-bot@users.noreply.github.com"
-          git add fm_probe.json
-          git diff --cached --quiet || { git commit -m "fm probe" && (git push || (git pull --rebase -X theirs origin main && git push)); }
+          git add fotmob_players.json fotmob_players_report.json
+          git diff --cached --quiet || { git commit -m "fotmob players update" && (git push || (git pull --rebase -X theirs origin main && git push)); }
