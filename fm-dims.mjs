@@ -1,0 +1,11 @@
+import fs from 'fs';
+const d = JSON.parse(fs.readFileSync('fotmob_players.json', 'utf8')).players;
+const pick = d.filter((p) => /Murad Naji|Zouhzouh|Mikautadze|Amine Gouiri|Ali Assadalla/i.test(p.e)).concat(d.filter((_, i) => i % 40 === 0).slice(0, 220));
+const out = [];
+let k = 0;
+const w = async () => { while (k < pick.length) { const p = pick[k++]; try { const r = await fetch('https://images.fotmob.com/image_resources/playerimages/' + p.i + '.png', { headers: { 'user-agent': 'Mozilla/5.0' } }); const b = Buffer.from(await r.arrayBuffer()); out.push({ e: p.e, t: p.t, w: b.readUInt32BE(16), h: b.readUInt32BE(20), bytes: b.length }); } catch (e) {} } };
+await Promise.all(Array.from({ length: 8 }, w));
+fs.writeFileSync('fm_dims.json', JSON.stringify(out));
+const ws = out.map((x) => x.w).sort((a, b) => a - b);
+console.log('n', out.length, 'min', ws[0], 'p10', ws[Math.floor(ws.length * .1)], 'med', ws[Math.floor(ws.length / 2)], 'max', ws[ws.length - 1]);
+console.log(JSON.stringify(out.slice(0, 6)));
