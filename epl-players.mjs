@@ -44,7 +44,9 @@ console.log('players', players.length);
 {
   // مجلد الموسم الحالي فقط (مثال: 2026/2027 ← premierleague26). لا نلتقط مجلدات مواسم سابقة أبداً
   const ym = String(season.label || '').match(/(\d{4})\s*\/\s*(\d{4})/);
-  const NEWER = ym ? ['premierleague' + ym[1].slice(2)] : [];
+  // المجلدات الجديدة صيغتها مختلفة: premierleague25/photos/players/110x140/{id}.png (بدون p، والحجم 110x140). نجرب الأحدث ثم الذي قبله
+  const yy = ym ? Number(ym[1].slice(2)) : 0;
+  const NEWER = yy ? ['premierleague' + yy, 'premierleague' + (yy - 1)] : [];
   const okImg = async (u) => {
     try {
       const r = await fetch(u, { headers: { 'User-Agent': 'Mozilla/5.0' }, signal: AbortSignal.timeout(15000) });
@@ -57,7 +59,7 @@ console.log('players', players.length);
     while (queue.length) {
       const p = queue.shift();
       for (const d of NEWER) {
-        const u = p.img.replace('/premierleague/', '/' + d + '/');
+        const u = p.img.replace('/premierleague/photos/players/250x250/p', '/' + d + '/photos/players/110x140/');
         if (await okImg(u)) { p.img = u; upgraded++; break; }
       }
     }
