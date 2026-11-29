@@ -1,0 +1,107 @@
+{
+ "leagues": [
+  {
+   "name": "Qatar Stars League",
+   "id": 535,
+   "teams": 48
+  },
+  {
+   "name": "UAE Pro League",
+   "id": 538,
+   "teams": 56
+  },
+  {
+   "name": "Botola Pro",
+   "id": 530,
+   "teams": 64
+  },
+  {
+   "name": "Algeria Ligue 1",
+   "id": 516,
+   "teams": 64
+  },
+  {
+   "name": "Super Lig",
+   "id": 71,
+   "teams": 90
+  },
+  {
+   "name": "Liga Portugal",
+   "id": 61,
+   "teams": 90
+  },
+  {
+   "name": "Belgian Pro League",
+   "id": 40,
+   "teams": 90
+  },
+  {
+   "name": "MLS",
+   "id": 130,
+   "teams": 240
+  },
+  {
+   "name": "Championship",
+   "id": 48,
+   "teams": 120
+  },
+  {
+   "name": "Liga MX",
+   "id": 230,
+   "teams": 126
+  },
+  {
+   "name": "Brasileirao",
+   "id": 268,
+   "teams": 100
+  },
+  {
+   "name": "Liga Profesional",
+   "id": 112,
+   "teams": 240
+  },
+  {
+   "name": "J1 League",
+   "id": 223,
+   "teams": 100
+  },
+  {
+   "name": "Iraq Stars League",
+   "id": 524,
+   "teams": 80
+  },
+  {
+   "name": "Kuwait Premier League",
+   "id": 529,
+   "teams": 48
+  },
+  {
+   "name": "Saudi First Division",
+   "id": 10721,
+   "teams": 72
+  },
+  {
+   "name": "Egypt",
+   "id": 519,
+   "teams": 100
+  },
+  {
+   "name": "Tunisia",
+   "id": 544,
+   "teams": 64
+  },
+  {
+   "name": "Scotland",
+   "id": 64,
+   "teams": 60
+  }
+ ],
+ "skipped": [
+  "Jordan",
+  "Oman",
+  "Bahrain"
+ ],
+ "total": 8833,
+ "bad": 1169,
+ "placeholders": 0
+}
