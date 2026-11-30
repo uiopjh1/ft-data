@@ -1,5 +1,5 @@
 {
- "t": "2026-11-29T18:07:37.974364",
+ "t": "2026-11-30T00:38:14.996249",
  "seen": [
   {
    "club": "Al Nassr",
@@ -18,14 +18,6 @@
    ]
   },
   {
-   "club": "Chelsea",
-   "type": "sack",
-   "n": 1,
-   "hosts": [
-    "sports.yahoo.com"
-   ]
-  },
-  {
    "club": "Arsenal",
    "type": "sack",
    "n": 1,
@@ -61,11 +53,12 @@
   {
    "club": "Stade Rennais",
    "type": "sack",
-   "n": 3,
+   "n": 4,
    "hosts": [
     "goal.com",
     "lequipe.fr",
-    "sports.yahoo.com"
+    "sports.yahoo.com",
+    "uk.sports.yahoo.com"
    ]
   },
   {
@@ -79,14 +72,6 @@
  ],
  "eu": [
   {
-   "club": "Chelsea",
-   "type": "sack",
-   "n": 1,
-   "hosts": [
-    "sports.yahoo.com"
-   ]
-  },
-  {
    "club": "Arsenal",
    "type": "sack",
    "n": 1,
@@ -122,11 +107,12 @@
   {
    "club": "Stade Rennais",
    "type": "sack",
-   "n": 3,
+   "n": 4,
    "hosts": [
     "goal.com",
     "lequipe.fr",
-    "sports.yahoo.com"
+    "sports.yahoo.com",
+    "uk.sports.yahoo.com"
    ]
   },
   {
