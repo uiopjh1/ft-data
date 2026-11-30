@@ -92,6 +92,17 @@
   "clusters": [],
   "ok": false
  },
+ "عامر عبدالله": {
+  "cands": 5,
+  "clusters": [
+   [
+    "sa24.co",
+    "snapchat.com",
+    "tahiamasr.com"
+   ]
+  ],
+  "ok": true
+ },
  "عانر الخوذيري": {
   "cands": 0,
   "clusters": [],
@@ -103,7 +114,7 @@
   "ok": false
  },
  "عبد الله الغامدي": {
-  "cands": 3,
+  "cands": 2,
   "clusters": [
    [
     "eremnews.com"
@@ -186,13 +197,13 @@
   "cands": 9,
   "clusters": [
    [
-    "emaratalyoum.com"
-   ],
-   [
-    "emaratalyoum.com"
-   ],
-   [
     "albayan.ae"
+   ],
+   [
+    "emaratalyoum.com"
+   ],
+   [
+    "emaratalyoum.com"
    ],
    [
     "emaratalyoum.com"
