@@ -1,5 +1,5 @@
 {
- "t": "2026-11-30T00:38:14.996249",
+ "t": "2026-11-30T09:38:21.907400",
  "seen": [
   {
    "club": "Al Nassr",
@@ -7,6 +7,14 @@
    "n": 1,
    "hosts": [
     "goal.com"
+   ]
+  },
+  {
+   "club": "Al Ahli",
+   "type": "sack",
+   "n": 1,
+   "hosts": [
+    "eremnews.com"
    ]
   },
   {
@@ -23,14 +31,6 @@
    "n": 1,
    "hosts": [
     "skysports.com"
-   ]
-  },
-  {
-   "club": "Arsenal",
-   "type": "hire",
-   "n": 1,
-   "hosts": [
-    "uk.sports.yahoo.com"
    ]
   },
   {
@@ -77,14 +77,6 @@
    "n": 1,
    "hosts": [
     "skysports.com"
-   ]
-  },
-  {
-   "club": "Arsenal",
-   "type": "hire",
-   "n": 1,
-   "hosts": [
-    "uk.sports.yahoo.com"
    ]
   },
   {
