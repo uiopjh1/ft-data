@@ -1,5 +1,5 @@
 {
- "t": "2026-11-30T09:38:21.907400",
+ "t": "2026-11-30T23:13:02.014295",
  "seen": [
   {
    "club": "Al Nassr",
@@ -30,7 +30,7 @@
    "type": "sack",
    "n": 1,
    "hosts": [
-    "skysports.com"
+    "sports.yahoo.com"
    ]
   },
   {
@@ -39,6 +39,15 @@
    "n": 1,
    "hosts": [
     "mundodeportivo.com"
+   ]
+  },
+  {
+   "club": "Juventus",
+   "type": "sack",
+   "n": 2,
+   "hosts": [
+    "sports.yahoo.com",
+    "football-italia.net"
    ]
   },
   {
@@ -51,14 +60,11 @@
    ]
   },
   {
-   "club": "Stade Rennais",
-   "type": "sack",
-   "n": 4,
+   "club": "1. FC Union Berlin",
+   "type": "hire",
+   "n": 1,
    "hosts": [
-    "goal.com",
-    "lequipe.fr",
-    "sports.yahoo.com",
-    "uk.sports.yahoo.com"
+    "sports.yahoo.com"
    ]
   },
   {
@@ -76,7 +82,7 @@
    "type": "sack",
    "n": 1,
    "hosts": [
-    "skysports.com"
+    "sports.yahoo.com"
    ]
   },
   {
@@ -85,6 +91,15 @@
    "n": 1,
    "hosts": [
     "mundodeportivo.com"
+   ]
+  },
+  {
+   "club": "Juventus",
+   "type": "sack",
+   "n": 2,
+   "hosts": [
+    "sports.yahoo.com",
+    "football-italia.net"
    ]
   },
   {
@@ -97,14 +112,11 @@
    ]
   },
   {
-   "club": "Stade Rennais",
-   "type": "sack",
-   "n": 4,
+   "club": "1. FC Union Berlin",
+   "type": "hire",
+   "n": 1,
    "hosts": [
-    "goal.com",
-    "lequipe.fr",
-    "sports.yahoo.com",
-    "uk.sports.yahoo.com"
+    "sports.yahoo.com"
    ]
   },
   {

@@ -1,49 +1,39 @@
 {
- "updated": 1796031549011,
+ "updated": 1796080428383,
  "items": [
+  {
+   "club": "Juventus",
+   "club_ar": "",
+   "type": "sack",
+   "first": "2026-11-30T17:14:00",
+   "sources": [
+    {
+     "host": "sports.yahoo.com",
+     "title": "Spalletti made one major mistake, but Juventus shouldn’t sack him - Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTlJjanI4SWpnUG5pWDdXbFFTMENyZ3F2X3JjUklRQ0xfVGJySVBCQlRUT2x1UnVhejZRMmRockFZMGNWWHFtM3dmdllvc2RQZDQ2QXN1TkhGQjN0SnlCZkdIQ2JULW1zV2czS0RaLUNDam8yMVZhMFRNV0F2UGZyZE5pLW1kTHRBZVRvdVJYTmF2Zw?oc=5"
+    },
+    {
+     "host": "football-italia.net",
+     "title": "Spalletti made one major mistake, but Juventus shouldn’t sack him - Football Italia",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPak1ZR05UUmxFaFFreVhWQXo5TnEwZXR3UGpRYWduNzRDR1ZLRkRnY0pEOEJjVzZ6bXVvTUxINEJGWkxOa3F5QUotaEV1ZllfNkVta1gtcjVQV1BZYURaS3UySVVjb2pYcm5qR1dZYk44a0hTaXItdFpLQ0ZNMkV5cWU2elhpcG1Bbl9BbU9Oa0dDT2t4TGNB?oc=5"
+    }
+   ]
+  },
   {
    "club": "1. FC Union Berlin",
    "club_ar": "",
    "type": "sack",
-   "first": "2026-11-28T22:07:00",
+   "first": "2026-11-28T22:04:09",
    "sources": [
     {
      "host": "sports.yahoo.com",
-     "title": "Union Berlin dismiss Lustrinelli as coach amid relegation fears - Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMF9qV285Ql9aRTZWTWg1LWNfaGhNUnMxQWNYcjFpa1k5dU5iSmdPNFBxdmV4UnBjaE9aMmR0QVFzSlFDM3NhS2NQQ2lQakNFVHBBZF9lUHJjU2ZlcGRobE9tLUdCZENVMktPMkl1S0hKb1NDMjh0RFRsVHk1c0xPZXdlOFYwbU0tb1lCaFpSbVRZdGhDUkFDd1ZR?oc=5"
+     "title": "Union Berlin fires Mauro Lustrinelli as coach after poor start to Bundesliga - Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTVJUZ2d3RFNGSm1maHZNenlxbmV2Z2habGNTcURfY2QtNEdIRmtCWG40RmZ6bUhualJtZnFMcDVWekk4bkhzZkt4WExGQVJxLThGZGJKbUVFQkxtTmpqektvVHhSUEd5WF9iVE56akQzT0VsY20ydGFyVWVNeU5vZW9IeVB0d3R6dFFRdmpBcE52NldoNlJn?oc=5"
     },
     {
      "host": "goal.com",
      "title": "Union Berlin sack coach Lustrinelli as Horst Heldt also prepares to leave - Goal.com",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeEl1QUxhb2hObTBaSi12M0JYdzlYWWRGV2x4c3JLSlctRUpUOXBYa0s1SVFJVWtkMXBKa0VLSEY5cHM1d2hSTGFiYU03Z18yQ1pjQWxZYmZWSmZkX1JBWjF2LUQ4T1hkR05rZ0tQNTIwaWJCb1dHbnY0bXBxOWtiSXBhTDcwN2s1X05paDBrVnU0SmlVSVhIZjZjS0Y4RHdfZ0xvazVkYktEaGh5eC1rVEFNS1k0RjE1RkdoSFJWV3NlOUE?oc=5"
-    }
-   ]
-  },
-  {
-   "club": "Stade Rennais",
-   "club_ar": "",
-   "type": "sack",
-   "first": "2026-11-27T10:23:00",
-   "sources": [
-    {
-     "host": "goal.com",
-     "title": "Another Ligue 1 manager bites the dust! Rennes sack Franck Haise after five-game winless run as French top flight's sacking spree continues - Goal.com",
-     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPdE5BdU1GNjN5OF9WYUp6UW5sa3loTUh5YkxQSmNGcXh5ZVFtY3pKTHRmM0xvZnpMODRnM0NhVnJXaW1KOGhtUmpHMUtDeXVyQ2RGQTNmVU5jWWFTUk54M3dYaUdiUzZOT21NTHZBRExucWtndllrWml4aTJmNHhXX2dGYmlQRXRlaU1kNGVDTmtRN1YtSUk1dXh5SUZ0RzU0YWJjSGNmeEw2TnFiVzVXS2dpX0dUdE1IS25HSlY1MXdDTGpab2dZZGlHM3l0bk0xMkdQYmxhRlljbldud2l3YU96UnBKQ3l5V19RalZZTGhXUzlLcnkzTw?oc=5"
-    },
-    {
-     "host": "lequipe.fr",
-     "title": "Franck Haise limogé, Loïc Désiré et Arnaud Pouille fragilisés : en panne de résultats, Rennes pique déjà sa crise - L'Équipe",
-     "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNWGhqenZBdmdrWk9sMjBhLUk4VzI1azNxRDFwZG1rbEV3OVBxbEZhY1pfNFdxSU95TzNZdjd3NUd2eFc3TElvWnNheFJMblZmYlZVZEFGajhKd1d2WDlURFM1eV9SaVJDQTFaQl96T3pXVVZBaFhiUDJhN01NbnhYa2dVUlpYMElKY1FyajV5RWZvekNJVFRIREI5TFNyMlJOd01fbUNxLW1TZm1GUzVrVVlKRm9aeVpzTHUxNTZnVzZYbzNZMllRSU5tNlhSaXZrd1k5S2ZwM3prRXlIb2xmWEV6OXd2UDh5b3VBUVlURXNKalBydFpzd3ZCWTc2OHdiWDJNemt6cXR0MjdCNDI2YXlOa2xCb2lPaWh4dnRn?oc=5"
-    },
-    {
-     "host": "sports.yahoo.com",
-     "title": "Another Ligue 1 manager bites the dust! Rennes sack Franck Haise after five-game winless run as French top flight's sacking spree continues - Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZnRuUFZRX3Jxa3pQbDBVR1RpLTNYYlJpRTNsRS1RNGdPWUxac1ZScERWakxxblhyeTd2alJXT01GRU9wYk1IYlRKNUl6eW1DWlRtWGRMVjNmLXNNaTVwSEFCdlpCUkl4bElia0EwTk5LQUxIeTc5Mi1fQTI0NWhKMURoc1p0aVJabFdlc3hn?oc=5"
-    },
-    {
-     "host": "uk.sports.yahoo.com",
-     "title": "Another Ligue 1 manager bites the dust! Rennes sack Franck Haise after five-game winless run as French top flight's sacking spree continues - Yahoo",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZUFlUlY3MnNZQVFxOGRlNVhuR3RLdnl2cWs4bGRsR1YtUjdPNVNVODZlcndPbldfdVppYmI0THlrajJ3X1ZmR1B0Zmh4YW5USlNuRDQxM1Q4NWhEOU4wUVJhSkFKLUpEVE90S2NERDB3MGkxRjNvS1ZpZ2VyelNISG9OSQ?oc=5"
     }
    ]
   }
