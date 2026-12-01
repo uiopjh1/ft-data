@@ -1,6 +1,6 @@
 {
  "steps": [],
- "pageLen": 294116,
+ "pageLen": 294119,
  "season": "2026",
  "teams": 20,
  "sub": "laliga-easports-2026",
@@ -9,6 +9,7 @@
   "athletic-club:Imga",
   "athletic-club:Vizcay",
   "athletic-club:Conde",
+  "athletic-club:Larrea",
   "atletico-de-madrid:J.david",
   "atletico-de-madrid:Romero",
   "atletico-de-madrid:Romeo",
@@ -24,6 +25,7 @@
   "rc-celta:Ribes",
   "rc-celta:Milla",
   "d-alaves:Valentini",
+  "d-alaves:M. De Aramaiona",
   "elche-c-f:Revivo",
   "elche-c-f:Kevin J.",
   "elche-c-f:Lemar",
@@ -42,10 +44,8 @@
   "getafe-cf:Mady M",
   "getafe-cf:B. Gassama",
   "levante-ud:Luismi Perez",
-  "levante-ud:A. Moya",
-  "malaga-cf:Óscar",
-  "r-racing-club:Belocian",
-  "r-racing-club:Alvaro"
+  "levante-ud:Aldiyar",
+  "levante-ud:A. Moya"
  ],
  "playersN": 603,
  "silhouettes": [
