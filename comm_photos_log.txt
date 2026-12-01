@@ -15,20 +15,27 @@
 سمير اليعقوبي {'cands': 0, 'clusters': [], 'ok': False}
 طارق الملا {'cands': 0, 'clusters': [], 'ok': False}
 طارق حسن {'cands': 0, 'clusters': [], 'ok': False}
-عامر عبدالله {'cands': 5, 'clusters': [['sa24.co', 'snapchat.com', 'tahiamasr.com']], 'ok': True}
+عائد العصيمي {'cands': 0, 'clusters': [], 'ok': False}
 عانر الخوذيري {'cands': 0, 'clusters': [], 'ok': False}
 عباس هادي {'cands': 0, 'clusters': [], 'ok': False}
-عبد الله الغامدي {'cands': 2, 'clusters': [['eremnews.com']], 'ok': False}
+عبد العزيز الزيد {'cands': 0, 'clusters': [], 'ok': False}
+عبد العزيز السبر {'cands': 0, 'clusters': [], 'ok': False}
+عبد الله الشهري {'cands': 0, 'clusters': [], 'ok': False}
+عبد الله الغامدي {'cands': 3, 'clusters': [['eremnews.com']], 'ok': False}
+عبد الله المحيسن {'cands': 2, 'clusters': [['aawsat.com'], ['aawsat.com']], 'ok': False}
 عبدالعزيز السبر {'cands': 0, 'clusters': [], 'ok': False}
 عبدالله السعدي {'cands': 0, 'clusters': [], 'ok': False}
 عبدالله الشهري {'cands': 0, 'clusters': [], 'ok': False}
 عبدالله المحيسن {'cands': 3, 'clusters': [['alarabiya.net'], ['alriyadh.com']], 'ok': False}
 عصام عبده {'cands': 3, 'clusters': [['ar.m.wikipedia.org']], 'ok': False}
+فهد الدريبي {'cands': 0, 'clusters': [], 'ok': False}
 فهد عريشي {'cands': 0, 'clusters': [], 'ok': False}
+فيصل الهندي {'cands': 0, 'clusters': [], 'ok': False}
 لم يعلن {'cands': 0, 'clusters': [], 'ok': False}
 مؤمن حسن {'cands': 0, 'clusters': [], 'ok': False}
 ماهر المصطفى {'cands': 0, 'clusters': [], 'ok': False}
 مةسى عيد {'cands': 0, 'clusters': [], 'ok': False}
+محمد أبو كبدة {'cands': 0, 'clusters': [], 'ok': False}
 محمد الخامسي {'cands': 0, 'clusters': [], 'ok': False}
 محمد الشاذلي {'cands': 0, 'clusters': [], 'ok': False}
 محمد الشامسي {'cands': 9, 'clusters': [['albayan.ae'], ['emaratalyoum.com'], ['emaratalyoum.com'], ['emaratalyoum.com']], 'ok': False}
@@ -44,4 +51,3 @@
 نور الدين آيت علي {'cands': 0, 'clusters': [], 'ok': False}
 نوفل باشي {'cands': 0, 'clusters': [], 'ok': False}
 هامر الخوذيري {'cands': 0, 'clusters': [], 'ok': False}
-يزن اللبابنة {'cands': 0, 'clusters': [], 'ok': False}
