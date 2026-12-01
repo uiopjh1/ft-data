@@ -4,13 +4,8 @@ jobs:
   t:
     runs-on: ubuntu-latest
     steps:
-      - name: test feeds
+      - name: aawsat items
         run: |
-          for ua in "curl/8" "ft/1 CFNetwork/1494 Darwin/23" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1"; do
-            echo "=== UA: $ua"
-            for u in https://aawsat.com/feed/sport https://www.alarabiya.net/feed/rss2/ar/sport.xml; do
-              curl -s -m 20 -A "$ua" -o /tmp/o.xml -w "$u code=%{http_code} size=%{size_download} type=%{content_type}\n" "$u"
-              echo "items: $(grep -o '<item[ >]' /tmp/o.xml | wc -l) entries: $(grep -o '<entry[ >]' /tmp/o.xml | wc -l)"
-              head -c 300 /tmp/o.xml | tr '\n' ' '; echo
-            done
-          done
+          curl -s -m 20 -o /tmp/o.xml https://aawsat.com/feed/sport
+          grep -E "<title>|<pubDate>|<dc:date>" /tmp/o.xml | head -50 | cut -c1-160
+          date -u
