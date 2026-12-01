@@ -1,0 +1,21 @@
+name: feed-dump
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - name: dump
+        run: |
+          python3 - <<'PY'
+          import urllib.request,re,html,json
+          U=["https://www.skynewsarabia.com/web/rss/sport.xml","https://arabic.cnn.com/api/v1/rss/sport/rss.xml","https://www.independentarabia.com/rss.xml","https://aawsat.com/feed/sport"]
+          for u in U:
+              try:
+                  d=urllib.request.urlopen(urllib.request.Request(u,headers={"User-Agent":"Mozilla/5.0"}),timeout=20).read().decode("utf8","ignore")
+              except Exception as e:
+                  print("ERR",u,e);continue
+              for it in re.findall(r"<item[ >].*?</item>",d,re.S)[:60]:
+                  g=lambda t:(re.search(r"<%s[^>]*>(.*?)</%s>"%(t,t),it,re.S) or [0,""])[1]
+                  c=lambda x:html.unescape(re.sub(r"<[^>]+>","",re.sub(r"<!\[CDATA\[|\]\]>","",x))).strip().replace("\n"," ")
+                  print("ROW",json.dumps({"t":c(g("title")),"d":c(g("description"))[:220]},ensure_ascii=False))
+          PY
