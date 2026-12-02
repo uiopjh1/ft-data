@@ -1,5 +1,5 @@
 {
- "t": "2026-12-01T12:02:43.572972",
+ "t": "2026-12-02T11:08:56.885833",
  "seen": [
   {
    "club": "Al Nassr",
@@ -18,18 +18,13 @@
    ]
   },
   {
-   "club": "Al Fateh",
-   "type": "sack",
-   "n": 1,
-   "hosts": [
-    "aawsat.com"
-   ]
-  },
-  {
    "club": "Manchester United",
    "type": "sack",
-   "n": 1,
+   "n": 4,
    "hosts": [
+    "skysports.com",
+    "telegraph.co.uk",
+    "reuters.com",
     "mirror.co.uk"
    ]
   },
@@ -44,26 +39,11 @@
   },
   {
    "club": "1. FC Union Berlin",
-   "type": "sack",
-   "n": 1,
-   "hosts": [
-    "sports.yahoo.com"
-   ]
-  },
-  {
-   "club": "1. FC Union Berlin",
    "type": "hire",
-   "n": 1,
+   "n": 2,
    "hosts": [
+    "reuters.com",
     "sports.yahoo.com"
-   ]
-  },
-  {
-   "club": "Stade Rennais",
-   "type": "hire",
-   "n": 1,
-   "hosts": [
-    "madeinfoot.ouest-france.fr"
    ]
   }
  ],
@@ -71,8 +51,11 @@
   {
    "club": "Manchester United",
    "type": "sack",
-   "n": 1,
+   "n": 4,
    "hosts": [
+    "skysports.com",
+    "telegraph.co.uk",
+    "reuters.com",
     "mirror.co.uk"
    ]
   },
@@ -87,26 +70,11 @@
   },
   {
    "club": "1. FC Union Berlin",
-   "type": "sack",
-   "n": 1,
-   "hosts": [
-    "sports.yahoo.com"
-   ]
-  },
-  {
-   "club": "1. FC Union Berlin",
    "type": "hire",
-   "n": 1,
+   "n": 2,
    "hosts": [
+    "reuters.com",
     "sports.yahoo.com"
-   ]
-  },
-  {
-   "club": "Stade Rennais",
-   "type": "hire",
-   "n": 1,
-   "hosts": [
-    "madeinfoot.ouest-france.fr"
    ]
   }
  ]
