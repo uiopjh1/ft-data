@@ -1,5 +1,5 @@
 {
- "t": "2026-12-04T08:29:02.210591",
+ "t": "2026-12-04T17:21:02.756614",
  "seen": [
   {
    "club": "Al Fateh",
@@ -12,12 +12,10 @@
   {
    "club": "Manchester United",
    "type": "sack",
-   "n": 4,
+   "n": 2,
    "hosts": [
-    "telegraph.co.uk",
-    "bbc.com",
-    "reuters.com",
-    "mirror.co.uk"
+    "skysports.com",
+    "telegraph.co.uk"
    ]
   },
   {
@@ -34,12 +32,10 @@
   {
    "club": "Manchester United",
    "type": "sack",
-   "n": 4,
+   "n": 2,
    "hosts": [
-    "telegraph.co.uk",
-    "bbc.com",
-    "reuters.com",
-    "mirror.co.uk"
+    "skysports.com",
+    "telegraph.co.uk"
    ]
   },
   {
