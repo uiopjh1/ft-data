@@ -2,24 +2,24 @@
  "steps": [],
  "clubsN": 18,
  "clubNames": [
-  "Olympique De Marseille",
+  "Olympique de Marseille",
   "Paris Saint-Germain",
-  "Stade Rennais Fc",
-  "Rc Strasbourg Alsace",
+  "Stade Rennais FC",
+  "RC Strasbourg Alsace",
   "LOSC Lille",
   "Olympique Lyonnais",
-  "Toulouse Fc",
-  "Aj Auxerre",
-  "Le Mans Fc",
-  "Ogc Nice",
-  "Estac Troyes",
-  "Angers Sco",
+  "Toulouse FC",
+  "AJ Auxerre",
+  "Le Mans FC",
+  "OGC Nice",
+  "ESTAC Troyes",
+  "Angers SCO",
   "Stade Brestois 29",
   "Havre Athletic Club",
-  "Rc Lens",
-  "Fc Lorient",
-  "As Monaco",
-  "Paris Fc"
+  "RC Lens",
+  "FC Lorient",
+  "AS Monaco",
+  "Paris FC"
  ],
  "keys": [
   "id",
@@ -63,27 +63,27 @@
  ],
  "playersN": 466,
  "noImg": [
-  "Rc Strasbourg Alsace:Genesis Antwi",
-  "Rc Strasbourg Alsace:Hermann Malonga",
-  "Rc Strasbourg Alsace:Pape Demba Diop",
-  "LOSC Lille:Zadig Lanssade",
+  "RC Strasbourg Alsace:Genesis Antwi",
+  "RC Strasbourg Alsace:Hermann Malonga",
+  "RC Strasbourg Alsace:Pape Demba Diop",
   "LOSC Lille:Thomas Sajous",
+  "LOSC Lille:Zadig Lanssade",
   "LOSC Lille:Yéli Traoré",
   "LOSC Lille:Dorinel Angel Yondjo Matah",
-  "Toulouse Fc:Théo Collin",
-  "Toulouse Fc:Niko Sigur",
-  "Toulouse Fc:Aymen Amaaouch",
-  "Aj Auxerre:Mohamed Coulibaly",
-  "Aj Auxerre:Salimou Danfakha",
-  "Aj Auxerre:Youssef Khoudda",
-  "Le Mans Fc:Joao Vitor Da Silva Almeida",
-  "Le Mans Fc:Lenny Videira",
-  "Le Mans Fc:Adnane Kharroubi",
-  "Ogc Nice:Nassim Laarej",
-  "Ogc Nice:Alidu Seidu",
-  "Angers Sco:Ianis Sacko",
-  "Angers Sco:Jules Bouffandeau",
-  "Angers Sco:Mamadou Diallo",
+  "Toulouse FC:Théo Collin",
+  "Toulouse FC:Niko Sigur",
+  "Toulouse FC:Aymen Amaaouch",
+  "AJ Auxerre:Mohamed Coulibaly",
+  "AJ Auxerre:Salimou Danfakha",
+  "AJ Auxerre:Youssef Khoudda",
+  "Le Mans FC:Joao Vitor Da Silva Almeida",
+  "Le Mans FC:Lenny Videira",
+  "Le Mans FC:Adnane Kharroubi",
+  "OGC Nice:Nassim Laarej",
+  "OGC Nice:Alidu Seidu",
+  "Angers SCO:Ianis Sacko",
+  "Angers SCO:Jules Bouffandeau",
+  "Angers SCO:Mamadou Diallo",
   "Stade Brestois 29:Evan Mailly",
   "Stade Brestois 29:Noah Edjouma",
   "Stade Brestois 29:Mathis Lainé",
@@ -95,9 +95,9 @@
   "Havre Athletic Club:Thomas Rousseau",
   "Havre Athletic Club:Hakim Dongopandji",
   "Havre Athletic Club:Félix Mambimbi",
-  "Fc Lorient:Samir Haribou",
-  "Fc Lorient:Mamadou Kone",
-  "Paris Fc:Ibrahim Meite"
+  "FC Lorient:Samir Haribou",
+  "FC Lorient:Mamadou Kone",
+  "Paris FC:Ibrahim Meite"
  ],
  "noImgN": 35,
  "failed": [],
@@ -128,9 +128,9 @@
   "Younes Idder",
   "David Boly",
   "Adam Mouak",
+  "Mathis Clement",
   "Arthur Bar",
   "Antoine Valero",
-  "Mathis Clement",
   "Ugo Lamare El Kadmiri",
   "Mohamed Lamine Baradji",
   "Rayan Ouro Bang Na",
@@ -141,7 +141,7 @@
  "teams": [
   {
    "slug": "marseille",
-   "en": "Olympique de Marseille Marseille Olympique De Marseille",
+   "en": "Olympique de Marseille Marseille",
    "ar": "",
    "n": 25
   },
@@ -153,13 +153,13 @@
   },
   {
    "slug": "rennes",
-   "en": "Stade Rennais FC Rennes Stade Rennais Fc",
+   "en": "Stade Rennais FC Rennes",
    "ar": "",
    "n": 23
   },
   {
    "slug": "strasbourg",
-   "en": "RC Strasbourg Alsace Strasbourg Rc Strasbourg Alsace",
+   "en": "RC Strasbourg Alsace Strasbourg",
    "ar": "",
    "n": 30
   },
@@ -177,37 +177,37 @@
   },
   {
    "slug": "toulouse",
-   "en": "Toulouse FC Toulouse Toulouse Fc",
+   "en": "Toulouse FC Toulouse",
    "ar": "",
    "n": 24
   },
   {
    "slug": "auxerre",
-   "en": "AJ Auxerre Auxerre Aj Auxerre",
+   "en": "AJ Auxerre Auxerre",
    "ar": "",
    "n": 32
   },
   {
    "slug": "le-mans",
-   "en": "Le Mans FC Le Mans Le Mans Fc",
+   "en": "Le Mans FC Le Mans",
    "ar": "",
    "n": 28
   },
   {
    "slug": "nice",
-   "en": "OGC Nice Nice Ogc Nice",
+   "en": "OGC Nice Nice",
    "ar": "",
    "n": 29
   },
   {
    "slug": "troyes",
-   "en": "Estac Troyes Troyes",
+   "en": "ESTAC Troyes Troyes",
    "ar": "",
    "n": 22
   },
   {
    "slug": "angers",
-   "en": "Angers SCO Angers Angers Sco",
+   "en": "Angers SCO Angers",
    "ar": "",
    "n": 23
   },
@@ -225,25 +225,25 @@
   },
   {
    "slug": "lens",
-   "en": "RC Lens Lens Rc Lens",
+   "en": "RC Lens Lens",
    "ar": "",
    "n": 28
   },
   {
    "slug": "lorient",
-   "en": "FC Lorient Lorient Fc Lorient",
+   "en": "FC Lorient Lorient",
    "ar": "",
    "n": 26
   },
   {
    "slug": "monaco",
-   "en": "AS Monaco Monaco As Monaco",
+   "en": "AS Monaco Monaco",
    "ar": "",
    "n": 26
   },
   {
    "slug": "paris-fc",
-   "en": "Paris FC Paris Fc",
+   "en": "Paris FC",
    "ar": "",
    "n": 25
   }
