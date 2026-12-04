@@ -1,25 +1,23 @@
 {
- "t": "2026-12-03T13:43:24.327946",
+ "t": "2026-12-04T08:29:02.210591",
  "seen": [
+  {
+   "club": "Al Fateh",
+   "type": "sack",
+   "n": 1,
+   "hosts": [
+    "aawsat.com"
+   ]
+  },
   {
    "club": "Manchester United",
    "type": "sack",
-   "n": 5,
+   "n": 4,
    "hosts": [
-    "skysports.com",
     "telegraph.co.uk",
     "bbc.com",
     "reuters.com",
     "mirror.co.uk"
-   ]
-  },
-  {
-   "club": "Juventus",
-   "type": "sack",
-   "n": 2,
-   "hosts": [
-    "sports.yahoo.com",
-    "football-italia.net"
    ]
   },
   {
@@ -36,22 +34,12 @@
   {
    "club": "Manchester United",
    "type": "sack",
-   "n": 5,
+   "n": 4,
    "hosts": [
-    "skysports.com",
     "telegraph.co.uk",
     "bbc.com",
     "reuters.com",
     "mirror.co.uk"
-   ]
-  },
-  {
-   "club": "Juventus",
-   "type": "sack",
-   "n": 2,
-   "hosts": [
-    "sports.yahoo.com",
-    "football-italia.net"
    ]
   },
   {
