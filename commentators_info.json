@@ -670,7 +670,15 @@
   "checked": "2026-12-01"
  },
  "أحمد حمدي": {
-  "checked": "2026-12-03"
+  "checked": "2026-12-04",
+  "image": "https://raw.githubusercontent.com/uiopjh1/ft-data/main/comm_img/37606329.jpg",
+  "img_conf": "face_multi",
+  "img_src": [
+   "https://www.btolat.com/news/373352",
+   "https://www.elbalad.news/6553783",
+   "https://www.vetogate.com/5164452",
+   "https://www.elbalad.news/6209053"
+  ]
  },
  "غازي العمري": {
   "checked": "2026-12-03"

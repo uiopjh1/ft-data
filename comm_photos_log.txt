@@ -1,6 +1,7 @@
 أحمد الخلايلة {'cands': 0, 'clusters': [], 'ok': False}
 أحمد المعمري {'cands': 0, 'clusters': [], 'ok': False}
 أحمد النفيسة {'cands': 0, 'clusters': [], 'ok': False}
+أحمد حمدي {'cands': 19, 'clusters': [['btolat.com', 'elbalad.news', 'goal.com', 'tahiamasr.com', 'vetogate.com'], ['en.wikipedia.org']], 'ok': True}
 أحمد سوكو {'cands': 0, 'clusters': [], 'ok': False}
 أنيس السحباني {'cands': 0, 'clusters': [], 'ok': False}
 بكر علوان {'cands': 0, 'clusters': [], 'ok': False}
@@ -28,6 +29,7 @@
 عبدالله الشهري {'cands': 0, 'clusters': [], 'ok': False}
 عبدالله المحيسن {'cands': 3, 'clusters': [['alarabiya.net'], ['alriyadh.com']], 'ok': False}
 عصام عبده {'cands': 3, 'clusters': [['ar.m.wikipedia.org']], 'ok': False}
+غازي العمري {'cands': 4, 'clusters': [['shazam.com'], ['urlebird.com']], 'ok': False}
 فهد الدريبي {'cands': 0, 'clusters': [], 'ok': False}
 فهد عريشي {'cands': 0, 'clusters': [], 'ok': False}
 فيصل الهندي {'cands': 0, 'clusters': [], 'ok': False}
@@ -50,4 +52,3 @@
 موسى عيد {'cands': 0, 'clusters': [], 'ok': False}
 نور الدين آيت علي {'cands': 0, 'clusters': [], 'ok': False}
 نوفل باشي {'cands': 0, 'clusters': [], 'ok': False}
-هامر الخوذيري {'cands': 0, 'clusters': [], 'ok': False}
