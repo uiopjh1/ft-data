@@ -92,16 +92,10 @@
   "clusters": [],
   "ok": false
  },
- "عامر عبدالله": {
-  "cands": 5,
-  "clusters": [
-   [
-    "sa24.co",
-    "snapchat.com",
-    "tahiamasr.com"
-   ]
-  ],
-  "ok": true
+ "عائد العصيمي": {
+  "cands": 0,
+  "clusters": [],
+  "ok": false
  },
  "عانر الخوذيري": {
   "cands": 0,
@@ -113,11 +107,38 @@
   "clusters": [],
   "ok": false
  },
+ "عبد العزيز الزيد": {
+  "cands": 0,
+  "clusters": [],
+  "ok": false
+ },
+ "عبد العزيز السبر": {
+  "cands": 0,
+  "clusters": [],
+  "ok": false
+ },
+ "عبد الله الشهري": {
+  "cands": 0,
+  "clusters": [],
+  "ok": false
+ },
  "عبد الله الغامدي": {
-  "cands": 2,
+  "cands": 3,
   "clusters": [
    [
     "eremnews.com"
+   ]
+  ],
+  "ok": false
+ },
+ "عبد الله المحيسن": {
+  "cands": 2,
+  "clusters": [
+   [
+    "aawsat.com"
+   ],
+   [
+    "aawsat.com"
    ]
   ],
   "ok": false
@@ -158,7 +179,34 @@
   ],
   "ok": false
  },
+ "عيسى الحربي": {
+  "cands": 0,
+  "clusters": [],
+  "ok": false
+ },
+ "غازي العمري": {
+  "cands": 4,
+  "clusters": [
+   [
+    "shazam.com"
+   ],
+   [
+    "urlebird.com"
+   ]
+  ],
+  "ok": false
+ },
+ "فهد الدريبي": {
+  "cands": 0,
+  "clusters": [],
+  "ok": false
+ },
  "فهد عريشي": {
+  "cands": 0,
+  "clusters": [],
+  "ok": false
+ },
+ "فيصل الهندي": {
   "cands": 0,
   "clusters": [],
   "ok": false
@@ -179,6 +227,11 @@
   "ok": false
  },
  "مةسى عيد": {
+  "cands": 0,
+  "clusters": [],
+  "ok": false
+ },
+ "محمد أبو كبدة": {
   "cands": 0,
   "clusters": [],
   "ok": false
@@ -267,6 +320,11 @@
   "ok": false
  },
  "هامر الخوذيري": {
+  "cands": 0,
+  "clusters": [],
+  "ok": false
+ },
+ "هيكل الصغير": {
   "cands": 0,
   "clusters": [],
   "ok": false
