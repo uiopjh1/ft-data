@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T23:15:54.430Z",
+ "at": "2026-12-06T23:16:43.265Z",
  "results": [
   {
    "en": "Alan Shearer",
@@ -995,17 +995,6 @@
    "picked": "wikipedia"
   },
   {
-   "en": "Zico",
-   "ar": "زيكو",
-   "tried": {
-    "wikipedia": {
-     "ok": false,
-     "why": "العنوان لا يطابق: Zico (footballer)"
-    }
-   },
-   "picked": null
-  },
-  {
    "en": "Raul",
    "ar": "راؤول",
    "tried": {
@@ -1016,10 +1005,20 @@
     }
    },
    "picked": "wikipedia"
+  },
+  {
+   "en": "Zico",
+   "ar": "زيكو",
+   "tried": {
+    "wikipedia": {
+     "ok": true,
+     "name": "Zico (footballer)",
+     "bytes": 39383
+    }
+   },
+   "picked": "wikipedia"
   }
  ],
- "found": 50,
- "missing": [
-  "Zico"
- ]
+ "found": 51,
+ "missing": []
 }
