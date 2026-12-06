@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T23:15:03.917Z",
+ "at": "2026-12-06T23:15:54.430Z",
  "results": [
   {
    "en": "Alan Shearer",
@@ -971,17 +971,6 @@
    "picked": "fotmob"
   },
   {
-   "en": "Zico",
-   "ar": "زيكو",
-   "tried": {
-    "wikipedia": {
-     "ok": false,
-     "why": "صفحة توضيحية"
-    }
-   },
-   "picked": null
-  },
-  {
    "en": "Romario",
    "ar": "روماريو",
    "tried": {
@@ -994,17 +983,6 @@
    "picked": "wikipedia"
   },
   {
-   "en": "Raul",
-   "ar": "راؤول",
-   "tried": {
-    "wikipedia": {
-     "ok": false,
-     "why": "summary فارغ"
-    }
-   },
-   "picked": null
-  },
-  {
    "en": "Michel Platini",
    "ar": "ميشيل بلاتيني",
    "tried": {
@@ -1015,11 +993,33 @@
     }
    },
    "picked": "wikipedia"
+  },
+  {
+   "en": "Zico",
+   "ar": "زيكو",
+   "tried": {
+    "wikipedia": {
+     "ok": false,
+     "why": "العنوان لا يطابق: Zico (footballer)"
+    }
+   },
+   "picked": null
+  },
+  {
+   "en": "Raul",
+   "ar": "راؤول",
+   "tried": {
+    "wikipedia": {
+     "ok": true,
+     "name": "Raúl González",
+     "bytes": 25511
+    }
+   },
+   "picked": "wikipedia"
   }
  ],
- "found": 49,
+ "found": 50,
  "missing": [
-  "Zico",
-  "Raul"
+  "Zico"
  ]
 }

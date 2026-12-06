@@ -351,6 +351,14 @@
    "url": "https://images.fotmob.com/image_resources/playerimages/30631.png",
    "file": "legend_photos/frank-lampard.png",
    "name": "Frank Lampard"
+  },
+  "Raul": {
+   "ar": "راؤول",
+   "src": "wikipedia",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/25th_Laureus_World_Sports_Awards_-_Ra%C3%BAl_-_240422_132916-2_%28cropped%29.jpg/330px-25th_Laureus_World_Sports_Awards_-_Ra%C3%BAl_-_240422_132916-2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "legend_photos/raul.jpg",
+   "name": "Raúl González",
+   "license": "ويكيبيديا / ويكيميديا كومنز: تُراجَع الرخصة"
   }
  },
  "asOf": "2026-12-06"
