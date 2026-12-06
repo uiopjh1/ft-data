@@ -1,0 +1,98 @@
+// يجهّز صور لاعبي أسئلة الترتيب (ومنهم المعتزلون) مسبقًا: يجرّب FotMob ثم Sofascore ثم ويكيبيديا،
+// يتأكد أن الصورة تُحمَّل فعلًا، ويكتب النتيجة في legend_photos.json مع تقرير بكل مصدر جُرِّب.
+// يُشغَّل على خوادم GitHub. التطبيق يقرأ legend_photos.json فقط ولا يبحث أثناء اللعب.
+import fs from 'fs';
+const H = { 'user-agent': 'Mozilla/5.0 (FTapp/1.0; github uiopjh1)', accept: 'application/json' };
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const nz = (s) => { let t = String(s || '').toLowerCase(); try { t = t.normalize('NFD').replace(/[̀-ͯ]/g, ''); } catch (e) {} return t.replace(/[^a-z ]/g, ' ').replace(/\s+/g, ' ').trim(); };
+const tk = (s) => nz(s).split(' ').filter(Boolean);
+const PLAYERS = JSON.parse(fs.readFileSync('legend_players.json', 'utf8'));
+const out = fs.existsSync('legend_photos.json') ? JSON.parse(fs.readFileSync('legend_photos.json', 'utf8')) : { photos: {} };
+if (!out.photos) out.photos = {};
+const rep = { at: new Date().toISOString(), results: [] };
+
+async function get(u, asJson) {
+  for (let i = 0; i < 3; i++) {
+    try {
+      const r = await fetch(u, { headers: H });
+      if (r.ok) return asJson ? await r.json() : r;
+      if (r.status === 404 || r.status === 400 || r.status === 403) return null;
+    } catch (e) { /* retry */ }
+    await sleep(1200 * (i + 1));
+  }
+  return null;
+}
+async function imgOk(url) {
+  const r = await get(url, false);
+  if (!r) return null;
+  const ct = r.headers.get('content-type') || '';
+  if (!/image/.test(ct)) return null;
+  const n = (await r.arrayBuffer()).byteLength;
+  return n > 3000 ? n : null;
+}
+// الاسم يطابق إذا ظهر آخر اسم (واسم أول إن وُجد) في الاسم المرشح
+function nameHit(want, got) {
+  const w = tk(want), g = new Set(tk(got));
+  if (!w.length || !g.size) return false;
+  const last = w[w.length - 1];
+  if (w.length === 1) return g.has(last);
+  return g.has(last) && (g.has(w[0]) || [...g].some((x) => x[0] === w[0][0] && x.length <= 2));
+}
+const SRC = {
+  async fotmob(p) {
+    const j = await get('https://apigw.fotmob.com/searchapi/suggest?term=' + encodeURIComponent(p.en) + '&lang=en', true);
+    const opts = [];
+    for (const g of (j && j.squadMemberSuggest) || []) for (const o of g.options || []) opts.push(o);
+    for (const o of opts) {
+      const [nm, id] = String(o.text || '').split('|');
+      if (!id || !nameHit(p.en, nm)) continue;
+      const url = 'https://images.fotmob.com/image_resources/playerimages/' + id + '.png';
+      const n = await imgOk(url);
+      if (n) return { url, id, name: nm, bytes: n };
+    }
+    return null;
+  },
+  async sofascore(p) {
+    const j = await get('https://api.sofascore.com/api/v1/search/players?q=' + encodeURIComponent(p.en), true)
+      || await get('https://api.sofascore.app/api/v1/search/players?q=' + encodeURIComponent(p.en), true);
+    const rs = (j && (j.results || [])).map((x) => x.entity || x).filter((x) => x && x.id);
+    for (const e of rs) {
+      if (!nameHit(p.en, e.name)) continue;
+      const url = 'https://api.sofascore.app/api/v1/player/' + e.id + '/image';
+      const n = await imgOk(url);
+      if (n) return { url, id: e.id, name: e.name, bytes: n };
+    }
+    return null;
+  },
+  async wikipedia(p) {
+    const title = p.wiki || p.en;
+    const j = await get('https://en.wikipedia.org/api/rest_v1/page/summary/' + encodeURIComponent(title.replace(/ /g, '_')), true);
+    if (!j || j.type === 'disambiguation') return null;
+    const blob = nz((j.description || '') + ' ' + (j.extract || '').slice(0, 300));
+    if (!/football|soccer|footballer/.test(blob)) return null;
+    if (!nameHit(p.en, j.title || '')) return null;
+    const url = j.thumbnail && j.thumbnail.source;
+    if (!url) return null;
+    const big = url.replace(/\/\d+px-/, '/400px-');
+    const n = await imgOk(big);
+    if (n) return { url: big, name: j.title, bytes: n, license: 'ويكيبيديا / ويكيميديا كومنز: تُراجَع الرخصة' };
+    return null;
+  },
+};
+for (const p of PLAYERS) {
+  const r = { en: p.en, ar: p.ar, tried: {} };
+  let pick = null;
+  for (const k of ['fotmob', 'sofascore', 'wikipedia']) {
+    try { const x = await SRC[k](p); r.tried[k] = x ? { ok: true, name: x.name, bytes: x.bytes } : { ok: false }; if (x && !pick) pick = { src: k, ...x }; } catch (e) { r.tried[k] = { ok: false, err: String(e.message || e).slice(0, 80) }; }
+    await sleep(300);
+  }
+  if (pick) out.photos[p.en] = { ar: p.ar, src: pick.src, url: pick.url, name: pick.name, ...(pick.license ? { license: pick.license } : {}) };
+  r.picked = pick ? pick.src : null;
+  rep.results.push(r);
+}
+rep.found = rep.results.filter((x) => x.picked).length;
+rep.missing = rep.results.filter((x) => !x.picked).map((x) => x.en);
+out.asOf = rep.at.slice(0, 10);
+fs.writeFileSync('legend_photos.json', JSON.stringify(out, null, 1));
+fs.writeFileSync('legend_photos_report.json', JSON.stringify(rep, null, 1));
+console.log('found', rep.found, '/', PLAYERS.length, 'missing:', rep.missing.join(', '));
