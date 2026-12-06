@@ -1,6 +1,6 @@
 {
  "steps": [],
- "pageLen": 294117,
+ "pageLen": 294120,
  "season": "2026",
  "teams": 20,
  "sub": "laliga-easports-2026",
@@ -30,6 +30,7 @@
   "elche-c-f:Kevin J.",
   "elche-c-f:Lemar",
   "elche-c-f:Rubén S.",
+  "elche-c-f:Piera",
   "elche-c-f:Minguez",
   "elche-c-f:Luis Pastur",
   "fc-barcelona:Gabriel Jesus",
@@ -44,8 +45,7 @@
   "getafe-cf:Danfakha",
   "getafe-cf:Mady M",
   "getafe-cf:B. Gassama",
-  "levante-ud:Luismi Perez",
-  "levante-ud:Aldiyar"
+  "levante-ud:Luismi Perez"
  ],
  "playersN": 603,
  "silhouettes": [
