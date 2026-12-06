@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T22:57:27.891Z",
+ "at": "2026-12-06T23:06:09.888Z",
  "results": [
   {
    "en": "Alan Shearer",
@@ -36,7 +36,9 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Wayne Rooney",
+     "bytes": 40518
     }
    },
    "picked": "fotmob"
@@ -55,7 +57,9 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Thierry Henry",
+     "bytes": 37554
     }
    },
    "picked": "fotmob"
@@ -74,7 +78,9 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Lionel Messi",
+     "bytes": 47898
     }
    },
    "picked": "fotmob"
@@ -93,7 +99,9 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Cristiano Ronaldo",
+     "bytes": 56342
     }
    },
    "picked": "fotmob"
@@ -112,7 +120,9 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Karim Benzema",
+     "bytes": 47880
     }
    },
    "picked": "fotmob"
@@ -129,29 +139,31 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Telmo Zarra",
+     "bytes": 62267
     }
    },
-   "picked": null
+   "picked": "wikipedia"
   },
   {
    "en": "Eusebio",
    "ar": "أوزيبيو",
    "tried": {
     "fotmob": {
-     "ok": true,
-     "name": "Eusebio Di Francesco",
-     "bytes": 18674
+     "ok": false
     },
     "sofascore": {
      "ok": false,
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Eusébio",
+     "bytes": 51940
     }
    },
-   "picked": "fotmob"
+   "picked": "wikipedia"
   },
   {
    "en": "Johan Cruyff",
@@ -165,10 +177,12 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Johan Cruyff",
+     "bytes": 28398
     }
    },
-   "picked": null
+   "picked": "wikipedia"
   },
   {
    "en": "Diego Maradona",
@@ -184,7 +198,9 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Diego Maradona",
+     "bytes": 59017
     }
    },
    "picked": "fotmob"
@@ -194,9 +210,7 @@
    "ar": "زيكو",
    "tried": {
     "fotmob": {
-     "ok": true,
-     "name": "Mostafa Zico",
-     "bytes": 18392
+     "ok": false
     },
     "sofascore": {
      "ok": false,
@@ -206,7 +220,7 @@
      "ok": false
     }
    },
-   "picked": "fotmob"
+   "picked": null
   },
   {
    "en": "Romario",
@@ -214,15 +228,17 @@
    "tried": {
     "fotmob": {
      "ok": true,
-     "name": "Romario Cunha",
-     "bytes": 16602
+     "name": "Romário",
+     "bytes": 20895
     },
     "sofascore": {
      "ok": false,
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Romário",
+     "bytes": 52394
     }
    },
    "picked": "fotmob"
@@ -258,10 +274,12 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Paolo Maldini",
+     "bytes": 27911
     }
    },
-   "picked": null
+   "picked": "wikipedia"
   },
   {
    "en": "Cafu",
@@ -277,7 +295,9 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Cafu",
+     "bytes": 32893
     }
    },
    "picked": "fotmob"
@@ -296,7 +316,9 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Luís Figo",
+     "bytes": 48525
     }
    },
    "picked": "fotmob"
@@ -315,7 +337,9 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Fabio Cannavaro",
+     "bytes": 30191
     }
    },
    "picked": "fotmob"
@@ -325,9 +349,7 @@
    "ar": "راؤول",
    "tried": {
     "fotmob": {
-     "ok": true,
-     "name": "Raúl Asencio",
-     "bytes": 19441
+     "ok": false
     },
     "sofascore": {
      "ok": false,
@@ -337,7 +359,7 @@
      "ok": false
     }
    },
-   "picked": "fotmob"
+   "picked": null
   },
   {
    "en": "Carles Puyol",
@@ -353,7 +375,9 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Carles Puyol",
+     "bytes": 38982
     }
    },
    "picked": "fotmob"
@@ -372,7 +396,9 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Francesco Totti",
+     "bytes": 38524
     }
    },
    "picked": "fotmob"
@@ -391,7 +417,9 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Iker Casillas",
+     "bytes": 33820
     }
    },
    "picked": "fotmob"
@@ -410,7 +438,9 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Cesc Fàbregas",
+     "bytes": 43156
     }
    },
    "picked": "fotmob"
@@ -421,8 +451,8 @@
    "tried": {
     "fotmob": {
      "ok": true,
-     "name": "Xavi Espart",
-     "bytes": 19743
+     "name": "Xavi Hernández",
+     "bytes": 11736
     },
     "sofascore": {
      "ok": false,
@@ -448,7 +478,9 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "David Villa",
+     "bytes": 40297
     }
    },
    "picked": "fotmob"
@@ -467,7 +499,9 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Wesley Sneijder",
+     "bytes": 34906
     }
    },
    "picked": "fotmob"
@@ -486,7 +520,9 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Sergio Agüero",
+     "bytes": 55517
     }
    },
    "picked": "fotmob"
@@ -505,7 +541,9 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Eden Hazard",
+     "bytes": 54810
     }
    },
    "picked": "fotmob"
@@ -524,7 +562,9 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Alisson Becker",
+     "bytes": 52028
     }
    },
    "picked": "fotmob"
@@ -543,7 +583,9 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Vinícius Júnior",
+     "bytes": 46382
     }
    },
    "picked": "fotmob"
@@ -562,7 +604,9 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Pedri",
+     "bytes": 48728
     }
    },
    "picked": "fotmob"
@@ -581,7 +625,9 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Jude Bellingham",
+     "bytes": 40216
     }
    },
    "picked": "fotmob"
@@ -600,7 +646,9 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Declan Rice",
+     "bytes": 42992
     }
    },
    "picked": "fotmob"
@@ -619,7 +667,9 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Phil Foden",
+     "bytes": 40107
     }
    },
    "picked": "fotmob"
@@ -638,7 +688,9 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Bukayo Saka",
+     "bytes": 38609
     }
    },
    "picked": "fotmob"
@@ -657,7 +709,9 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Kylian Mbappé",
+     "bytes": 67987
     }
    },
    "picked": "fotmob"
@@ -676,7 +730,9 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Erling Haaland",
+     "bytes": 39719
     }
    },
    "picked": "fotmob"
@@ -695,7 +751,9 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Lamine Yamal",
+     "bytes": 50216
     }
    },
    "picked": "fotmob"
@@ -714,7 +772,9 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Ronaldinho",
+     "bytes": 28667
     }
    },
    "picked": "fotmob"
@@ -733,7 +793,9 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Manuel Neuer",
+     "bytes": 41210
     }
    },
    "picked": "fotmob"
@@ -752,7 +814,9 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Robert Lewandowski",
+     "bytes": 39070
     }
    },
    "picked": "fotmob"
@@ -771,7 +835,9 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Gianluigi Buffon",
+     "bytes": 44272
     }
    },
    "picked": "fotmob"
@@ -788,10 +854,12 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Paco Gento",
+     "bytes": 34291
     }
    },
-   "picked": null
+   "picked": "wikipedia"
   },
   {
    "en": "Michel Platini",
@@ -826,10 +894,12 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Franz Beckenbauer",
+     "bytes": 57876
     }
    },
-   "picked": null
+   "picked": "wikipedia"
   },
   {
    "en": "Zinedine Zidane",
@@ -845,7 +915,9 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Zinedine Zidane",
+     "bytes": 31041
     }
    },
    "picked": "fotmob"
@@ -864,7 +936,9 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Harry Kane",
+     "bytes": 41475
     }
    },
    "picked": "fotmob"
@@ -883,7 +957,9 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Rodri",
+     "bytes": 45192
     }
    },
    "picked": "fotmob"
@@ -921,7 +997,9 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Gareth Barry",
+     "bytes": 27566
     }
    },
    "picked": "fotmob"
@@ -961,18 +1039,17 @@
      "err": "Cannot read properties of null (reading 'map')"
     },
     "wikipedia": {
-     "ok": false
+     "ok": true,
+     "name": "Frank Lampard",
+     "bytes": 45532
     }
    },
    "picked": "fotmob"
   }
  ],
- "found": 46,
+ "found": 49,
  "missing": [
-  "Telmo Zarra",
-  "Johan Cruyff",
-  "Paolo Maldini",
-  "Francisco Gento",
-  "Franz Beckenbauer"
+  "Zico",
+  "Raul"
  ]
 }

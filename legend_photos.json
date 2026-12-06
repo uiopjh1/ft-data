@@ -4,277 +4,350 @@
    "ar": "آلان شيرر",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/31218.png",
+   "file": "legend_photos/alan-shearer.png",
    "name": "Alan Shearer"
   },
   "Wayne Rooney": {
    "ar": "واين روني",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/30829.png",
+   "file": "legend_photos/wayne-rooney.png",
    "name": "Wayne Rooney"
   },
   "Thierry Henry": {
    "ar": "تييري هنري",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/30626.png",
+   "file": "legend_photos/thierry-henry.png",
    "name": "Thierry Henry"
   },
   "Lionel Messi": {
    "ar": "ليونيل ميسي",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/30981.png",
+   "file": "legend_photos/lionel-messi.png",
    "name": "Lionel Messi"
   },
   "Cristiano Ronaldo": {
    "ar": "كريستيانو رونالدو",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/30893.png",
+   "file": "legend_photos/cristiano-ronaldo.png",
    "name": "Cristiano Ronaldo"
   },
   "Karim Benzema": {
    "ar": "كريم بنزيما",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/26166.png",
+   "file": "legend_photos/karim-benzema.png",
    "name": "Karim Benzema"
+  },
+  "Telmo Zarra": {
+   "ar": "تيلمو زارا",
+   "src": "wikipedia",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Telmo_Zarra%2C_Estadio%2C_1950-07-29_%28376%29.jpg/330px-Telmo_Zarra%2C_Estadio%2C_1950-07-29_%28376%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "legend_photos/telmo-zarra.jpg",
+   "name": "Telmo Zarra",
+   "license": "ويكيبيديا / ويكيميديا كومنز: تُراجَع الرخصة"
   },
   "Eusebio": {
    "ar": "أوزيبيو",
-   "src": "fotmob",
-   "url": "https://images.fotmob.com/image_resources/playerimages/5615.png",
-   "name": "Eusebio Di Francesco"
+   "src": "wikipedia",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Eusebio_en_1973.jpg/330px-Eusebio_en_1973.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "legend_photos/eusebio.jpg",
+   "name": "Eusébio",
+   "license": "ويكيبيديا / ويكيميديا كومنز: تُراجَع الرخصة"
+  },
+  "Johan Cruyff": {
+   "ar": "يوهان كرويف",
+   "src": "wikipedia",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Johan_Cruijff_%281974%29.jpg/330px-Johan_Cruijff_%281974%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "legend_photos/johan-cruyff.jpg",
+   "name": "Johan Cruyff",
+   "license": "ويكيبيديا / ويكيميديا كومنز: تُراجَع الرخصة"
   },
   "Diego Maradona": {
    "ar": "دييغو مارادونا",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/158546.png",
+   "file": "legend_photos/diego-maradona.png",
    "name": "Diego Maradona"
-  },
-  "Zico": {
-   "ar": "زيكو",
-   "src": "fotmob",
-   "url": "https://images.fotmob.com/image_resources/playerimages/1426403.png",
-   "name": "Mostafa Zico"
   },
   "Romario": {
    "ar": "روماريو",
    "src": "fotmob",
-   "url": "https://images.fotmob.com/image_resources/playerimages/1971225.png",
-   "name": "Romario Cunha"
+   "url": "https://images.fotmob.com/image_resources/playerimages/1083639.png",
+   "file": "legend_photos/romario.png",
+   "name": "Romário"
   },
   "Dennis Bergkamp": {
    "ar": "دينيس بركامب",
    "src": "wikipedia",
    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Dennis_Bergkamp_2014_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "legend_photos/dennis-bergkamp.jpg",
    "name": "Dennis Bergkamp",
+   "license": "ويكيبيديا / ويكيميديا كومنز: تُراجَع الرخصة"
+  },
+  "Paolo Maldini": {
+   "ar": "باولو مالديني",
+   "src": "wikipedia",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Paolo_Maldini_AC_Milan_Technical_director_2018.jpg/330px-Paolo_Maldini_AC_Milan_Technical_director_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "legend_photos/paolo-maldini.jpg",
+   "name": "Paolo Maldini",
    "license": "ويكيبيديا / ويكيميديا كومنز: تُراجَع الرخصة"
   },
   "Cafu": {
    "ar": "كافو",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/40618.png",
+   "file": "legend_photos/cafu.png",
    "name": "Cafu"
   },
   "Luis Figo": {
    "ar": "لويس فيغو",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/30696.png",
+   "file": "legend_photos/luis-figo.png",
    "name": "Luis Figo"
   },
   "Fabio Cannavaro": {
    "ar": "فابيو كانافارو",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/34520.png",
+   "file": "legend_photos/fabio-cannavaro.png",
    "name": "Fabio Cannavaro"
-  },
-  "Raul": {
-   "ar": "راؤول",
-   "src": "fotmob",
-   "url": "https://images.fotmob.com/image_resources/playerimages/1580528.png",
-   "name": "Raúl Asencio"
   },
   "Carles Puyol": {
    "ar": "كارلوس بويول",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/30661.png",
+   "file": "legend_photos/carles-puyol.png",
    "name": "Carles Puyol"
   },
   "Francesco Totti": {
    "ar": "فرانشيسكو توتي",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/30714.png",
+   "file": "legend_photos/francesco-totti.png",
    "name": "Francesco Totti"
   },
   "Iker Casillas": {
    "ar": "إيكر كاسياس",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/30657.png",
+   "file": "legend_photos/iker-casillas.png",
    "name": "Iker Casillas"
   },
   "Cesc Fabregas": {
    "ar": "سيسك فابريغاس",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/30613.png",
+   "file": "legend_photos/cesc-fabregas.png",
    "name": "Cesc Fàbregas"
   },
   "Xavi": {
    "ar": "تشافي",
    "src": "fotmob",
-   "url": "https://images.fotmob.com/image_resources/playerimages/1815149.png",
-   "name": "Xavi Espart"
+   "url": "https://images.fotmob.com/image_resources/playerimages/39854.png",
+   "file": "legend_photos/xavi.png",
+   "name": "Xavi Hernández"
   },
   "David Villa": {
    "ar": "دافيد فيا",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/30909.png",
+   "file": "legend_photos/david-villa.png",
    "name": "David Villa"
   },
   "Wesley Sneijder": {
    "ar": "ويسلي شنايدر",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/30878.png",
+   "file": "legend_photos/wesley-sneijder.png",
    "name": "Wesley Sneijder"
   },
   "Sergio Aguero": {
    "ar": "سيرجيو أغويرو",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/37412.png",
+   "file": "legend_photos/sergio-aguero.png",
    "name": "Sergio Agüero"
   },
   "Eden Hazard": {
    "ar": "إيدين هازارد",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/107417.png",
+   "file": "legend_photos/eden-hazard.png",
    "name": "Eden Hazard"
   },
   "Alisson Becker": {
    "ar": "أليسون بيكر",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/319784.png",
+   "file": "legend_photos/alisson-becker.png",
    "name": "Alisson Becker"
   },
   "Vinicius Junior": {
    "ar": "فينيسيوس جونيور",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/846033.png",
+   "file": "legend_photos/vinicius-junior.png",
    "name": "Vinícius Júnior"
   },
   "Pedri": {
    "ar": "بيدري",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/1083323.png",
+   "file": "legend_photos/pedri.png",
    "name": "Pedri"
   },
   "Jude Bellingham": {
    "ar": "جود بيلينغهام",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/1077894.png",
+   "file": "legend_photos/jude-bellingham.png",
    "name": "Jude Bellingham"
   },
   "Declan Rice": {
    "ar": "ديكلان رايس",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/654096.png",
+   "file": "legend_photos/declan-rice.png",
    "name": "Declan Rice"
   },
   "Phil Foden": {
    "ar": "فيل فودين",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/815006.png",
+   "file": "legend_photos/phil-foden.png",
    "name": "Phil Foden"
   },
   "Bukayo Saka": {
    "ar": "بوكايو ساكا",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/961995.png",
+   "file": "legend_photos/bukayo-saka.png",
    "name": "Bukayo Saka"
   },
   "Kylian Mbappe": {
    "ar": "كيليان مبابي",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/701154.png",
+   "file": "legend_photos/kylian-mbappe.png",
    "name": "Kylian Mbappé"
   },
   "Erling Haaland": {
    "ar": "إرلينغ هالاند",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/737066.png",
+   "file": "legend_photos/erling-haaland.png",
    "name": "Erling Haaland"
   },
   "Lamine Yamal": {
    "ar": "لامين يامال",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/1467236.png",
+   "file": "legend_photos/lamine-yamal.png",
    "name": "Lamine Yamal"
   },
   "Ronaldinho": {
    "ar": "رونالدينيو",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/30743.png",
+   "file": "legend_photos/ronaldinho.png",
    "name": "Ronaldinho"
   },
   "Manuel Neuer": {
    "ar": "مانويل نوير",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/27299.png",
+   "file": "legend_photos/manuel-neuer.png",
    "name": "Manuel Neuer"
   },
   "Robert Lewandowski": {
    "ar": "روبرت ليفاندوفسكي",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/93447.png",
+   "file": "legend_photos/robert-lewandowski.png",
    "name": "Robert Lewandowski"
   },
   "Gianluigi Buffon": {
    "ar": "جيانلويجي بوفون",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/30717.png",
+   "file": "legend_photos/gianluigi-buffon.png",
    "name": "Gianluigi Buffon"
+  },
+  "Francisco Gento": {
+   "ar": "فرانسيسكو خينتو",
+   "src": "wikipedia",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/V.l.n.r._Amancio%2C_Miguel_Mu%C3%B1oz_%28trainer%29%2C_Gento%2C_Bestanddeelnr_924-4486_%28Gento_cropped%29.jpg/330px-V.l.n.r._Amancio%2C_Miguel_Mu%C3%B1oz_%28trainer%29%2C_Gento%2C_Bestanddeelnr_924-4486_%28Gento_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "legend_photos/francisco-gento.jpg",
+   "name": "Paco Gento",
+   "license": "ويكيبيديا / ويكيميديا كومنز: تُراجَع الرخصة"
   },
   "Michel Platini": {
    "ar": "ميشيل بلاتيني",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/72152.png",
+   "file": "legend_photos/michel-platini.png",
    "name": "Michel Platini"
+  },
+  "Franz Beckenbauer": {
+   "ar": "فرانتس بكنباور",
+   "src": "wikipedia",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Franz_Beckenbauer_%281975%29.jpg/330px-Franz_Beckenbauer_%281975%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "legend_photos/franz-beckenbauer.jpg",
+   "name": "Franz Beckenbauer",
+   "license": "ويكيبيديا / ويكيميديا كومنز: تُراجَع الرخصة"
   },
   "Zinedine Zidane": {
    "ar": "زين الدين زيدان",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/38422.png",
+   "file": "legend_photos/zinedine-zidane.png",
    "name": "Zinédine Zidane"
   },
   "Harry Kane": {
    "ar": "هاري كين",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/194165.png",
+   "file": "legend_photos/harry-kane.png",
    "name": "Harry Kane"
   },
   "Rodri": {
    "ar": "رودري",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/675088.png",
+   "file": "legend_photos/rodri.png",
    "name": "Rodri"
   },
   "Gavi": {
    "ar": "غافي",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/1279040.png",
+   "file": "legend_photos/gavi.png",
    "name": "Gavi"
   },
   "Gareth Barry": {
    "ar": "غاريث باري",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/23782.png",
+   "file": "legend_photos/gareth-barry.png",
    "name": "Gareth Barry"
   },
   "Ryan Giggs": {
    "ar": "ريان غيغز",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/24154.png",
+   "file": "legend_photos/ryan-giggs.png",
    "name": "Ryan Giggs"
   },
   "Frank Lampard": {
    "ar": "فرانك لامبارد",
    "src": "fotmob",
    "url": "https://images.fotmob.com/image_resources/playerimages/30631.png",
+   "file": "legend_photos/frank-lampard.png",
    "name": "Frank Lampard"
   }
  },
