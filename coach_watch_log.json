@@ -1,5 +1,5 @@
 {
- "t": "2026-12-06T04:12:29.734992",
+ "t": "2026-12-06T13:50:46.400813",
  "seen": [
   {
    "club": "Al Riyadh",
@@ -10,23 +10,41 @@
    ]
   },
   {
-   "club": "Stade Rennais",
-   "type": "hire",
-   "n": 2,
+   "club": "Manchester United",
+   "type": "sack",
+   "n": 1,
    "hosts": [
-    "footmercato.net",
-    "gazzetta.it"
+    "mirror.co.uk"
+   ]
+  },
+  {
+   "club": "Napoli",
+   "type": "sack",
+   "n": 3,
+   "hosts": [
+    "gazzetta.it",
+    "ca.sports.yahoo.com",
+    "football-italia.net"
    ]
   }
  ],
  "eu": [
   {
-   "club": "Stade Rennais",
-   "type": "hire",
-   "n": 2,
+   "club": "Manchester United",
+   "type": "sack",
+   "n": 1,
    "hosts": [
-    "footmercato.net",
-    "gazzetta.it"
+    "mirror.co.uk"
+   ]
+  },
+  {
+   "club": "Napoli",
+   "type": "sack",
+   "n": 3,
+   "hosts": [
+    "gazzetta.it",
+    "ca.sports.yahoo.com",
+    "football-italia.net"
    ]
   }
  ]

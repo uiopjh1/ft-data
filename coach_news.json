@@ -1,21 +1,26 @@
 {
- "updated": 1796530395153,
+ "updated": 1796565092977,
  "items": [
   {
-   "club": "Stade Rennais",
+   "club": "Napoli",
    "club_ar": "",
-   "type": "hire",
-   "first": "2026-12-03T10:10:00",
+   "type": "sack",
+   "first": "2026-12-06T08:16:00",
    "sources": [
     {
-     "host": "footmercato.net",
-     "title": "Rennes : ça patine pour le nouvel entraîneur… - Foot Mercato",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSlNfbnJNZ2tUMkhpN0ptTVdSaXZUOWtJVzBJTnphQzl4TWVJNEZacVRnUHUxVDgtbWpHdVZtdGtsSmRacWs0bm5UeUhMRTR6UXNYLUdpaC1lMDk4RDN1Mjl3dWpWMjdlcTVRWDhDekFhT21oTVdibTRrN3UwX0NCa3RfeU1sbFFsWjc2STEzV2tYUXZza3c?oc=5"
+     "host": "gazzetta.it",
+     "title": "Napoli in crisis, Allegri is doing even worse than Garcia: two years ago less was enough for the sack - La Gazzetta dello Sport",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNa00xTC1lR3dvV1hyY0NVakRITDk2LTBROVlscVVIWmNtVXdya0VJY09xbGtrSmpYV01ucGtFdzFiVEU3NUY2MDN2Y0RMOE4yY3p1dC1scTQwUFNTRzMzRzdaSUhaRzFJdEJvMWpBbFhjRklZMmRCN1NGc0NLdG9Zb1lGelg1akJNd3ZOM0pORWhrQVo4Ykc0N3VLNU1PZXdlTmxhR1Vpbks1cGFfZHNsUTk5amMzWEh0UENwR1NGUGVQLUpncnfSAcsBQVVfeXFMTnRKbzNyMUlsVEVVQm5yWjdxMkwwTG82WnlHNVByM0hoWXpqU1pSVDlGdkdqOGpPdjJqVkUzQzJ4MlJaaF9wdU5yUkwyeGhSZ3NBMlRrbUp5M3dJcXVhQUpnc1MtMUFyOUxPZVFtVWpjWWpoY0UxMF9PUXQySVlfYmdnV0hWeUxpV1QxMmdETlVyeFJEcUR4MnJpM1FadGRIZy1pWnJsOHlfdEZXdjBaRWJtNzBKRkNuNVNQOThZSXRoNDNyY0tXYm9jNVU?oc=5"
     },
     {
-     "host": "gazzetta.it",
-     "title": "Rennes hunt for new manager: Thiago Motta in pole position amid boardroom tensions and grand ambitions - La Gazzetta dello Sport",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWlNfOHFpS1VyX0NjTl9RWExSWS1GNzZDV2Y4LTJZSmVOcGtQcG00ckxLYnZCanU3bjRFaXRZMjAzeUFPekN3U0N6UDJ5ZmVqeXFCaEFWSTNHdjRocE9UYktpdFJNcGdKWUZ5T3BhWkRJSE5haG96dENrdXBacjlQTEVPMHdmRzB1MXR0SjhPeUsxbzhfZTJKMWQxV0FKWU13T1FBaTBTOThyYkFTaGN2SDhR0gGyAUFVX3lxTE5aU184cWlLVXJfQ2NOX1FYTFJZLUY3NkNXZjgtMllKZU5wa1BwbTRyTEtidkJqdTduNEVpdFkyMDN5QU96Q3dTQ3pQMnlmZWp5cUJoQVZJM0d2NGhwT1RiS2l0Uk1wZ0pZRnlPcGFaRElITmFob3p0Q2t1cFpyOVBMRU8wd2ZHMHUxdHRKOE95SzFvOF9lMkoxZDFXQUpZTXdPUUFpMFM5OHJiQVNoY3ZIOFE?oc=5"
+     "host": "ca.sports.yahoo.com",
+     "title": "🚨 Napoli, Allegri at risk: backing, the sack or resignation, the latest - Yahoo",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLWMwbFRFc2cyRzk3X3diRTVZY2FlWXpkM0hqX2FoQjUwVEpMeGNOeHFYN2ptc3ZtY21xalBrM2JCUVo5cGpfdFpVVmVVNkpCOWRTbUdvaV84YkxNTG9EdXhKVW9INWtuR1JJSEo5OTFja3B3N2gwbE4zYm5OekYwSFNjYWx6X0U?oc=5"
+    },
+    {
+     "host": "football-italia.net",
+     "title": "De Laurentiis concerned as Allegri refuses to resign amid Napoli crisis - Football Italia",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VbDZGcGZSOFNmU3FXWlp3LU0xeTVJQWZJcks5SUJRdE44Vmh0YU5KdjJWRlNqd2Q0MC1xbi1GZFRORTZyMGV2RUdDR3pvSXBTVmFSZU1XUnVLRUNrWDhGVnZheEhUbjNrT3JMODd5S2twdjhmQjRodFlQc0rSAYIBQVVfeXFMTlVjcUQ3NS1Ja0Qza0otb21DVGlqdEhaUEtaOHlKekNxQVk4RGdpb0xXS0MzQVlJOW90QnRHZkxiQldzcERJSzFHV1M1SDFGSGkwaTNGWno4YmhsUEM4dERiZzlOcnlVVjg1ZkpWYWhralI3aXd3RExsUUlzWHJ5MWdtZw?oc=5"
     }
    ]
   }
