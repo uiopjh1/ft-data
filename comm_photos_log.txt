@@ -44,6 +44,7 @@
 محمد الكواليني {'cands': 0, 'clusters': [], 'ok': False}
 محمد اليعقوبي {'cands': 0, 'clusters': [], 'ok': False}
 محمد مصباح {'cands': 0, 'clusters': [], 'ok': False}
+محمد معنوزة {'cands': 0, 'clusters': [], 'ok': False}
 محمد نضال {'cands': 0, 'clusters': [], 'ok': False}
 محمود أبو الركب {'cands': 0, 'clusters': [], 'ok': False}
 مصطفى العلوان {'cands': 0, 'clusters': [], 'ok': False}
@@ -52,6 +53,3 @@
 موسى عيد {'cands': 0, 'clusters': [], 'ok': False}
 نور الدين آيت علي {'cands': 0, 'clusters': [], 'ok': False}
 نوفل باشي {'cands': 0, 'clusters': [], 'ok': False}
-هامر الخوذيري {'cands': 0, 'clusters': [], 'ok': False}
-هيكل الصغير {'cands': 0, 'clusters': [], 'ok': False}
-يزن اللبابنة {'cands': 0, 'clusters': [], 'ok': False}
