@@ -73,8 +73,8 @@
   "Toulouse FC:Théo Collin",
   "Toulouse FC:Niko Sigur",
   "Toulouse FC:Aymen Amaaouch",
-  "AJ Auxerre:Salimou Danfakha",
   "AJ Auxerre:Mohamed Coulibaly",
+  "AJ Auxerre:Salimou Danfakha",
   "AJ Auxerre:Youssef Khoudda",
   "Le Mans FC:Lenny Videira",
   "Le Mans FC:Adnane Kharroubi",
@@ -94,11 +94,12 @@
   "Havre Athletic Club:Thomas Rousseau",
   "Havre Athletic Club:Hakim Dongopandji",
   "Havre Athletic Club:Félix Mambimbi",
+  "Havre Athletic Club:Louis Moussier",
   "FC Lorient:Samir Haribou",
   "FC Lorient:Mamadou Kone",
   "Paris FC:Ibrahim Meite"
  ],
- "noImgN": 34,
+ "noImgN": 35,
  "failed": [],
  "shared": [
   "Anis Soubeir",
@@ -127,15 +128,15 @@
   "Younes Idder",
   "David Boly",
   "Adam Mouak",
-  "Arthur Bar",
   "Antoine Valero",
+  "Arthur Bar",
   "Ugo Lamare El Kadmiri",
-  "Mohamed Lamine Baradji",
-  "Mathis Clement",
   "Rayan Ouro Bang Na",
   "Hilan Hamzaoui Slimani",
+  "Anis Doubal",
   "Ibrahim Gomis",
-  "Anis Doubal"
+  "Mohamed Lamine Baradji",
+  "Mathis Clement"
  ],
  "teams": [
   {
