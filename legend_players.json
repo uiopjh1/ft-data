@@ -25,15 +25,27 @@
  },
  {
   "ar": "تيلمو زارا",
-  "en": "Telmo Zarra"
+  "en": "Telmo Zarra",
+  "alt": [
+   "Telmo Zarraonandia"
+  ],
+  "wiki": "Telmo Zarra"
  },
  {
   "ar": "أوزيبيو",
-  "en": "Eusebio"
+  "en": "Eusebio",
+  "alt": [
+   "Eusebio da Silva Ferreira"
+  ],
+  "wiki": "Eusébio"
  },
  {
   "ar": "يوهان كرويف",
-  "en": "Johan Cruyff"
+  "en": "Johan Cruyff",
+  "alt": [
+   "Johan Cruijff"
+  ],
+  "wiki": "Johan Cruyff"
  },
  {
   "ar": "دييغو مارادونا",
@@ -41,11 +53,21 @@
  },
  {
   "ar": "زيكو",
-  "en": "Zico"
+  "en": "Zico",
+  "alt": [
+   "Arthur Antunes Coimbra",
+   "Zico Antunes Coimbra"
+  ],
+  "wiki": "Zico"
  },
  {
   "ar": "روماريو",
-  "en": "Romario"
+  "en": "Romario",
+  "alt": [
+   "Romario de Souza Faria",
+   "Romario Faria"
+  ],
+  "wiki": "Romário"
  },
  {
   "ar": "دينيس بركامب",
@@ -53,11 +75,13 @@
  },
  {
   "ar": "باولو مالديني",
-  "en": "Paolo Maldini"
+  "en": "Paolo Maldini",
+  "wiki": "Paolo Maldini"
  },
  {
   "ar": "كافو",
-  "en": "Cafu"
+  "en": "Cafu",
+  "wiki": "Cafu"
  },
  {
   "ar": "لويس فيغو",
@@ -69,7 +93,12 @@
  },
  {
   "ar": "راؤول",
-  "en": "Raul"
+  "en": "Raul",
+  "alt": [
+   "Raul Gonzalez",
+   "Raul Gonzalez Blanco"
+  ],
+  "wiki": "Raúl (footballer, born 1977)"
  },
  {
   "ar": "كارلوس بويول",
@@ -85,11 +114,21 @@
  },
  {
   "ar": "سيسك فابريغاس",
-  "en": "Cesc Fabregas"
+  "en": "Cesc Fabregas",
+  "alt": [
+   "Francesc Fabregas"
+  ],
+  "wiki": "Cesc Fàbregas"
  },
  {
   "ar": "تشافي",
-  "en": "Xavi"
+  "en": "Xavi",
+  "alt": [
+   "Xavi Hernandez",
+   "Xavier Hernandez Creus",
+   "Xavi Hernandez Creus"
+  ],
+  "wiki": "Xavi"
  },
  {
   "ar": "دافيد فيا",
@@ -109,15 +148,23 @@
  },
  {
   "ar": "أليسون بيكر",
-  "en": "Alisson Becker"
+  "en": "Alisson Becker",
+  "alt": [
+   "Alisson"
+  ],
+  "wiki": "Alisson Becker"
  },
  {
   "ar": "فينيسيوس جونيور",
-  "en": "Vinicius Junior"
+  "en": "Vinicius Junior",
+  "alt": [
+   "Vinicius Jose Paixao de Oliveira Junior"
+  ]
  },
  {
   "ar": "بيدري",
-  "en": "Pedri"
+  "en": "Pedri",
+  "wiki": "Pedri"
  },
  {
   "ar": "جود بيلينغهام",
@@ -137,7 +184,10 @@
  },
  {
   "ar": "كيليان مبابي",
-  "en": "Kylian Mbappe"
+  "en": "Kylian Mbappe",
+  "alt": [
+   "Kylian Mbappe Lottin"
+  ]
  },
  {
   "ar": "إرلينغ هالاند",
@@ -149,7 +199,8 @@
  },
  {
   "ar": "رونالدينيو",
-  "en": "Ronaldinho"
+  "en": "Ronaldinho",
+  "wiki": "Ronaldinho"
  },
  {
   "ar": "مانويل نوير",
@@ -165,7 +216,12 @@
  },
  {
   "ar": "فرانسيسكو خينتو",
-  "en": "Francisco Gento"
+  "en": "Francisco Gento",
+  "alt": [
+   "Paco Gento",
+   "Francisco Gento Lopez"
+  ],
+  "wiki": "Francisco Gento"
  },
  {
   "ar": "ميشيل بلاتيني",
@@ -173,7 +229,8 @@
  },
  {
   "ar": "فرانتس بكنباور",
-  "en": "Franz Beckenbauer"
+  "en": "Franz Beckenbauer",
+  "wiki": "Franz Beckenbauer"
  },
  {
   "ar": "زين الدين زيدان",
@@ -185,11 +242,13 @@
  },
  {
   "ar": "رودري",
-  "en": "Rodri"
+  "en": "Rodri",
+  "wiki": "Rodri (footballer, born 1996)"
  },
  {
   "ar": "غافي",
-  "en": "Gavi"
+  "en": "Gavi",
+  "wiki": "Gavi (footballer)"
  },
  {
   "ar": "غاريث باري",

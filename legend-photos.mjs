@@ -7,7 +7,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const nz = (s) => { let t = String(s || '').toLowerCase(); try { t = t.normalize('NFD').replace(/[̀-ͯ]/g, ''); } catch (e) {} return t.replace(/[^a-z ]/g, ' ').replace(/\s+/g, ' ').trim(); };
 const tk = (s) => nz(s).split(' ').filter(Boolean);
 const PLAYERS = JSON.parse(fs.readFileSync('legend_players.json', 'utf8'));
-const out = fs.existsSync('legend_photos.json') ? JSON.parse(fs.readFileSync('legend_photos.json', 'utf8')) : { photos: {} };
+const out = { photos: {} };
 if (!out.photos) out.photos = {};
 const rep = { at: new Date().toISOString(), results: [] };
 
@@ -31,12 +31,9 @@ async function imgOk(url) {
   return n > 3000 ? n : null;
 }
 // الاسم يطابق إذا ظهر آخر اسم (واسم أول إن وُجد) في الاسم المرشح
-function nameHit(want, got) {
-  const w = tk(want), g = new Set(tk(got));
-  if (!w.length || !g.size) return false;
-  const last = w[w.length - 1];
-  if (w.length === 1) return g.has(last);
-  return g.has(last) && (g.has(w[0]) || [...g].some((x) => x[0] === w[0][0] && x.length <= 2));
+function nameHit(want, got, alts) {
+  const g = tk(got).sort().join(' ');
+  return [want, ...(alts || [])].some((x) => tk(x).sort().join(' ') === g);
 }
 const SRC = {
   async fotmob(p) {
@@ -45,7 +42,7 @@ const SRC = {
     for (const g of (j && j.squadMemberSuggest) || []) for (const o of g.options || []) opts.push(o);
     for (const o of opts) {
       const [nm, id] = String(o.text || '').split('|');
-      if (!id || !nameHit(p.en, nm)) continue;
+      if (!id || !nameHit(p.en, nm, p.alt)) continue;
       const url = 'https://images.fotmob.com/image_resources/playerimages/' + id + '.png';
       const n = await imgOk(url);
       if (n) return { url, id, name: nm, bytes: n };
@@ -57,7 +54,7 @@ const SRC = {
       || await get('https://api.sofascore.app/api/v1/search/players?q=' + encodeURIComponent(p.en), true);
     const rs = (j && (j.results || [])).map((x) => x.entity || x).filter((x) => x && x.id);
     for (const e of rs) {
-      if (!nameHit(p.en, e.name)) continue;
+      if (!nameHit(p.en, e.name, p.alt)) continue;
       const url = 'https://api.sofascore.app/api/v1/player/' + e.id + '/image';
       const n = await imgOk(url);
       if (n) return { url, id: e.id, name: e.name, bytes: n };
@@ -70,12 +67,14 @@ const SRC = {
     if (!j || j.type === 'disambiguation') return null;
     const blob = nz((j.description || '') + ' ' + (j.extract || '').slice(0, 300));
     if (!/football|soccer|footballer/.test(blob)) return null;
-    if (!nameHit(p.en, j.title || '')) return null;
+    if (!nameHit(p.en, j.title || '', p.alt)) return null;
     const url = j.thumbnail && j.thumbnail.source;
     if (!url) return null;
-    const big = url.replace(/\/\d+px-/, '/400px-');
-    const n = await imgOk(big);
-    if (n) return { url: big, name: j.title, bytes: n, license: 'ويكيبيديا / ويكيميديا كومنز: تُراجَع الرخصة' };
+    for (const u of [url, (j.originalimage && j.originalimage.source) || '']) {
+      if (!u) continue;
+      const n = await imgOk(u);
+      if (n) return { url: u, name: j.title, bytes: n, license: 'ويكيبيديا / ويكيميديا كومنز: تُراجَع الرخصة' };
+    }
     return null;
   },
 };
@@ -86,7 +85,8 @@ for (const p of PLAYERS) {
     try { const x = await SRC[k](p); r.tried[k] = x ? { ok: true, name: x.name, bytes: x.bytes } : { ok: false }; if (x && !pick) pick = { src: k, ...x }; } catch (e) { r.tried[k] = { ok: false, err: String(e.message || e).slice(0, 80) }; }
     await sleep(300);
   }
-  if (pick) out.photos[p.en] = { ar: p.ar, src: pick.src, url: pick.url, name: pick.name, ...(pick.license ? { license: pick.license } : {}) };
+  if (pick) { try { const rr = await get(pick.url, false); const b = Buffer.from(await rr.arrayBuffer()); fs.mkdirSync('legend_photos', { recursive: true }); const f = 'legend_photos/' + nz(p.en).replace(/ /g, '-') + '.' + (/jpe?g/.test(rr.headers.get('content-type') || '') ? 'jpg' : 'png'); fs.writeFileSync(f, b); pick.file = f; } catch (e) { /* بدون ملف */ } }
+  if (pick) out.photos[p.en] = { ar: p.ar, src: pick.src, url: pick.url, file: pick.file, name: pick.name, ...(pick.license ? { license: pick.license } : {}) };
   r.picked = pick ? pick.src : null;
   rep.results.push(r);
 }
