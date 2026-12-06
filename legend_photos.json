@@ -75,10 +75,11 @@
   },
   "Romario": {
    "ar": "روماريو",
-   "src": "fotmob",
-   "url": "https://images.fotmob.com/image_resources/playerimages/1083639.png",
-   "file": "legend_photos/romario.png",
-   "name": "Romário"
+   "src": "wikipedia",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Senadores_da_57%C2%AA_Legislatura_%2852689451805%29_%28cropped_-_3x4%29.jpg/330px-Senadores_da_57%C2%AA_Legislatura_%2852689451805%29_%28cropped_-_3x4%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "legend_photos/romario.jpg",
+   "name": "Romário",
+   "license": "ويكيبيديا / ويكيميديا كومنز: تُراجَع الرخصة"
   },
   "Dennis Bergkamp": {
    "ar": "دينيس بركامب",
@@ -288,10 +289,11 @@
   },
   "Michel Platini": {
    "ar": "ميشيل بلاتيني",
-   "src": "fotmob",
-   "url": "https://images.fotmob.com/image_resources/playerimages/72152.png",
-   "file": "legend_photos/michel-platini.png",
-   "name": "Michel Platini"
+   "src": "wikipedia",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Michel_Platini_2010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "legend_photos/michel-platini.jpg",
+   "name": "Michel Platini",
+   "license": "ويكيبيديا / ويكيميديا كومنز: تُراجَع الرخصة"
   },
   "Franz Beckenbauer": {
    "ar": "فرانتس بكنباور",

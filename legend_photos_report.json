@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T23:06:09.888Z",
+ "at": "2026-12-06T23:15:03.917Z",
  "results": [
   {
    "en": "Alan Shearer",
@@ -206,44 +206,6 @@
    "picked": "fotmob"
   },
   {
-   "en": "Zico",
-   "ar": "زيكو",
-   "tried": {
-    "fotmob": {
-     "ok": false
-    },
-    "sofascore": {
-     "ok": false,
-     "err": "Cannot read properties of null (reading 'map')"
-    },
-    "wikipedia": {
-     "ok": false
-    }
-   },
-   "picked": null
-  },
-  {
-   "en": "Romario",
-   "ar": "روماريو",
-   "tried": {
-    "fotmob": {
-     "ok": true,
-     "name": "Romário",
-     "bytes": 20895
-    },
-    "sofascore": {
-     "ok": false,
-     "err": "Cannot read properties of null (reading 'map')"
-    },
-    "wikipedia": {
-     "ok": true,
-     "name": "Romário",
-     "bytes": 52394
-    }
-   },
-   "picked": "fotmob"
-  },
-  {
    "en": "Dennis Bergkamp",
    "ar": "دينيس بركامب",
    "tried": {
@@ -343,23 +305,6 @@
     }
    },
    "picked": "fotmob"
-  },
-  {
-   "en": "Raul",
-   "ar": "راؤول",
-   "tried": {
-    "fotmob": {
-     "ok": false
-    },
-    "sofascore": {
-     "ok": false,
-     "err": "Cannot read properties of null (reading 'map')"
-    },
-    "wikipedia": {
-     "ok": false
-    }
-   },
-   "picked": null
   },
   {
    "en": "Carles Puyol",
@@ -862,27 +807,6 @@
    "picked": "wikipedia"
   },
   {
-   "en": "Michel Platini",
-   "ar": "ميشيل بلاتيني",
-   "tried": {
-    "fotmob": {
-     "ok": true,
-     "name": "Michel Platini",
-     "bytes": 57759
-    },
-    "sofascore": {
-     "ok": false,
-     "err": "Cannot read properties of null (reading 'map')"
-    },
-    "wikipedia": {
-     "ok": true,
-     "name": "Michel Platini",
-     "bytes": 45445
-    }
-   },
-   "picked": "fotmob"
-  },
-  {
    "en": "Franz Beckenbauer",
    "ar": "فرانتس بكنباور",
    "tried": {
@@ -1045,6 +969,52 @@
     }
    },
    "picked": "fotmob"
+  },
+  {
+   "en": "Zico",
+   "ar": "زيكو",
+   "tried": {
+    "wikipedia": {
+     "ok": false,
+     "why": "صفحة توضيحية"
+    }
+   },
+   "picked": null
+  },
+  {
+   "en": "Romario",
+   "ar": "روماريو",
+   "tried": {
+    "wikipedia": {
+     "ok": true,
+     "name": "Romário",
+     "bytes": 52394
+    }
+   },
+   "picked": "wikipedia"
+  },
+  {
+   "en": "Raul",
+   "ar": "راؤول",
+   "tried": {
+    "wikipedia": {
+     "ok": false,
+     "why": "summary فارغ"
+    }
+   },
+   "picked": null
+  },
+  {
+   "en": "Michel Platini",
+   "ar": "ميشيل بلاتيني",
+   "tried": {
+    "wikipedia": {
+     "ok": true,
+     "name": "Michel Platini",
+     "bytes": 45445
+    }
+   },
+   "picked": "wikipedia"
   }
  ],
  "found": 49,
