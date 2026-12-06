@@ -1,6 +1,10 @@
 name: legend-photos
 on:
   workflow_dispatch:
+    inputs:
+      only:
+        description: 'JSON list of English names (optional)'
+        required: false
 permissions:
   contents: write
 jobs:
@@ -12,6 +16,8 @@ jobs:
         with:
           node-version: 20
       - run: node legend-photos.mjs
+        env:
+          ONLY: ${{ github.event.inputs.only }}
       - run: |
           git config user.name "ft-bot"
           git config user.email "ft-bot@users.noreply.github.com"

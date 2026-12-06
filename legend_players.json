@@ -56,18 +56,28 @@
   "en": "Zico",
   "alt": [
    "Arthur Antunes Coimbra",
-   "Zico Antunes Coimbra"
+   "Zico",
+   "Arthur Antunes Coimbra Zico"
   ],
-  "wiki": "Zico"
+  "wiki": "Zico",
+  "skip": [
+   "fotmob",
+   "sofascore"
+  ]
  },
  {
   "ar": "روماريو",
   "en": "Romario",
   "alt": [
    "Romario de Souza Faria",
-   "Romario Faria"
+   "Romario Faria",
+   "Romario"
   ],
-  "wiki": "Romário"
+  "wiki": "Romário",
+  "skip": [
+   "fotmob",
+   "sofascore"
+  ]
  },
  {
   "ar": "دينيس بركامب",
@@ -98,7 +108,11 @@
    "Raul Gonzalez",
    "Raul Gonzalez Blanco"
   ],
-  "wiki": "Raúl (footballer, born 1977)"
+  "wiki": "Raúl (footballer, born 1977)",
+  "skip": [
+   "fotmob",
+   "sofascore"
+  ]
  },
  {
   "ar": "كارلوس بويول",
@@ -225,7 +239,12 @@
  },
  {
   "ar": "ميشيل بلاتيني",
-  "en": "Michel Platini"
+  "en": "Michel Platini",
+  "skip": [
+   "fotmob",
+   "sofascore"
+  ],
+  "wiki": "Michel Platini"
  },
  {
   "ar": "فرانتس بكنباور",

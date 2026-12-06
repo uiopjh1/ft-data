@@ -6,8 +6,10 @@ const H = { 'user-agent': 'Mozilla/5.0 (FTapp/1.0; github uiopjh1)', accept: 'ap
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const nz = (s) => { let t = String(s || '').toLowerCase(); try { t = t.normalize('NFD').replace(/[̀-ͯ]/g, ''); } catch (e) {} return t.replace(/[^a-z ]/g, ' ').replace(/\s+/g, ' ').trim(); };
 const tk = (s) => nz(s).split(' ').filter(Boolean);
-const PLAYERS = JSON.parse(fs.readFileSync('legend_players.json', 'utf8'));
-const out = { photos: {} };
+const ONLY = process.env.ONLY ? JSON.parse(process.env.ONLY) : null;
+const PLAYERS = JSON.parse(fs.readFileSync('legend_players.json', 'utf8')).filter((p) => !ONLY || ONLY.includes(p.en));
+let WHY = '';
+const out = fs.existsSync('legend_photos.json') ? JSON.parse(fs.readFileSync('legend_photos.json', 'utf8')) : { photos: {} };
 if (!out.photos) out.photos = {};
 const rep = { at: new Date().toISOString(), results: [] };
 
@@ -64,12 +66,13 @@ const SRC = {
   async wikipedia(p) {
     const title = p.wiki || p.en;
     const j = await get('https://en.wikipedia.org/api/rest_v1/page/summary/' + encodeURIComponent(title.replace(/ /g, '_')), true);
-    if (!j || j.type === 'disambiguation') return null;
+    if (!j) { WHY = 'summary فارغ'; return null; }
+    if (j.type === 'disambiguation') { WHY = 'صفحة توضيحية'; return null; }
     const blob = nz((j.description || '') + ' ' + (j.extract || '').slice(0, 300));
-    if (!/football|soccer|footballer/.test(blob)) return null;
-    if (!nameHit(p.en, j.title || '', p.alt)) return null;
+    if (!/football|soccer|footballer/.test(blob)) { WHY = 'الوصف ليس لاعب كرة: ' + blob.slice(0, 60); return null; }
+    if (!nameHit(p.en, j.title || '', p.alt)) { WHY = 'العنوان لا يطابق: ' + j.title; return null; }
     const url = j.thumbnail && j.thumbnail.source;
-    if (!url) return null;
+    if (!url) { WHY = 'لا صورة'; return null; }
     for (const u of [url, (j.originalimage && j.originalimage.source) || '']) {
       if (!u) continue;
       const n = await imgOk(u);
@@ -82,16 +85,20 @@ for (const p of PLAYERS) {
   const r = { en: p.en, ar: p.ar, tried: {} };
   let pick = null;
   for (const k of ['fotmob', 'sofascore', 'wikipedia']) {
-    try { const x = await SRC[k](p); r.tried[k] = x ? { ok: true, name: x.name, bytes: x.bytes } : { ok: false }; if (x && !pick) pick = { src: k, ...x }; } catch (e) { r.tried[k] = { ok: false, err: String(e.message || e).slice(0, 80) }; }
+    if ((p.skip || []).includes(k)) continue;
+    WHY = '';
+    try { const x = await SRC[k](p); r.tried[k] = x ? { ok: true, name: x.name, bytes: x.bytes } : { ok: false, why: WHY }; if (x && !pick) pick = { src: k, ...x }; } catch (e) { r.tried[k] = { ok: false, err: String(e.message || e).slice(0, 80) }; }
     await sleep(300);
   }
   if (pick) { try { const rr = await get(pick.url, false); const b = Buffer.from(await rr.arrayBuffer()); fs.mkdirSync('legend_photos', { recursive: true }); const f = 'legend_photos/' + nz(p.en).replace(/ /g, '-') + '.' + (/jpe?g/.test(rr.headers.get('content-type') || '') ? 'jpg' : 'png'); fs.writeFileSync(f, b); pick.file = f; } catch (e) { /* بدون ملف */ } }
+  if (!pick) delete out.photos[p.en];
   if (pick) out.photos[p.en] = { ar: p.ar, src: pick.src, url: pick.url, file: pick.file, name: pick.name, ...(pick.license ? { license: pick.license } : {}) };
   r.picked = pick ? pick.src : null;
   rep.results.push(r);
 }
 rep.found = rep.results.filter((x) => x.picked).length;
 rep.missing = rep.results.filter((x) => !x.picked).map((x) => x.en);
+if (ONLY) { const prev = fs.existsSync('legend_photos_report.json') ? JSON.parse(fs.readFileSync('legend_photos_report.json', 'utf8')) : { results: [] }; const keep = prev.results.filter((x) => !ONLY.includes(x.en)); rep.results = [...keep, ...rep.results]; rep.found = rep.results.filter((x) => x.picked).length; rep.missing = rep.results.filter((x) => !x.picked).map((x) => x.en); }
 out.asOf = rep.at.slice(0, 10);
 fs.writeFileSync('legend_photos.json', JSON.stringify(out, null, 1));
 fs.writeFileSync('legend_photos_report.json', JSON.stringify(rep, null, 1));
