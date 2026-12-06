@@ -1,0 +1,978 @@
+{
+ "at": "2026-12-06T22:57:27.891Z",
+ "results": [
+  {
+   "en": "Alan Shearer",
+   "ar": "آلان شيرر",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Alan Shearer",
+     "bytes": 10964
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": true,
+     "name": "Alan Shearer",
+     "bytes": 77664
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Wayne Rooney",
+   "ar": "واين روني",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Wayne Rooney",
+     "bytes": 13531
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Thierry Henry",
+   "ar": "تييري هنري",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Thierry Henry",
+     "bytes": 19726
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Lionel Messi",
+   "ar": "ليونيل ميسي",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Lionel Messi",
+     "bytes": 18774
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Cristiano Ronaldo",
+   "ar": "كريستيانو رونالدو",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Cristiano Ronaldo",
+     "bytes": 11783
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Karim Benzema",
+   "ar": "كريم بنزيما",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Karim Benzema",
+     "bytes": 12506
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Telmo Zarra",
+   "ar": "تيلمو زارا",
+   "tried": {
+    "fotmob": {
+     "ok": false
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": null
+  },
+  {
+   "en": "Eusebio",
+   "ar": "أوزيبيو",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Eusebio Di Francesco",
+     "bytes": 18674
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Johan Cruyff",
+   "ar": "يوهان كرويف",
+   "tried": {
+    "fotmob": {
+     "ok": false
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": null
+  },
+  {
+   "en": "Diego Maradona",
+   "ar": "دييغو مارادونا",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Diego Maradona",
+     "bytes": 19311
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Zico",
+   "ar": "زيكو",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Mostafa Zico",
+     "bytes": 18392
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Romario",
+   "ar": "روماريو",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Romario Cunha",
+     "bytes": 16602
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Dennis Bergkamp",
+   "ar": "دينيس بركامب",
+   "tried": {
+    "fotmob": {
+     "ok": false
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": true,
+     "name": "Dennis Bergkamp",
+     "bytes": 81966
+    }
+   },
+   "picked": "wikipedia"
+  },
+  {
+   "en": "Paolo Maldini",
+   "ar": "باولو مالديني",
+   "tried": {
+    "fotmob": {
+     "ok": false
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": null
+  },
+  {
+   "en": "Cafu",
+   "ar": "كافو",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Cafu",
+     "bytes": 14953
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Luis Figo",
+   "ar": "لويس فيغو",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Luis Figo",
+     "bytes": 18862
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Fabio Cannavaro",
+   "ar": "فابيو كانافارو",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Fabio Cannavaro",
+     "bytes": 21222
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Raul",
+   "ar": "راؤول",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Raúl Asencio",
+     "bytes": 19441
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Carles Puyol",
+   "ar": "كارلوس بويول",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Carles Puyol",
+     "bytes": 27997
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Francesco Totti",
+   "ar": "فرانشيسكو توتي",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Francesco Totti",
+     "bytes": 20186
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Iker Casillas",
+   "ar": "إيكر كاسياس",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Iker Casillas",
+     "bytes": 20009
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Cesc Fabregas",
+   "ar": "سيسك فابريغاس",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Cesc Fàbregas",
+     "bytes": 19313
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Xavi",
+   "ar": "تشافي",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Xavi Espart",
+     "bytes": 19743
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "David Villa",
+   "ar": "دافيد فيا",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "David Villa",
+     "bytes": 12300
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Wesley Sneijder",
+   "ar": "ويسلي شنايدر",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Wesley Sneijder",
+     "bytes": 13595
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Sergio Aguero",
+   "ar": "سيرجيو أغويرو",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Sergio Agüero",
+     "bytes": 12183
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Eden Hazard",
+   "ar": "إيدين هازارد",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Eden Hazard",
+     "bytes": 11399
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Alisson Becker",
+   "ar": "أليسون بيكر",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Alisson Becker",
+     "bytes": 22719
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Vinicius Junior",
+   "ar": "فينيسيوس جونيور",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Vinícius Júnior",
+     "bytes": 18696
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Pedri",
+   "ar": "بيدري",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Pedri",
+     "bytes": 18673
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Jude Bellingham",
+   "ar": "جود بيلينغهام",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Jude Bellingham",
+     "bytes": 12031
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Declan Rice",
+   "ar": "ديكلان رايس",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Declan Rice",
+     "bytes": 11030
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Phil Foden",
+   "ar": "فيل فودين",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Phil Foden",
+     "bytes": 12493
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Bukayo Saka",
+   "ar": "بوكايو ساكا",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Bukayo Saka",
+     "bytes": 20702
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Kylian Mbappe",
+   "ar": "كيليان مبابي",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Kylian Mbappé",
+     "bytes": 10970
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Erling Haaland",
+   "ar": "إرلينغ هالاند",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Erling Haaland",
+     "bytes": 19872
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Lamine Yamal",
+   "ar": "لامين يامال",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Lamine Yamal",
+     "bytes": 22689
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Ronaldinho",
+   "ar": "رونالدينيو",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Ronaldinho",
+     "bytes": 17838
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Manuel Neuer",
+   "ar": "مانويل نوير",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Manuel Neuer",
+     "bytes": 19688
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Robert Lewandowski",
+   "ar": "روبرت ليفاندوفسكي",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Robert Lewandowski",
+     "bytes": 18170
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Gianluigi Buffon",
+   "ar": "جيانلويجي بوفون",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Gianluigi Buffon",
+     "bytes": 12396
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Francisco Gento",
+   "ar": "فرانسيسكو خينتو",
+   "tried": {
+    "fotmob": {
+     "ok": false
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": null
+  },
+  {
+   "en": "Michel Platini",
+   "ar": "ميشيل بلاتيني",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Michel Platini",
+     "bytes": 57759
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": true,
+     "name": "Michel Platini",
+     "bytes": 45445
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Franz Beckenbauer",
+   "ar": "فرانتس بكنباور",
+   "tried": {
+    "fotmob": {
+     "ok": false
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": null
+  },
+  {
+   "en": "Zinedine Zidane",
+   "ar": "زين الدين زيدان",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Zinédine Zidane",
+     "bytes": 19228
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Harry Kane",
+   "ar": "هاري كين",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Harry Kane",
+     "bytes": 12083
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Rodri",
+   "ar": "رودري",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Rodri",
+     "bytes": 18260
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Gavi",
+   "ar": "غافي",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Gavi",
+     "bytes": 18770
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Gareth Barry",
+   "ar": "غاريث باري",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Gareth Barry",
+     "bytes": 15745
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Ryan Giggs",
+   "ar": "ريان غيغز",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Ryan Giggs",
+     "bytes": 21657
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": true,
+     "name": "Ryan Giggs",
+     "bytes": 103974
+    }
+   },
+   "picked": "fotmob"
+  },
+  {
+   "en": "Frank Lampard",
+   "ar": "فرانك لامبارد",
+   "tried": {
+    "fotmob": {
+     "ok": true,
+     "name": "Frank Lampard",
+     "bytes": 19612
+    },
+    "sofascore": {
+     "ok": false,
+     "err": "Cannot read properties of null (reading 'map')"
+    },
+    "wikipedia": {
+     "ok": false
+    }
+   },
+   "picked": "fotmob"
+  }
+ ],
+ "found": 46,
+ "missing": [
+  "Telmo Zarra",
+  "Johan Cruyff",
+  "Paolo Maldini",
+  "Francisco Gento",
+  "Franz Beckenbauer"
+ ]
+}
