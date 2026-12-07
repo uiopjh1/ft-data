@@ -11,6 +11,33 @@ async function gj(u, tries = 3) {
   }
   return null;
 }
+
+// FotMob يرفض الآن /api/data بلا توقيع (401)، لكن صفحات الويب تعمل وتحمل نفس البيانات داخل __NEXT_DATA__
+const UAW = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
+async function pageData(u, pick, tries = 3) {
+  for (let i = 0; i < tries; i++) {
+    try {
+      const r = await fetch(u, { headers: { 'user-agent': UAW, accept: 'text/html' }, signal: AbortSignal.timeout(30000) });
+      if (r.ok) {
+        const t = await r.text();
+        const m = t.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/);
+        if (m) {
+          const j = JSON.parse(m[1]);
+          let hit = null;
+          const dfs = (o, d = 0) => {
+            if (hit || !o || d > 12) return;
+            if (Array.isArray(o)) { for (const x of o) dfs(x, d + 1); return; }
+            if (typeof o === 'object') { if (pick(o)) { hit = o; return; } for (const v of Object.values(o)) dfs(v, d + 1); }
+          };
+          dfs(j);
+          if (hit) return hit;
+        }
+      } else if (!globalThis.__d2) { globalThis.__d2 = 1; console.log('DIAG2', u, r.status); }
+    } catch (e) { /* إعادة */ }
+    await sleep(800 * (i + 1));
+  }
+  return null;
+}
 // [الاسم, رقم FotMob المعروف | null, نص البحث, رمز الدولة]
 const LEAGUES = [
   ['Qatar Stars League', 535], ['UAE Pro League', 538], ['Botola Pro', 530], ['Algeria Ligue 1', 516],
@@ -32,7 +59,7 @@ for (const [name, id0, term, cc] of LEAGUES) {
     if (hit) id = Number(hit.payload.id);
   }
   if (!id) { log.skipped.push(name); continue; }
-  const lg = await gj('https://www.fotmob.com/api/data/leagues?id=' + id);
+  const lg = await pageData('https://www.fotmob.com/leagues/' + id + '/table/x', (o) => o.table && (Array.isArray(o.table) || typeof o.table === 'object') && JSON.stringify(o.table).includes('/teams/'));
   const found = [];
   const walk = (o, d = 0) => {
     if (!o || d > 8) return;
@@ -55,7 +82,7 @@ const queue = [...teams.values()];
 const worker = async () => {
   while (queue.length) {
     const t = queue.shift();
-    const d = await gj('https://www.fotmob.com/api/data/teams?id=' + t.id);
+    const d = await pageData('https://www.fotmob.com/teams/' + t.id + '/squad/x', (o) => o.squad && Array.isArray(o.squad.squad));
     const groups = (d && d.squad && d.squad.squad) || [];
     for (const g of groups) {
       if (/coach/i.test(g.title || '')) continue;
