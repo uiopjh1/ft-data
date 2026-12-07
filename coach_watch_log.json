@@ -1,5 +1,5 @@
 {
- "t": "2026-12-07T03:10:22.572110",
+ "t": "2026-12-07T14:02:05.283082",
  "seen": [
   {
    "club": "Al Riyadh",
@@ -23,8 +23,16 @@
    "n": 3,
    "hosts": [
     "gazzetta.it",
-    "ca.sports.yahoo.com",
+    "sports.yahoo.com",
     "football-italia.net"
+   ]
+  },
+  {
+   "club": "Marseille",
+   "type": "sack",
+   "n": 1,
+   "hosts": [
+    "ca.sports.yahoo.com"
    ]
   }
  ],
@@ -43,8 +51,16 @@
    "n": 3,
    "hosts": [
     "gazzetta.it",
-    "ca.sports.yahoo.com",
+    "sports.yahoo.com",
     "football-italia.net"
+   ]
+  },
+  {
+   "club": "Marseille",
+   "type": "sack",
+   "n": 1,
+   "hosts": [
+    "ca.sports.yahoo.com"
    ]
   }
  ]
