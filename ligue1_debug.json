@@ -61,7 +61,7 @@
    }
   }
  ],
- "playersN": 466,
+ "playersN": 467,
  "noImg": [
   "RC Strasbourg Alsace:Genesis Antwi",
   "RC Strasbourg Alsace:Hermann Malonga",
@@ -93,13 +93,12 @@
   "Havre Athletic Club:Bocar Wade",
   "Havre Athletic Club:Thomas Rousseau",
   "Havre Athletic Club:Hakim Dongopandji",
-  "Havre Athletic Club:Félix Mambimbi",
   "Havre Athletic Club:Louis Moussier",
+  "Havre Athletic Club:Félix Mambimbi",
   "FC Lorient:Samir Haribou",
-  "FC Lorient:Mamadou Kone",
   "Paris FC:Ibrahim Meite"
  ],
- "noImgN": 35,
+ "noImgN": 34,
  "failed": [],
  "shared": [
   "Anis Soubeir",
@@ -128,15 +127,15 @@
   "Younes Idder",
   "David Boly",
   "Adam Mouak",
-  "Antoine Valero",
+  "Mathis Clement",
   "Arthur Bar",
+  "Antoine Valero",
   "Ugo Lamare El Kadmiri",
+  "Mohamed Lamine Baradji",
   "Rayan Ouro Bang Na",
   "Hilan Hamzaoui Slimani",
-  "Anis Doubal",
   "Ibrahim Gomis",
-  "Mohamed Lamine Baradji",
-  "Mathis Clement"
+  "Anis Doubal"
  ],
  "teams": [
   {
@@ -233,7 +232,7 @@
    "slug": "lorient",
    "en": "FC Lorient Lorient",
    "ar": "",
-   "n": 26
+   "n": 27
   },
   {
    "slug": "monaco",
