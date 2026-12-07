@@ -6,7 +6,7 @@ const slug = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 async function gj(u, tries = 3) {
   for (let i = 0; i < tries; i++) {
-    try { const r = await fetch(u, { headers: H, signal: AbortSignal.timeout(30000) }); if (r.ok) return await r.json(); } catch (e) { /* إعادة */ }
+    try { const r = await fetch(u, { headers: H, signal: AbortSignal.timeout(30000) }); if (r.ok) return await r.json(); if (!globalThis.__d) { globalThis.__d = 1; console.log('DIAG', u, r.status, (await r.text()).slice(0, 200)); } } catch (e) { if (!globalThis.__d) { globalThis.__d = 1; console.log('DIAG-ERR', u, String(e)); } }
     await sleep(800 * (i + 1));
   }
   return null;
