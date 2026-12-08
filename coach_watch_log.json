@@ -1,5 +1,5 @@
 {
- "t": "2026-12-08T03:43:31.484427",
+ "t": "2026-12-08T15:18:21.001908",
  "seen": [
   {
    "club": "Al Riyadh",
@@ -18,21 +18,12 @@
    ]
   },
   {
-   "club": "Brighton & Hove Albion",
-   "type": "hire",
-   "n": 1,
-   "hosts": [
-    "sports.yahoo.com"
-   ]
-  },
-  {
    "club": "Napoli",
    "type": "sack",
-   "n": 3,
+   "n": 2,
    "hosts": [
-    "gazzetta.it",
-    "sports.yahoo.com",
-    "football-italia.net"
+    "football-italia.net",
+    "sports.yahoo.com"
    ]
   }
  ],
@@ -46,21 +37,12 @@
    ]
   },
   {
-   "club": "Brighton & Hove Albion",
-   "type": "hire",
-   "n": 1,
-   "hosts": [
-    "sports.yahoo.com"
-   ]
-  },
-  {
    "club": "Napoli",
    "type": "sack",
-   "n": 3,
+   "n": 2,
    "hosts": [
-    "gazzetta.it",
-    "sports.yahoo.com",
-    "football-italia.net"
+    "football-italia.net",
+    "sports.yahoo.com"
    ]
   }
  ]
