@@ -549,7 +549,14 @@
   "checked": "2026-12-01"
  },
  "بلال علام": {
-  "checked": "2026-12-02"
+  "checked": "2026-12-09",
+  "image": "https://raw.githubusercontent.com/uiopjh1/ft-data/main/comm_img/76519192.jpg",
+  "img_conf": "face_multi",
+  "img_src": [
+   "https://www.shazam.com/ru-ru/song/1593356985/mahragan-alam-andal?tab=lyrics",
+   "https://www.deezer.com/en/album/268291962",
+   "https://www.deezer.com/en/album/268291962"
+  ]
  },
  "سمير المعيرفي": {
   "checked": "2026-12-02"
@@ -599,7 +606,14 @@
   "checked": "2026-12-01"
  },
  "طارق الملا": {
-  "checked": "2026-12-01"
+  "checked": "2026-12-09",
+  "image": "https://raw.githubusercontent.com/uiopjh1/ft-data/main/comm_img/67764607.jpg",
+  "img_conf": "face_multi",
+  "img_src": [
+   "https://www.petroleum.gov.eg/ar-eg/media-center/news/news-pages/Pages/mop_160112023_01.aspx",
+   "https://www.petroleum.gov.eg/ar-eg/media-center/news/news-pages/Pages/mop_160112023_01.aspx",
+   "https://gate.ahram.org.eg/News/3116461.aspx"
+  ]
  },
  "عباس هادي": {
   "checked": "2026-12-01"
