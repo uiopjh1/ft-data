@@ -1,14 +1,6 @@
 {
- "t": "2026-12-08T15:18:21.001908",
+ "t": "2026-12-09T01:24:56.376423",
  "seen": [
-  {
-   "club": "Al Riyadh",
-   "type": "sack",
-   "n": 1,
-   "hosts": [
-    "slaati.com"
-   ]
-  },
   {
    "club": "Manchester United",
    "type": "sack",
@@ -22,8 +14,8 @@
    "type": "sack",
    "n": 2,
    "hosts": [
-    "football-italia.net",
-    "sports.yahoo.com"
+    "sports.yahoo.com",
+    "football-italia.net"
    ]
   }
  ],
@@ -41,8 +33,8 @@
    "type": "sack",
    "n": 2,
    "hosts": [
-    "football-italia.net",
-    "sports.yahoo.com"
+    "sports.yahoo.com",
+    "football-italia.net"
    ]
   }
  ]
