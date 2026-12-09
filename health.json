@@ -1,36 +1,36 @@
 {
- "checked": "2026-12-08T15:28:11.866155+00:00",
+ "checked": "2026-12-09T17:53:24.096082+00:00",
  "all_ok": false,
  "items": [
   {
    "name": "الرؤساء (فحص ساعي)",
    "target": "pres-live.yml",
-   "last_ok": "2026-12-08T15:23:38+00:00",
-   "age_h": 0.1,
+   "last_ok": "2026-12-09T16:43:37+00:00",
+   "age_h": 1.2,
    "max_h": 3,
    "ok": true
   },
   {
    "name": "المعلقون (الجدول)",
    "target": "commentators.yml",
-   "last_ok": "2026-12-08T04:30:01+00:00",
-   "age_h": 11.0,
+   "last_ok": "2026-12-09T05:57:13+00:00",
+   "age_h": 11.9,
    "max_h": 8,
    "ok": false
   },
   {
    "name": "صور المعلقين (يومي)",
    "target": "comm-photos.yml",
-   "last_ok": "2026-12-08T15:12:09+00:00",
-   "age_h": 0.3,
+   "last_ok": "2026-12-09T17:00:32+00:00",
+   "age_h": 0.9,
    "max_h": 30,
    "ok": true
   },
   {
    "name": "ملف المعلقين commentators.json",
    "target": "commentators.json",
-   "last_ok": "2026-12-08T04:29:56+00:00",
-   "age_h": 11.0,
+   "last_ok": "2026-12-09T05:57:08+00:00",
+   "age_h": 11.9,
    "max_h": 12,
    "ok": true
   },
@@ -38,14 +38,14 @@
    "name": "ملف الرؤساء presidents.json",
    "target": "presidents.json",
    "last_ok": "2026-11-02T11:00:30+00:00",
-   "age_h": 868.5,
+   "age_h": 894.9,
    "max_h": 336,
    "ok": false
   },
   {
    "name": "نبضة فحص الرؤساء",
    "target": "pres_live_status.json",
-   "last_ok": "2026-12-08T15:24:37Z",
+   "last_ok": "2026-12-09T17:45:24Z",
    "age_h": 0.1,
    "max_h": 2,
    "ok": true
