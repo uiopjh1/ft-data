@@ -1,41 +1,5 @@
 {
- "t": "2026-12-09T01:24:56.376423",
- "seen": [
-  {
-   "club": "Manchester United",
-   "type": "sack",
-   "n": 1,
-   "hosts": [
-    "mirror.co.uk"
-   ]
-  },
-  {
-   "club": "Napoli",
-   "type": "sack",
-   "n": 2,
-   "hosts": [
-    "sports.yahoo.com",
-    "football-italia.net"
-   ]
-  }
- ],
- "eu": [
-  {
-   "club": "Manchester United",
-   "type": "sack",
-   "n": 1,
-   "hosts": [
-    "mirror.co.uk"
-   ]
-  },
-  {
-   "club": "Napoli",
-   "type": "sack",
-   "n": 2,
-   "hosts": [
-    "sports.yahoo.com",
-    "football-italia.net"
-   ]
-  }
- ]
+ "t": "2026-12-09T13:25:59.342088",
+ "seen": [],
+ "eu": []
 }
