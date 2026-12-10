@@ -21,6 +21,6 @@
   "sc-paderborn-07"
  ],
  "sample": "{\"externalPersonIds\":{\"dflDatalibraryPersonId\":\"DFL-OBJ-0027G6\"},\"id\":\"DFL-OBJ-0027G6\",\"lastUpdate\":null,\"name\":{\"alias\":\"Serge Gnabry\",\"first\":\"Serge David\",\"full\":\"Serge David Gnabry\",\"last\":\"Gnabry\",\"shortName\":null,\"slugifiedFull\":\"serge-gnabry\",\"slugifiedShort\":\"serge-gnabry\"},\"nationality\":{\"firstNationality\":\"German\",\"firstNationalityCode\":\"DE\",\"secondNationality\":\"Ivorian\",\"secondNationalityCode\":\"CI\",\"thirdNationality\":null,\"thirdNationalityCode\":null},\"playerImages\":{\"FACE_CIRCLE\":\"https://assets.bundesliga.com/player/dfl-obj-0027g6-dfl-clu-00000g-dfl-sea-0001ka-circle.png\"},\"shirtNumber\":\"7\"}",
- "playersN": 564,
+ "playersN": 565,
  "teamsN": 18
 }
