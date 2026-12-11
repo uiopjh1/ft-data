@@ -1,4 +1,51 @@
 {
- "updated": 1796933110104,
- "items": []
+ "updated": 1796985217752,
+ "items": [
+  {
+   "club": "Málaga",
+   "club_ar": "",
+   "type": "sack",
+   "first": "2026-12-10T12:02:22",
+   "sources": [
+    {
+     "host": "es-us.noticias.yahoo.com",
+     "title": "El Málaga destituye al entrenador Funes tras un inicio de temporada en LaLiga sin victorias - Yahoo",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWFlfUXQxQldoV0FNY1l6XzUxcU9hYVBRLUdoMzJLWG9pbkVOOXpnMmlCUEJQdjNsQmFjN29yS3VWb3J5dXFGbFQ1eXZiVVplWF9nMzh4d1JReGY0Y1FNLXctZTdRa203RjlHdmRNaEg2REFFdnJlazVnT3dReWhKTjh5TE02QVd5dTMtRUZ5OGVocnpSQVFOblZzY2tpT3p4OW5RbQ?oc=5"
+    },
+    {
+     "host": "reuters.com",
+     "title": "Malaga sack manager Funes after winless start to LaLiga season - Reuters",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU0N5NHdJcHY2ZGF4U0RTN3J0TURYRmN6RlRia2xYUkxLMHM1MmpvbnlGRHdRMTR0U2dlbXNwd2VTSjNieE94RTFpWnk1b29ZVXluemV6SmFRbzRCUkRfckcwcVcxVGJhWkhoT1lDWGlkOXRnSjkyS09RWmVVOXpvb3ItbFA0UjlwUTlvYTNUSXJjdnJZbXNoUnAxZFQxNTF5TVo4RFExTUlBdkdWSmc?oc=5"
+    }
+   ]
+  },
+  {
+   "club": "Stade Rennais",
+   "club_ar": "",
+   "type": "hire",
+   "first": "2026-12-10T20:08:00",
+   "sources": [
+    {
+     "host": "madeinfoot.ouest-france.fr",
+     "title": "Mercato Rennes - Le Stade Rennais a choisi son nouvel entraîneur ! - MadeInFoot",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZWk4YWcwdGtiNjd0X3V0YWNQVGs4c2JROTFmSFIweXVURkxYLUluNzl3NUdRVnFuWEhjOExjRXFwZk1kVGpMRUZ1bjhHZmNQcWtpbV9pODN5MmZTVUN6SGtMeW4xLTdCdVllaG5qM1JMa3FoLWQwOHhvM2YtU0c4WkwwVWNIckJvU194SnZTemJyR09vNEQ1M3BuWXBGVVQ1M2ZFNnBOMk1qNlE0VGlHMjRKMkFxZ0I4Q25TWFBSSWg?oc=5"
+    },
+    {
+     "host": "lequipe.fr",
+     "title": "Walid Regragui, nouvel entraîneur du Stade Rennais | Foot - Ligue 1 - L'Équipe",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMG95cTc3MzBjM0ZKcmxVQTFhandWRHo1NHdWVDdzdkQ4bWFXLUpteUZ4UVFxamtFLU1tQjdTWi1WV05KM0JISmJKUWkzRkMzbkpVbk5DamJiU2Z6X19GSldwRkZtQmFWRnYzZlNxdGJXMUhBR1Uta0ZWSjlISDRYcXJ1QVB5RWJwdnVFS2FmdU9mMFdoVGpBeDlDTmFfVFhrQy1xQ2QzVQ?oc=5"
+    },
+    {
+     "host": "ouest-france.fr",
+     "title": "Stade Rennais. Walid Regragui va devenir le nouvel entraîneur des Rouge et Noir, un changement de président va aussi être annoncé - Ouest-France",
+     "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNNjZsNTI1R0hrRVNYN0lqQ00tODc5UFJLWjJDcVZGS1d5ZndwZENWdTJ6elRxS2tON3h2ZU5UeFJzT1RsdWY1V3d4d1VrSW1wbUJiTUt1OTJQT0FjZ1Jja2V2QXlDMFZIdEplQ1VDaGdnLVpKTDNJVGM2QVV1ekpMVjR3RXI3bWkxU1BYMzBHLVRzNlZPX1FJREZXdHRzeHA5V2U3MUNPaVo5V3RpejNkYXY5NGgtQkFDY1UwUHlHTkttTWV4WkxIaVY2Umo3Q3VrdkswTERWNkxOOHJtRzVzaHNLejRlamM1VUVacHNTUG5JY3NtLXljU3diTFNHU29zcGVEQmtFbDBlT1NaNUZFYnEwd1ZweXV5czZnVVNPV1VVck4wNGlBM1pqT3FiUTYyOEh2dFhQaGpNY0FxSkphbG1mZw?oc=5"
+    },
+    {
+     "host": "sports.yahoo.com",
+     "title": "Rennes to appoint Walid Regragui as head coach - Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONVNfQXYxb1FSLXZhWUY5dlNuRTBwczI4S2VaM3BNcUI3bjJyMmlxWHpTd1JxVzI2ejBUU2lvalZFOFRmWVpsM29DY1E5R0Zhd2pUVklmU2MxS0duc1BIeFVNUVRielpTQnF6MWV0bk1tR0VrSUYyQmxYQVRVSjdqZWh5Z1pQYnFHQVlXRThKZmVKcGFT?oc=5"
+    }
+   ]
+  }
+ ]
 }
