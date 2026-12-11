@@ -4,7 +4,7 @@
 أحمد سوكو {'cands': 0, 'clusters': [], 'ok': False}
 أنيس السحباني {'cands': 0, 'clusters': [], 'ok': False}
 بكر علوان {'cands': 0, 'clusters': [], 'ok': False}
-جابر المري {'cands': 1, 'clusters': [['m.apkpure.com']], 'ok': False}
+جابر المري {'cands': 0, 'clusters': [], 'ok': False}
 حازم عبد السلام {'cands': 0, 'clusters': [], 'ok': False}
 حسين السعدي {'cands': 0, 'clusters': [], 'ok': False}
 زياد الدكروري {'cands': 0, 'clusters': [], 'ok': False}
@@ -52,6 +52,7 @@
 منير العتيبي {'cands': 0, 'clusters': [], 'ok': False}
 موسى عيد {'cands': 0, 'clusters': [], 'ok': False}
 نور الدين آيت علي {'cands': 0, 'clusters': [], 'ok': False}
+نور الدين أيت علي {'cands': 0, 'clusters': [], 'ok': False}
 نوفل باشي {'cands': 0, 'clusters': [], 'ok': False}
 هامر الخوذيري {'cands': 0, 'clusters': [], 'ok': False}
 هاني الشهري {'cands': 0, 'clusters': [], 'ok': False}
