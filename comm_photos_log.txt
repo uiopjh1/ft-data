@@ -1,10 +1,11 @@
 أحمد الخلايلة {'cands': 0, 'clusters': [], 'ok': False}
 أحمد المعمري {'cands': 0, 'clusters': [], 'ok': False}
 أحمد النفيسة {'cands': 0, 'clusters': [], 'ok': False}
+أحمد خير {'cands': 0, 'clusters': [], 'ok': False}
 أحمد سوكو {'cands': 0, 'clusters': [], 'ok': False}
 أنيس السحباني {'cands': 0, 'clusters': [], 'ok': False}
 بكر علوان {'cands': 0, 'clusters': [], 'ok': False}
-جابر المري {'cands': 0, 'clusters': [], 'ok': False}
+جابر المري {'cands': 1, 'clusters': [['m.apkpure.com']], 'ok': False}
 حازم عبد السلام {'cands': 0, 'clusters': [], 'ok': False}
 حسين السعدي {'cands': 0, 'clusters': [], 'ok': False}
 زياد الدكروري {'cands': 0, 'clusters': [], 'ok': False}
@@ -33,7 +34,7 @@
 فهد عريشي {'cands': 3, 'clusters': [['alphabeta.argaam.com']], 'ok': False}
 فيصل الهندي {'cands': 0, 'clusters': [], 'ok': False}
 لم يعلن {'cands': 0, 'clusters': [], 'ok': False}
-مؤمن حسن {'cands': 0, 'clusters': [], 'ok': False}
+مؤمن حسن {'cands': 1, 'clusters': [['awqatk.com']], 'ok': False}
 ماهر المصطفى {'cands': 0, 'clusters': [], 'ok': False}
 مةسى عيد {'cands': 0, 'clusters': [], 'ok': False}
 محمد أبو كبدة {'cands': 0, 'clusters': [], 'ok': False}
