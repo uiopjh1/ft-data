@@ -1,6 +1,6 @@
 {
  "steps": [],
- "pageLen": 294117,
+ "pageLen": 294119,
  "season": "2026",
  "teams": 20,
  "sub": "laliga-easports-2026",
@@ -13,6 +13,7 @@
   "atletico-de-madrid:J.david",
   "atletico-de-madrid:Romero",
   "atletico-de-madrid:Romeo",
+  "atletico-de-madrid:Domenech",
   "atletico-de-madrid:Javier Gil",
   "atletico-de-madrid:Castillo",
   "c-a-osasuna:Jagoba Arrasate",
@@ -44,8 +45,7 @@
   "getafe-cf:J. Martínez",
   "getafe-cf:Danfakha",
   "getafe-cf:Mady M",
-  "getafe-cf:B. Gassama",
-  "levante-ud:Luismi Perez"
+  "getafe-cf:B. Gassama"
  ],
  "playersN": 601,
  "silhouettes": [
