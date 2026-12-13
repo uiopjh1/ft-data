@@ -1,6 +1,24 @@
 {
- "updated": 1797106024042,
+ "updated": 1797150569889,
  "items": [
+  {
+   "club": "Málaga",
+   "club_ar": "",
+   "type": "sack",
+   "first": "2026-12-10T12:02:22",
+   "sources": [
+    {
+     "host": "es-us.noticias.yahoo.com",
+     "title": "El Málaga destituye al entrenador Funes tras un inicio de temporada en LaLiga sin victorias - Yahoo",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWFlfUXQxQldoV0FNY1l6XzUxcU9hYVBRLUdoMzJLWG9pbkVOOXpnMmlCUEJQdjNsQmFjN29yS3VWb3J5dXFGbFQ1eXZiVVplWF9nMzh4d1JReGY0Y1FNLXctZTdRa203RjlHdmRNaEg2REFFdnJlazVnT3dReWhKTjh5TE02QVd5dTMtRUZ5OGVocnpSQVFOblZzY2tpT3p4OW5RbQ?oc=5"
+    },
+    {
+     "host": "reuters.com",
+     "title": "Malaga sack manager Funes after winless start to LaLiga season - Reuters",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU0N5NHdJcHY2ZGF4U0RTN3J0TURYRmN6RlRia2xYUkxLMHM1MmpvbnlGRHdRMTR0U2dlbXNwd2VTSjNieE94RTFpWnk1b29ZVXluemV6SmFRbzRCUkRfckcwcVcxVGJhWkhoT1lDWGlkOXRnSjkyS09RWmVVOXpvb3ItbFA0UjlwUTlvYTNUSXJjdnJZbXNoUnAxZFQxNTF5TVo4RFExTUlBdkdWSmc?oc=5"
+    }
+   ]
+  },
   {
    "club": "Stade Rennais",
    "club_ar": "",
