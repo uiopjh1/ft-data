@@ -1,29 +1,13 @@
 {
- "when": "2026-12-14T21:16:37.718Z",
+ "when": "2026-12-14T21:18:53.203Z",
  "robots": {
   "https://www.qsl.qa": "200 User-agent: * ; Disallow: /core/ ; Disallow: /profiles/ ; Disallow: /README.txt ; Disallow: /web.config ; Disallow: /README.md ; Disallow: /composer/Metapackage/README.txt ; Disallow: /composer/Plugin/ProjectMessage/README.md ; Disallow: /composer/Plugin/Scaffold/README.md ; Disallow: /composer/Plugin/VendorHardening/README.txt ; Disallow: /composer/Template/README.txt ; Disallow: /modules/README.txt ; Disallow: /sites/README.txt ; Disallow: /themes/README.txt ; Disallow: /admin/ ; Disallow: /comment/reply/ ; Disallow: /filter/tips ; Disallow: /node/add/ ; Disallow: /search/ ; Disallow: /user/register ; Disallow: /user/password ; Disallow: /user/login ; Disallow: /user/logout ; Disallow: /media/oembed ; Disallow: /*/media/oembed",
   "https://www.uaeproleague.ae": "200 User-agent: * ; Disallow:",
-  "https://www.proleague.ae": "err TypeError: fetch failed",
-  "https://www.efa.com.eg": "403 ",
   "https://www.egyptianproleague.com": "200 ",
   "https://www.lnfp.ma": "200 ",
-  "https://frmf.ma": "403 ",
-  "https://www.kfa.org.kw": "err TypeError: fetch failed",
-  "https://www.bfa.bh": "200 User-agent: * ; Allow: / ; User-agent: Amazonbot ; Disallow: / ; User-agent: Applebot-Extended ; Disallow: / ; User-agent: Bytespider ; Disallow: / ; User-agent: CCBot ; Disallow: / ; User-agent: ClaudeBot ; Disallow: / ; User-agent: Diffbot ; Disallow: / ; User-agent: Google-Extended ; Disallow: / ; User-agent: GPTBot ; Disallow: / ; User-agent: omgili ; Disallow: / ; User-agent: anthropic-ai ; Disallow: / ; User-agent: Claude-Web ; Disallow: / ; User-agent: cohere-ai",
-  "https://www.ofa.om": "err TypeError: fetch failed",
-  "https://www.jfa.jo": "200 User-agent: CCBot ; Disallow: / ; User-agent: ChatGPT-User ; Disallow: / ; User-agent: GPTBot ; Disallow: / ; User-agent: Google-Extended ; Disallow: / ; User-agent: anthropic-ai ; Disallow: / ; User-agent: Omgilibot ; Disallow: / ; User-agent: Omgili ; Disallow: / ; User-agent: FacebookBot ; Disallow: / ; User-agent: Bytespider ; Disallow: /",
-  "https://www.iraqfa.com": "err TypeError: fetch failed",
-  "https://lfp.dz": "err TypeError: fetch failed",
-  "https://www.ftf.org.tn": "200 User-Agent: * ; Disallow:  ; User-Agent: Googlebot ; Allow: / ; User-Agent: Googlebot-Mobile ; Allow: / ; User-Agent: Googlebot-Image ; Allow: / ; User-Agent: Mediapartners-Google ; Allow: / ; User-Agent: Adsbot-Google ; Allow: / ; User-Agent: Slurp ; Allow: /",
-  "https://www.kooora.com": "200 User-agent: *",
-  "https://www.yallakora.com": "200 User-agent: *\r ; Disallow: */App_Data\r ; Disallow: */app_data\r ; Disallow: */bin\r ; Disallow: */services\r ; Disallow: */app_globalresources\r ; Disallow: */YKAds\r ; Disallow: */ykads\r ; Disallow: */YKNow\r ; Disallow: */yknow\r ; Disallow: */IP2Location\r ; Disallow: */GetLocation\r ; Disallow: */beta\r ; Disallow: */arabic\r ; Disallow: */champions\r ; Disallow: */ykchampions\r ; Disallow: */beta\r ; Disallow: */arabic\r ; Disallow: */Match/EuroMatchStats2\r ; Disallow: */Match/Matchsquad2\r ; Disallow: */Match/MatchManOfTheMatch2\r ; Disallow: */Match/GetTeamsHeadToHeadMatches\r ; Disallow: */Match/MatchTemasNews2\r ; Disallow: */Match/MatchTemasVideos\r ; Disallow: */Match/MatchTemasVideos\r",
-  "https://www.filgoal.com": "200 User-agent: *\r ; Disallow: /arabic/*.aspx\r ; Disallow: /login/\r ; Disallow: /register/\r ; Disallow: /account/\r ; Disallow: /articles/increaseviewcount\r",
-  "https://www.beinsports.com": "200 User-agent: * ; Disallow: /en/ ; Disallow: /ar/ ; Disallow: /us/ ; Disallow: /france/ ; Disallow: /id/ ; Disallow: /th/ ; Disallow: /my/ ; Disallow: /sg/ ; Disallow: /ph/ ; Disallow: /hk/ ; Disallow: /au/ ; Disallow: /en-my/ ; Disallow: /en-sg/ ; Disallow: /en-ph/ ; Disallow: /en-id/ ; Disallow: /en-th/ ; Disallow: /en-hk/ ; Disallow: /*?u=* ; Disallow: /*?f=* ; Disallow: /*?g=* ; Disallow: /*?q=* ; Disallow: /*?2=* ; Disallow: /*?5=* ; Disallow: /*?id5=*",
-  "https://www.btolat.com": "200 User-agent: *\r ; Disallow: /bin/\r ; Disallow: /can.btolat.com\r ; Disallow: /canmob.btolat.com\r ; Disallow: /168615412$\r ; Disallow: /video/loadmore/*\r ; Disallow: /news/loadmore/*\r",
-  "https://www.fotmob.com": "200 User-agent: * ; Allow: / ; Disallow: /api/* ; Disallow: /auth/* ; Disallow: /info ; Disallow: /health ; Disallow: /contact_us ; User-agent: Googlebot ; Allow: /api/* ; User-agent: Qwantbot ; Allow: /api/* ; User-agent: Bingbot ; Allow: /api/* ; User-agent: AmazonAdBot ; Allow: /api/*",
-  "https://api.fifa.com": "503 ",
   "https://www.the-afc.com": "200 user-agent: *",
-  "https://www.transfermarkt.com": "200 User-agent: AhrefsBot\r ; User-agent: AI2Bot\r ; User-agent: Ai2Bot-Dolma\r ; User-agent: aiHitBot\r ; User-agent: Amazonbot\r ; User-agent: Andibot\r ; User-agent: Applebot-Extended\r ; User-agent: Awario\r ; User-agent: Baiduspider\r ; User-agent: bedrockbot\r ; User-agent: BLEXBot\r ; User-agent: Brightbot 1.0\r ; User-agent: Bytespider\r ; User-agent: CCBot\r ; User-agent: cohere-ai\r ; User-agent: cohere-training-data-crawler\r ; User-agent: Cotoyogi\r ; User-agent: Crawlspace\r ; User-agent: DataForSeoBot\r ; User-agent: Datenbank Crawler\r ; User-agent: Devin\r ; User-agent: Diffbot\r ; User-agent: dotbot\r ; User-agent: DuckAssistBot\r ; User-agent: Echobot Bot\r"
+  "https://www.fotmob.com": "200 User-agent: * ; Allow: / ; Disallow: /api/* ; Disallow: /auth/* ; Disallow: /info ; Disallow: /health ; Disallow: /contact_us ; User-agent: Googlebot ; Allow: /api/* ; User-agent: Qwantbot ; Allow: /api/* ; User-agent: Bingbot ; Allow: /api/* ; User-agent: AmazonAdBot ; Allow: /api/*",
+  "https://www.kooora.com": "200 User-agent: *"
  },
  "out": [
   {
@@ -34,17 +18,27 @@
    "len": 103221,
    "arCount": 230,
    "arSample": "دوري نجوم قطر | تخطي إلى المحتوى الرئيسي | دوري نجوم بنك الدوحة | جدول المباريات | ترتيب الفرق | ترتيب الهدافين | تاريخ الدوري | سجل الأبطال | تذاكر المباريات | عن الدوري | دوري جيتور | جدول المباريات والنتائج | الأفضل في الشهر | كأس قطر | عن كأس قطر | عن البطولة | معرض الصور | ألبوم الفيديو | المجموعة الإعلامية | المركز الإعلامي | تسليط ضوء | جائزة الإتحاد القطري لكرة | تسجيل الدخول | مواقع التواصل الاجتماعي | سناب شات",
-   "head": "<!DOCTYPE html> <html lang=\"ar\" dir=\"rtl\" prefix=\"content: http://purl.org/rss/1.0/modules/content/ dc: http://purl.org/dc/terms/ foaf: http://xmlns.com/foaf/0.1/ og: http://ogp.me/ns# rdfs: http://www.w3.org/2000/01/rdf-schema# schema: http://schema.org/ sioc: http://rdfs.org/sioc/ns# sioct:"
+   "head": "<!DOCTYPE html> <html lang=\"ar\" dir=\"rtl\" prefix=\"content: http://purl.org/rss/1.0/modules/content/ dc: http://purl.org/dc/terms/ foaf: http://xmlns.com/foaf/0.1/ og: http://ogp.me/ns# rdfs: http://www.w3.org/2000/01/rdf-schema# schema: http://schema.org/ sioc: http://rdfs.org/sioc/ns# sioct:",
+   "links": [
+    "/ar/news/al-sadd-coach-razvan-lucescu-and-player-hassan-al-haydous-spoke-media-ahead-qatar-cup-2026",
+    "/ar/news/al-rayyan-coach-vicente-moreno-and-player-ahmed-al-minhali-speak-media-ahead-qatar-cup-2026",
+    "/ar/club-licensing"
+   ]
   },
   {
-   "u": "https://www.qsl.qa/ar/clubs",
-   "status": 404,
-   "final": "https://www.qsl.qa/ar/clubs",
+   "u": "https://www.qsl.qa/en",
+   "status": 200,
+   "final": "https://www.qsl.qa/en",
    "type": "text/html; charset=utf-8",
-   "len": 34451,
-   "arCount": 96,
-   "arSample": "تخطي إلى المحتوى الرئيسي | دوري نجوم قطر | دوري نجوم بنك الدوحة | جدول المباريات | ترتيب الفرق | ترتيب الهدافين | تاريخ الدوري | سجل الأبطال | تذاكر المباريات | عن الدوري | دوري جيتور | جدول المباريات والنتائج | الأفضل في الشهر | كأس قطر | عن كأس قطر | عن البطولة | معرض الصور | ألبوم الفيديو | المجموعة الإعلامية | المركز الإعلامي | تسليط ضوء | جائزة الإتحاد القطري لكرة | تسجيل الدخول | مواقع التواصل الاجتماعي | سناب شات",
-   "head": "<!DOCTYPE html> <html lang=\"ar\" dir=\"rtl\" prefix=\"content: http://purl.org/rss/1.0/modules/content/ dc: http://purl.org/dc/terms/ foaf: http://xmlns.com/foaf/0.1/ og: http://ogp.me/ns# rdfs: http://www.w3.org/2000/01/rdf-schema# schema: http://schema.org/ sioc: http://rdfs.org/sioc/ns# sioct:"
+   "len": 102711,
+   "arCount": 0,
+   "arSample": "",
+   "head": "<!DOCTYPE html> <html lang=\"en\" dir=\"ltr\" prefix=\"content: http://purl.org/rss/1.0/modules/content/ dc: http://purl.org/dc/terms/ foaf: http://xmlns.com/foaf/0.1/ og: http://ogp.me/ns# rdfs: http://www.w3.org/2000/01/rdf-schema# schema: http://schema.org/ sioc: http://rdfs.org/sioc/ns# sioct:",
+   "links": [
+    "/en/news/al-sadd-coach-razvan-lucescu-and-player-hassan-al-haydous-spoke-media-ahead-qatar-cup-2026",
+    "/en/news/al-rayyan-coach-vicente-moreno-and-player-ahmed-al-minhali-speak-media-ahead-qatar-cup-2026",
+    "/en/club-licensing"
+   ]
   },
   {
    "u": "https://www.uaeproleague.ae/ar",
@@ -54,21 +48,31 @@
    "len": 283682,
    "arCount": 474,
    "arSample": "رابطة المحترفين الإماراتية | تسجيل الدخول إلى حسابك | التسجيل باستخدام البريد الالكتروني | البريد الالكتروني | أدخل بريدك | كلمة المرور | أدخل كلمة المرور | نسيت كلمة المرور | تسجيل الدخول | تسجيل الدخول باستخدام وسائل | التواصل الاجتماعي | ليس لديك حساب حتى | أنشئ حسابا | لتتابع فرقك المفضلة عن | ستكون مؤهلا | للحصول على مزايا حصرية | للأعضاء مثل الحصول على | تذاكر خاصة والاطلاع المبكر | على الأخبار قبل الآخرين | لا تتردد | أنشئ حسابك اليوم لتتمتع | بالمزايا الحصرية | إنشاء حساب | الاسم الكامل | روسيا البيضاء",
-   "head": "<!DOCTYPE html> <html lang=\"ar\" dir=\"rtl\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"> <meta name=\"csrf-token\" content=\"ljRqoiGY5Ix13Kko4fjR0sxdu0st2cfxgWOIn6ik\"> <title> رابطة المحترفين الإماراتية - </title> <meta nam"
+   "head": "<!DOCTYPE html> <html lang=\"ar\" dir=\"rtl\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"> <meta name=\"csrf-token\" content=\"gUhVugGdVXZpbXCe0QbUJu17YoaadklPwBdGWzhO\"> <title> رابطة المحترفين الإماراتية - </title> <meta nam",
+   "links": [
+    "https://www.uaeproleague.ae/ar/clubs",
+    "https://www.uaeproleague.ae/ar/player/sergio-pereira-andrade/adnoc-pro-league-5",
+    "https://www.uaeproleague.ae/ar/player/ousmane-camara/adnoc-pro-league-5",
+    "https://www.uaeproleague.ae/pages/ar/about-uae-club-licensing",
+    "https://www.uaeproleague.ae/pages/ar/club-development-programs"
+   ]
   },
   {
-   "u": "https://www.proleague.ae/ar",
-   "err": "TypeError: fetch failed"
-  },
-  {
-   "u": "https://www.efa.com.eg/",
-   "status": 403,
-   "final": "https://www.efa.com.eg/",
+   "u": "https://www.uaeproleague.ae/en",
+   "status": 200,
+   "final": "https://www.uaeproleague.ae/en",
    "type": "text/html; charset=UTF-8",
-   "len": 5218,
+   "len": 284385,
    "arCount": 0,
    "arSample": "",
-   "head": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal"
+   "head": "<!DOCTYPE html> <html lang=\"en\" dir=\"ltr\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"> <meta name=\"csrf-token\" content=\"uPYui9ypVEQzymNLkalhnZx83MKU66cHpJ73CXAn\"> <title>UAE Pro League - Home</title> <meta name=\"descrip",
+   "links": [
+    "https://www.uaeproleague.ae/en/clubs",
+    "https://www.uaeproleague.ae/en/player/sergio-pereira-andrade/adnoc-pro-league-5",
+    "https://www.uaeproleague.ae/en/player/ousmane-camara/adnoc-pro-league-5",
+    "https://www.uaeproleague.ae/pages/en/about-uae-club-licensing",
+    "https://www.uaeproleague.ae/pages/en/club-development-programs"
+   ]
   },
   {
    "u": "https://www.egyptianproleague.com/ar",
@@ -78,7 +82,63 @@
    "len": 421369,
    "arCount": 343,
    "arSample": "الموقع الرسمي لرابطة الأندية | المحترفة المصرية | تغطية كل ما يتعلق | بالدوري المصري وكأس رابطة | الأندية المصرية المحترفة والبيانات | الرسمية وننقل أهم الأخبار | والإحصائيات ونتائج المباريات والمؤتمرات | الصحفية وتصريحات اللاعبين والمدربين | عن الرابطة | المركز الاعلامي | الأندية المشاركة | الاتحاد السكندري | البنك الأهلي | الشرقية إنبي | سيراميكا كليوباترا | طلائع الجيش | مودرن سبورت | السويس بتروجيت | غزل المحلة | وادي دجلة | المقاولون العرب | أبو قير للأسمدة | بترول أسيوط | أحدث الأخبار | عقوبات الجولة",
-   "head": "<!DOCTYPE html><html lang=\"en\" data-critters-container><head> <meta charset=\"utf-8\"> <title>الموقع الرسمي لرابطة الأندية المحترفة المصرية </title> <meta> <base href=\"/\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"icon\" type=\"image/x-icon\" href=\"fa"
+   "head": "<!DOCTYPE html><html lang=\"en\" data-critters-container><head> <meta charset=\"utf-8\"> <title>الموقع الرسمي لرابطة الأندية المحترفة المصرية </title> <meta> <base href=\"/\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"icon\" type=\"image/x-icon\" href=\"fa",
+   "links": [
+    "/team/18/detials/13",
+    "/team/20/detials/1",
+    "/team/21/detials/2188",
+    "/team/22/detials/617",
+    "/team/23/detials/2",
+    "/team/24/detials/8",
+    "/team/26/detials/14456",
+    "/team/28/detials/1451",
+    "/team/29/detials/1683",
+    "/team/30/detials/860",
+    "/team/31/detials/12723",
+    "/team/32/detials/304",
+    "/team/34/detials/12724",
+    "/team/36/detials/14455",
+    "/team/38/detials/7",
+    "/team/42/detials/1016",
+    "/team/43/detials/11",
+    "/team/45/detials/null",
+    "/team/46/detials/null",
+    "/team/47/detials/12",
+    "https://egypl-api.azurewebsites.net/Teams?PageSize=21"
+   ]
+  },
+  {
+   "u": "https://www.egyptianproleague.com/en",
+   "status": 200,
+   "final": "https://www.egyptianproleague.com/en",
+   "type": "text/html; charset=utf-8",
+   "len": 421369,
+   "arCount": 343,
+   "arSample": "الموقع الرسمي لرابطة الأندية | المحترفة المصرية | تغطية كل ما يتعلق | بالدوري المصري وكأس رابطة | الأندية المصرية المحترفة والبيانات | الرسمية وننقل أهم الأخبار | والإحصائيات ونتائج المباريات والمؤتمرات | الصحفية وتصريحات اللاعبين والمدربين | عن الرابطة | المركز الاعلامي | الأندية المشاركة | الاتحاد السكندري | البنك الأهلي | الشرقية إنبي | سيراميكا كليوباترا | طلائع الجيش | مودرن سبورت | السويس بتروجيت | غزل المحلة | وادي دجلة | المقاولون العرب | أبو قير للأسمدة | بترول أسيوط | أحدث الأخبار | عقوبات الجولة",
+   "head": "<!DOCTYPE html><html lang=\"en\" data-critters-container><head> <meta charset=\"utf-8\"> <title>الموقع الرسمي لرابطة الأندية المحترفة المصرية </title> <meta> <base href=\"/\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"icon\" type=\"image/x-icon\" href=\"fa",
+   "links": [
+    "/team/18/detials/13",
+    "/team/20/detials/1",
+    "/team/21/detials/2188",
+    "/team/22/detials/617",
+    "/team/23/detials/2",
+    "/team/24/detials/8",
+    "/team/26/detials/14456",
+    "/team/28/detials/1451",
+    "/team/29/detials/1683",
+    "/team/30/detials/860",
+    "/team/31/detials/12723",
+    "/team/32/detials/304",
+    "/team/34/detials/12724",
+    "/team/36/detials/14455",
+    "/team/38/detials/7",
+    "/team/42/detials/1016",
+    "/team/43/detials/11",
+    "/team/45/detials/null",
+    "/team/46/detials/null",
+    "/team/47/detials/12",
+    "https://egypl-api.azurewebsites.net/Teams?PageSize=21"
+   ]
   },
   {
    "u": "https://www.lnfp.ma/",
@@ -88,143 +148,10 @@
    "len": 287728,
    "arCount": 39,
    "arSample": "الجيش الملكي | النادي المكناسي | الدفاع الحسني الجديدي | اتحاد الفتح الرياضي | حسنية أكادير | الاتحاد الرياضي لطنجة | الكوكب المراكشي | المغرب الرياضي الفاسي | المغرب أتلتيك تطوان | نادي الرجاء الرياضي | نهضة أتلتيك الزمامرة | النهضة الرياضية البركانية | أمل تزنيت | اتحاد تواركة | نادي الوداد الرياضي | وداد تمارة | شباب أطلس خنيفرة | نادي شباب ابن جرير | الاتحاد الزموري الخميسات | شباب المسيرة الرياضي | شباب السوالم الرياضي | النادي الرياضي القنيطري | نادي مولودية وجدة | نادي أولمبيك خريبكة | نادي أولمبيك أسفي",
-   "head": "<!DOCTYPE html> <html lang=\"fr\"> <head> <meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\"> <title>LNFP – Ligue Nationale de Football Professionnel</title> <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"> <link href=\"https://font"
-  },
-  {
-   "u": "https://frmf.ma/ar/",
-   "status": 403,
-   "final": "https://frmf.ma/ar/",
-   "type": "text/html; charset=UTF-8",
-   "len": 5302,
-   "arCount": 0,
-   "arSample": "",
-   "head": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal"
-  },
-  {
-   "u": "https://www.kfa.org.kw/",
-   "err": "TypeError: fetch failed"
-  },
-  {
-   "u": "https://www.bfa.bh/",
-   "status": 200,
-   "final": "https://bfa.bh/",
-   "type": "text/html",
-   "len": 4473,
-   "arCount": 0,
-   "arSample": "",
-   "head": "<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"UTF-8\" /> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1\" /> <title>Bahrain Football Association</title> <meta name=\"description\" content=\"The official website of the Bahrain Football Asso"
-  },
-  {
-   "u": "https://www.ofa.om/",
-   "err": "TypeError: fetch failed"
-  },
-  {
-   "u": "https://www.jfa.jo/",
-   "status": 200,
-   "final": "https://www.jfa.jo/",
-   "type": "text/html; charset=UTF-8",
-   "len": 70595,
-   "arCount": 443,
-   "arSample": "الاتحاد الأردني لكرة القدم | الموقع الكتروني للاتحاد الأردني | لكرة القدم | ينشر أخبار كرة القدم | أخبار رياضة محلية | اخبار رياضة دولية | اخبار كرة نسوية | اخبار المنتخبات | اخبار البطولات | اخبار حكام | اخبار واعدين | منتخب النشامى | منتخب النشميات | الاتحاد الاردني لكرة القدم | عن الاتحاد | من نحن | مجلس الإدارة | التقارير الإدارية والمالية | اللوائح والتعليمات | تواصل معنا | المنتخبات الوطنية | المنتخب الوطني | المنتخب النسوي | شعار جماهير النشامى | الدوري الأردني للمحترفين",
-   "head": "<!DOCTYPE html> <html dir=\"rtl\" lang=\"ar\"> <head> <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" /> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <meta name=\"google-site-verification\" content=\"MIt3bjqUe-gJ4sN-DMl7SEcKsJXS0HpevlCzVfGjmVo\" /> <meta http"
-  },
-  {
-   "u": "https://www.iraqfa.com/",
-   "err": "TypeError: fetch failed"
-  },
-  {
-   "u": "https://lfp.dz/",
-   "err": "TypeError: fetch failed"
-  },
-  {
-   "u": "https://www.ftf.org.tn/ar/",
-   "status": 200,
-   "final": "https://www.ftf.org.tn/fr/",
-   "type": "text/html; charset=UTF-8",
-   "len": 74082,
-   "arCount": 0,
-   "arSample": "",
-   "head": "<!DOCTYPE html> <html class=\"no-js\" lang=\"fr-FR\"> <head> <script> (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBe"
-  },
-  {
-   "u": "https://www.kooora.com/",
-   "status": 200,
-   "final": "https://www.kooora.com/",
-   "type": "text/html; charset=utf-8",
-   "len": 954918,
-   "arCount": 4116,
-   "arSample": "الموقع العربي الرياضي الأول | كووورة هو الموقع الرياضي | العربي الأول لمتابعة مباريات | اليوم والنتائج المباشرة وأخبار | جميع المسابقات الكروية حول | مباريات اليوم | جدول البث | منتديات كووورة | مسابقات عالمية | كل المسابقات | دوري أبطال آسيا النخبة | دوري أبطال إفريقيا | الدوري الأوروبي | الدول الأوروبية | الدوري الإسباني | لا ليجا | الدوري الإنجليزي الممتاز | الدوري الإيطالي | الدوري الألماني | الدوري الفرنسي | الدول العربية | دوري روشن السعودي | الدوري المصري الممتاز | الدوري المغربي الممتاز | الرابطة الجزائرية الأولى",
-   "head": "<!DOCTYPE html><html lang=\"ar\" dir=\"rtl\" class=\"fco-kooora\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"/assets/images/favicons/16x16.png?v=1.137.3\" data-next-head=\"\"/><link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/assets/images/favico"
-  },
-  {
-   "u": "https://www.yallakora.com/",
-   "status": 200,
-   "final": "https://www.yallakora.com/mainpage",
-   "type": "text/html; charset=utf-8",
-   "len": 227633,
-   "arCount": 501,
-   "arSample": "يلاكورة الموقع الرياضي الأول | فى الشرق الأوسط | مواعيد المباريات ونقل مباشر | لمنتخب مصر | الدوري المصري والأهلي والزمالك | والدوري الإنجليزي | السعودي وأبطال أوروبا | أبطال أفريقيا | دوريات وبطولات | آخر الانتقالات | رياضات أخرى | مسابقة التوقعات | للإعلان معنا | سياسة الخصوصية | كأس السوبر | كرة سلة | كأس مصر | كأس رابطة الأندية | دوري القسم الثاني | دوري أبطال أفريقيا | الكونفيدرالية الأفريقية | كأس آسيا | تصفيات أمم أفريقيا | دوري الأمم الأوروبية | كأس السوبر الأفريقي",
-   "head": " <!DOCTYPE html> <html lang=\"ar\"> <head> <link rel=\"preconnect\" href=\"https://www.googletagmanager.com\" crossorigin> <link rel=\"preconnect\" href=\"https://securepubads.g.doubleclick.net\" crossorigin> <link rel=\"preconnect\" href=\"https://www.google-analytics.com\" crossorigin> <l"
-  },
-  {
-   "u": "https://www.filgoal.com/",
-   "status": 200,
-   "final": "https://www.filgoal.com/",
-   "type": "text/html",
-   "len": 159763,
-   "arCount": 445,
-   "arSample": "فى الجول | الموقع الرياضى الرائد فى | الوطن العربى | في الجول | أشهر وأسرع موقع رياضي | مصري وعربي | تغطية إخبارية متميزة لكافة | الأحداث الرياضية في مصر | انفرادات الدورى الأهلي والزمالك | إبحث في الموقع | اكتشف الجديد | محتوى إخباري | فانتازي في الجول | مسابقة التوقعات | آراء حرة | ركن الألعاب | الدوري المصري | الدوري الإنجليزي الممتاز | الدوري الإسباني | الدوري الإيطالي | الدوري التركي | الدوري الألماني | دوري أبطال إفريقيا | كأس الكونفدرالية | دوري أبطال أوروبا",
-   "head": "<!doctype html> <!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"ar\"> <!--<![endif]--> <head> <meta charset=\"UTF-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\"> <title>FilGoal | فى الجول | الموقع الرياضى الرائد فى مصر و الوطن العربى</title> <met"
-  },
-  {
-   "u": "https://www.beinsports.com/ar-mena/",
-   "status": 200,
-   "final": "https://www.beinsports.com/ar-mena",
-   "type": "text/html; charset=utf-8",
-   "len": 1679856,
-   "arCount": 4000,
-   "arSample": "نتائج مباشرة | جدول البث | إغلاق القائمة الجانبية | إدارة التنبيهات | انضم إلى قائمة النشرة | اتصل بنا | الأسئلة الأكثر شيوعا | دليل التلفاز | احصل على | معلومات عن هذا الموقع | تيك توك | ديلي موشن | دوري أبطال أوروبا | الدوري الإنجليزي الممتاز | الدوري الإسباني | لا ليجا | الدوري الفرنسي | الدوري الأوروبي | دوري أبطال أفريقيا | دوري أبطال آسيا للنخبة | دوري المؤتمر الأوروبي | كأس الاتحاد الأفريقي | الدوري التركي الممتاز | كوبا ليبرتادوريس | دوري الأمم الأوروبية",
-   "head": "<!DOCTYPE html><html lang=\"ar-mena\"><head><link rel=\"preload\" href=\"https://secure.widget.cloud.opta.net/v3/css/v3.football.opta-widgets.css\" as=\"style\"/><link rel=\"preload\" href=\"https://secure.widget.cloud.opta.net/v3/css/v3.rtl.opta-widgets.css\" as=\"style\"/><meta charSet=\"utf-8\"/><meta name=\"view"
-  },
-  {
-   "u": "https://www.btolat.com/",
-   "status": 200,
-   "final": "https://www.btolat.com/",
-   "type": "text/html; charset=utf-8",
-   "len": 114769,
-   "arCount": 513,
-   "arSample": "بطولات الموقع الرياضي الأشمل | في مصر والوطن العربي | أحد أشهر المواقع الرياضية | والشرق الأوسط ويقدم تغطية | يومية وشاملة لجميع أخبار | الرياضة ومواعيد ونتائج المباريات | مباريات اليوم | توقعات مباريات اليوم | مباراه اليوم | مباراة اليوم | نتيجة مباراة توقع نتائج | توقعات المباريات | نتائج المباريات | الدوري السعودي | الدوري الإيطالي | الدوري الإنجليزي | الدوري الأسباني | كأس أسيا | دوري أبطال أوربا | كاس الأمم الأفريقية | أبطال أسيا | أبطال أفريقيا | شارع شهاب | تطبيق بطولات | نتائج مباشرة وإشعار بكل",
-   "head": " <!doctype html> <html lang=\"ar\" dir=\"rtl\"> <head> <title>بطولات الموقع الرياضي الأشمل في مصر والوطن العربي</title> <meta charset=\"UTF-8\" /> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\"> <meta name=\"x-starturl\" content=\"www.btolat.com\" /> "
-  },
-  {
-   "u": "https://www.fotmob.com/ar/players/30981/lionel-messi",
-   "status": 200,
-   "final": "https://www.fotmob.com/ar/players/30981/lionel-messi",
-   "type": "text/html; charset=utf-8",
-   "len": 3256967,
-   "arCount": 61067,
-   "arSample": "اهم الاخبار | ليو ميسي | الإحصاءات والمسيرة الاحترافية والقيمة | إنتر ميامي | القدم المفضلة | قيمة الانتقال | إلى المحتوى الرئيسي | استخدم التطبيق | من نحن | نهاية العقد | جناح أيمن | غير ذلك | لاعب وسط مهاجم | صفات اللاعب | الإحصائيات مقارنة بلاعبي وسط | الأجنحة الآخرين | محاولات التسديد | صناعة الفرص | ربح المبارزات الهوائية | مساهمات دفاعية | القيمة التقديرية للانتقال | الدوري الأمريكي للمحترفين | صناعة الأهداف | شارك كأساسي | الدقائق الملعوبة",
-   "head": "<!DOCTYPE html><html lang=\"ar\" dir=\"rtl\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=5.0\" data-next-head=\"\"/><meta name=\"apple-itunes-app\" content=\"app-id=488575683\" data-next-head=\"\"/><link rel=\"alternate\" href=\""
-  },
-  {
-   "u": "https://www.fotmob.com/api/playerData?id=30981",
-   "status": 404,
-   "final": "https://www.fotmob.com/api/playerData?id=30981",
-   "type": null,
-   "len": 0,
-   "arCount": 0,
-   "arSample": "",
-   "head": ""
-  },
-  {
-   "u": "https://api.fifa.com/api/v3/competitions/17?language=ar",
-   "status": 200,
-   "final": "https://api.fifa.com/api/v3/competitions/17?language=ar",
-   "type": "application/json; charset=utf-8",
-   "len": 289,
-   "arCount": 1,
-   "arSample": "كأس العالم",
-   "head": "{\"IdCompetition\":\"17\",\"Name\":[{\"Locale\":\"ar-SA\",\"Description\":\"كأس العالم FIFA™\"}],\"IdConfederation\":[],\"IdMemberAssociation\":[],\"IdOwner\":\"FIFA\",\"Gender\":1,\"FootballType\":0,\"TeamType\":1,\"CompetitionType\":3,\"AgeType\":7,\"DisplayOrder\":null,\"Properties\":{\"IdIFES\":\"FWC\"},\"IsUpdateable\":null}"
+   "head": "<!DOCTYPE html> <html lang=\"fr\"> <head> <meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\"> <title>LNFP – Ligue Nationale de Football Professionnel</title> <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"> <link href=\"https://font",
+   "links": [
+    "#clubs"
+   ]
   },
   {
    "u": "https://www.the-afc.com/ar/",
@@ -234,17 +161,161 @@
    "len": 756611,
    "arCount": 241,
    "arSample": "تسجيل الدخول | المنتخبات الوطنية | تعريف بالاتحاد الآسيوي لكرة | نتائج مباشرة | مركز الألعاب | مسابقات الأندية | الاتحاد الآسيوي لكرة القدم | الاتصال بنا | القناة الإعلامية | أحكام الخدمة | خارطة الموقع | الرسالة الأخبارية | حقوق النشر | جميع الحقوق محفوظة | التصفيات الآسيوية | الصفحة الرئيسية | النتائج وجداول الترتيب | التصفيات الآسيوية الصور | ملفات للتنزيل | التصفيات الآسيوية ملفات للتنزيل | صفحة الشريك | كأس آسيا | مشاهدة المباريات | صفحة الشركاء | كأس آسيا الارشيف",
-   "head": "<!DOCTYPE html><html lang=\"ar\" dir=\"rtl\" class=\"neutral\" style=\"--afc-hyperlink-color:#1C266B;--afc-tab-background-color:#1C266B;--afc-score-color:#1C266B;--afc-text-color:#2b2b2b;--afc-header-background-color:#1C266B;--afc-header-link-color:#f6f6f6;--afc-tab-text-color:#f6f6f6;--afc-tab-background"
+   "head": "<!DOCTYPE html><html lang=\"ar\" dir=\"rtl\" class=\"neutral\" style=\"--afc-hyperlink-color:#1C266B;--afc-tab-background-color:#1C266B;--afc-score-color:#1C266B;--afc-text-color:#2b2b2b;--afc-header-background-color:#1C266B;--afc-header-link-color:#f6f6f6;--afc-tab-text-color:#f6f6f6;--afc-tab-background",
+   "links": [
+    "/image/AFG/2026-27/Club-Fantasy-Predictor/ACL-Elite/MD7/ACLElite_Fantasy_PopupBanner_512x640px_AR.png",
+    "/ar/club.html"
+   ]
   },
   {
-   "u": "https://www.transfermarkt.com/",
-   "status": 202,
-   "final": "https://www.transfermarkt.com/",
-   "type": "text/html; charset=UTF-8",
-   "len": 0,
+   "u": "https://www.the-afc.com/en/",
+   "status": 200,
+   "final": "https://www.the-afc.com/en/",
+   "type": "text/html;charset=utf-8",
+   "len": 784461,
    "arCount": 0,
    "arSample": "",
-   "head": ""
+   "head": "<!DOCTYPE html><html lang=\"en\" dir=\"ltr\" class=\"neutral\" style=\"--afc-hyperlink-color:#1C266B;--afc-tab-background-color:#1C266B;--afc-score-color:#1C266B;--afc-text-color:#2b2b2b;--afc-header-background-color:#1C266B;--afc-header-link-color:#f6f6f6;--afc-tab-text-color:#f6f6f6;--afc-tab-background",
+   "links": [
+    "/image/AFG/2026-27/Club-Fantasy-Predictor/ACL-Elite/MD7/ACLElite_Fantasy_PopupBanner_512x640px_EN.png",
+    "/en/club.html"
+   ]
+  },
+  {
+   "u": "https://www.fotmob.com/ar/teams/8189/squad/al-hilal",
+   "status": 200,
+   "final": "https://www.fotmob.com/ar/teams/8189/overview/angelholms-ff",
+   "type": "text/html; charset=utf-8",
+   "len": 3183000,
+   "arCount": 60916,
+   "arSample": "اهم الاخبار | معلومات الفريق وأفضل اللاعبين | احصل على أحدث نتائج | المباريات القادمة | ترتيب الدوري | أبرز إحصائيات اللاعبين وأخبار | يتم تحديثها مباشرة | طوال الموسم | إلى المحتوى الرئيسي | استخدم التطبيق | من نحن | مزامنة مع التقويم | أقسام الفريق | نظرة عامة | جدول الترتيب | إحصائيات اللاعبين | إحصائيات الفرق | مستوى الفريق | الدوري السويدي | الدرجة الثالثة | شخوفدى أيك | كريستيان ستادس | ملحق صعود | ملحق الهبوط | أفضل الهدافين",
+   "head": "<!DOCTYPE html><html lang=\"ar\" dir=\"rtl\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=5.0\" data-next-head=\"\"/><meta name=\"apple-itunes-app\" content=\"app-id=488575683\" data-next-head=\"\"/><link rel=\"alternate\" href=\"",
+   "links": [
+    "https://www.fotmob.com/teams/8189/overview/angelholms-ff",
+    "https://www.fotmob.com/en-GB/teams/8189/overview/angelholms-ff",
+    "https://www.fotmob.com/ar/teams/8189/overview/angelholms-ff",
+    "https://www.fotmob.com/bg/teams/8189/overview/angelholms-ff",
+    "https://www.fotmob.com/ckb/teams/8189/overview/angelholms-ff",
+    "https://www.fotmob.com/cs/teams/8189/overview/angelholms-ff",
+    "https://www.fotmob.com/da/teams/8189/overview/angelholms-ff",
+    "https://www.fotmob.com/de/teams/8189/overview/angelholms-ff",
+    "https://www.fotmob.com/el/teams/8189/overview/angelholms-ff",
+    "https://www.fotmob.com/es/teams/8189/overview/angelholms-ff",
+    "https://www.fotmob.com/es-419/teams/8189/overview/angelholms-ff",
+    "https://www.fotmob.com/fa/teams/8189/overview/angelholms-ff",
+    "https://www.fotmob.com/fi/teams/8189/overview/angelholms-ff",
+    "https://www.fotmob.com/fr/teams/8189/overview/angelholms-ff",
+    "https://www.fotmob.com/hi/teams/8189/overview/angelholms-ff",
+    "https://www.fotmob.com/hu/teams/8189/overview/angelholms-ff",
+    "https://www.fotmob.com/id/teams/8189/overview/angelholms-ff",
+    "https://www.fotmob.com/it/teams/8189/overview/angelholms-ff",
+    "https://www.fotmob.com/ja/teams/8189/overview/angelholms-ff",
+    "https://www.fotmob.com/ko/teams/8189/overview/angelholms-ff",
+    "https://www.fotmob.com/my/teams/8189/overview/angelholms-ff",
+    "https://www.fotmob.com/nb/teams/8189/overview/angelholms-ff",
+    "https://www.fotmob.com/nl/teams/8189/overview/angelholms-ff",
+    "https://www.fotmob.com/pl/teams/8189/overview/angelholms-ff",
+    "https://www.fotmob.com/pt-BR/teams/8189/overview/angelholms-ff",
+    "https://www.fotmob.com/pt-PT/teams/8189/overview/angelholms-ff",
+    "https://www.fotmob.com/ro/teams/8189/overview/angelholms-ff",
+    "https://www.fotmob.com/ru/teams/8189/overview/angelholms-ff",
+    "https://www.fotmob.com/sv/teams/8189/overview/angelholms-ff",
+    "https://www.fotmob.com/sw/teams/8189/overview/angelholms-ff",
+    "https://www.fotmob.com/th/teams/8189/overview/angelholms-ff",
+    "https://www.fotmob.com/tr/teams/8189/overview/angelholms-ff",
+    "https://www.fotmob.com/uk/teams/8189/overview/angelholms-ff",
+    "https://www.fotmob.com/vi/teams/8189/overview/angelholms-ff",
+    "https://www.fotmob.com/zh-Hans/teams/8189/overview/angelholms-ff",
+    "/ar/teams/8520/overview",
+    "/ar/teams/8189/synccalendar",
+    "/ar/teams/8189/overview/angelholms-ff",
+    "/ar/teams/8189/table/angelholms-ff",
+    "/ar/teams/8189/fixtures/angelholms-ff",
+    "/ar/teams/8189/stats/angelholms-ff/players",
+    "/ar/teams/8189/stats/angelholms-ff/teams",
+    "/ar/teams/8189/history/angelholms-ff",
+    "/ar/teams/8333/overview/trelleborgs-ff",
+    "/ar/teams/6174/overview/lunds-bk",
+    "/ar/teams/418688/overview/hassleholms-if",
+    "/ar/teams/1331261/overview/afc-malmoe",
+    "/ar/teams/6622/overview/atvidaberg",
+    "/ar/teams/6170/overview/fc-rosengard",
+    "/ar/teams/6153/overview/skovde-aik",
+    "/ar/teams/241064/overview/bk-olympic",
+    "/ar/teams/8510/overview/jonkoping-s",
+    "/ar/teams/6183/overview/trollhattan-fc",
+    "/ar/teams/241285/overview/tvaakers-if",
+    "/ar/teams/1965/overview/kristianstad-fc",
+    "/ar/teams/303470/overview/eskilsminne-if",
+    "/ar/teams/6173/overview/laholms-fk",
+    "/ar/teams/73158/overview/utsiktens-bk",
+    "/ar/players/1333172/vilgot-carlsson",
+    "/ar/players/1386502/anton-nilsson",
+    "/ar/players/1771090/adam-touray",
+    "/ar/leagues/169/stats/season/30704/players/goals/team/8189/aengelholms-ff",
+    "/ar/players/27940/joakim-persson",
+    "/ar/players/27973/christian-jardler",
+    "/ar/players/1085954/alexander-tengryd",
+    "/ar/players/30424/andreas-granqvist",
+    "/ar/lineup-builder"
+   ]
+  },
+  {
+   "u": "https://www.fotmob.com/legal/terms",
+   "status": 404,
+   "final": "https://www.fotmob.com/legal/terms",
+   "type": "text/html; charset=utf-8",
+   "len": 225299,
+   "arCount": 0,
+   "arSample": "",
+   "head": "<!DOCTYPE html><html lang=\"en\" dir=\"ltr\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=5.0\" data-next-head=\"\"/><meta name=\"apple-itunes-app\" content=\"app-id=488575683\" data-next-head=\"\"/><link rel=\"alternate\" href=\"",
+   "links": [
+    "/lineup-builder"
+   ]
+  },
+  {
+   "u": "https://www.kooora.com/",
+   "status": 200,
+   "final": "https://www.kooora.com/",
+   "type": "text/html; charset=utf-8",
+   "len": 954918,
+   "arCount": 4116,
+   "arSample": "الموقع العربي الرياضي الأول | كووورة هو الموقع الرياضي | العربي الأول لمتابعة مباريات | اليوم والنتائج المباشرة وأخبار | جميع المسابقات الكروية حول | مباريات اليوم | جدول البث | منتديات كووورة | مسابقات عالمية | كل المسابقات | دوري أبطال آسيا النخبة | دوري أبطال إفريقيا | الدوري الأوروبي | الدول الأوروبية | الدوري الإسباني | لا ليجا | الدوري الإنجليزي الممتاز | الدوري الإيطالي | الدوري الألماني | الدوري الفرنسي | الدول العربية | دوري روشن السعودي | الدوري المصري الممتاز | الدوري المغربي الممتاز | الرابطة الجزائرية الأولى",
+   "head": "<!DOCTYPE html><html lang=\"ar\" dir=\"rtl\" class=\"fco-kooora\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"/assets/images/favicons/16x16.png?v=1.137.3\" data-next-head=\"\"/><link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/assets/images/favico",
+   "links": [
+    "/كرة-القدم/لاعب/كيليان-مبابي/أخبار/5e9ilgrz3tzg9kd1gk3yvrahh",
+    "/كرة-القدم/لاعب/فينيسيوس-جونيور/أخبار/b4witgokm49tidm1a83qcvbop",
+    "/كرة-القدم/لاعب/لامين-يامال/أخبار/abr79wsl0folgkyvl821ggs2c",
+    "/كرة-القدم/لاعب/رافينيا/أخبار/2wl6h1rlrfnn2mr65vuo3t815",
+    "/كرة-القدم/لاعب/جود-بيلينجهام/أخبار/e83ula4wockmc2xid7185kcq2",
+    "/كرة-القدم/لاعب/إرلينج-هالاند/أخبار/atzboo800gv7gic2rgvgo0kq1",
+    "/كرة-القدم/لاعب/فلوريان-فيرتس/أخبار/2k5g68ywtr79lc45wozvifqlm",
+    "/كرة-القدم/لاعب/بوكايو-ساكا/أخبار/8tc7dcuwdeqbjgt7vw5p38xgq",
+    "/كرة-القدم/لاعب/كول-بالمر/أخبار/dl10343h8yopcgerzur5samwa",
+    "/كرة-القدم/لاعب/كريستيانو-رونالدو/أخبار/h17s3qts1dz1zqjw19jazzkl",
+    "/كرة-القدم/لاعب/سالم-الدوسري/أخبار/2ghv5nqgyn0wv9ekdx1ow0445",
+    "/كرة-القدم/لاعب/لاوتارو-مارتينيز/أخبار/7r2tgpdrr4v6n9d2gkzwmlazt",
+    "/كرة-القدم/لاعب/باولو-ديبالا/أخبار/93i0gcndi2m8giqqcm4knduxh",
+    "/كرة-القدم/لاعب/سكوت-مكتوميناي/أخبار/9fvo9v5e9r0ptibied6ejv3zd",
+    "/كرة-القدم/لاعب/هاري-كين/أخبار/b9g4qurpll4wizajo95c406hh",
+    "/كرة-القدم/لاعب/أشرف-حكيمي/أخبار/1vr896w03yky9kmu8x5tjkicp",
+    "https://cdn.sportfeeds.io/sdl/images/team/crest/small/mO3LkXbHxqxg9_30O7muL.png",
+    "https://cdn.sportfeeds.io/sdl/images/team/crest/small/BNnvdH3a8yPIRYWLEqCZI.png",
+    "https://cdn.sportfeeds.io/sdl/images/team/crest/small/oDgSZFnfrn1_iPMpaiAeE.png",
+    "https://cdn.sportfeeds.io/sdl/images/team/crest/small/wJjpgtwNHV6vK7lV8aqPG.png",
+    "https://cdn.sportfeeds.io/sdl/images/team/crest/small/bJ6JnITFKdJBWt6k1Ec9d.png",
+    "https://cdn.sportfeeds.io/sdl/images/team/crest/small/lvqYR8n9kbU0D62okGrQ7.png",
+    "https://cdn.sportfeeds.io/sdl/images/team/crest/small/8PxdsEL36I3iGEVmdJwYL.png",
+    "https://cdn.sportfeeds.io/sdl/images/team/crest/small/KibwnIu9dz490iG3qxeW0.png",
+    "https://cdn.sportfeeds.io/sdl/images/team/crest/small/WIX5UEBE261AfbtZ0NTsh.png",
+    "https://cdn.sportfeeds.io/sdl/images/team/crest/small/GuoT7tP6UwArB5CbnHNUa.png",
+    "https://cdn.sportfeeds.io/sdl/images/team/crest/small/rTItV-FkVz82dKZFKMyMy.png",
+    "https://cdn.sportfeeds.io/sdl/images/team/crest/small/EVkQKNAzefS38u47wN61S.png",
+    "https://cdn.sportfeeds.io/sdl/images/team/crest/small/fih3bLcvNkRT7ynX_u3gr.png",
+    "https://cdn.sportfeeds.io/sdl/images/team/crest/small/aeIYJYVg9wvoBSggwsv6R.png",
+    "https://cdn.sportfeeds.io/sdl/images/team/crest/small/hQsCamDEAXpa6QhWutkaB.png",
+    "https://cdn.sportfeeds.io/sdl/images/team/crest/small/lxQoD0LyZCVqhtRD3w6HI.png"
+   ]
   }
  ]
 }
