@@ -48,7 +48,7 @@
   {
    "name": "Liga MX",
    "id": 230,
-   "teams": 126
+   "teams": 144
   },
   {
    "name": "Brasileirao",
@@ -101,7 +101,7 @@
   "Oman",
   "Bahrain"
  ],
- "total": 8731,
- "bad": 1145,
+ "total": 8728,
+ "bad": 1191,
  "placeholders": 0
 }
