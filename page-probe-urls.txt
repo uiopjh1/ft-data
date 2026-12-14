@@ -1,0 +1,14 @@
+https://www.uaeproleague.ae/ar/clubs
+https://www.uaeproleague.ae/en/clubs
+https://www.uaeproleague.ae/ar/player/sergio-pereira-andrade/adnoc-pro-league-5
+https://www.uaeproleague.ae/en/player/sergio-pereira-andrade/adnoc-pro-league-5
+https://www.uaeproleague.ae/robots.txt
+https://www.uaeproleague.ae/sitemap.xml
+https://egypl-api.azurewebsites.net/Teams?PageSize=21
+https://egypl-api.azurewebsites.net/robots.txt
+https://www.egyptianproleague.com/ar/team/20/detials/1
+https://www.qsl.qa/sitemap.xml
+https://www.qsl.qa/ar/teams
+https://www.qsl.qa/ar/players
+https://www.the-afc.com/ar/club.html
+https://www.the-afc.com/sitemap.xml
