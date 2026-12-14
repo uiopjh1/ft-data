@@ -107,6 +107,7 @@ const players = await sparql(
   FILTER(LANG(?en) = "en" || LANG(?en) = "mul")
 }`
 );
+await sleep(65000);
 const teams = await sparql(
   'teams',
   `SELECT ?p ?t WHERE {
@@ -115,6 +116,7 @@ const teams = await sparql(
   ?p wdt:P54 ?t .
 }`
 );
+await sleep(65000); // QLever يسمح بـ30 ثانية تشغيل كل دقيقة
 const clubs = await sparql(
   'clubs',
   `SELECT ?c ?en WHERE {
@@ -123,6 +125,20 @@ const clubs = await sparql(
   FILTER(LANG(?en) = "en" || LANG(?en) = "mul")
 }`
 );
+
+await sleep(65000);
+const nat = await sparql(
+  'nationality',
+  `SELECT ?p ?c WHERE {
+  ?p wdt:P106 wd:Q937857 .
+  ?a schema:about ?p ; schema:isPartOf <https://ar.wikipedia.org/> .
+  ?p wdt:P27 ?c .
+}`
+);
+// الدول العربية: الاسم العربي في ويكيبيديا هو الاسم الحقيقي. باقي الدول نخلي الكتابة اليدوية
+// لأن ويكيبيديا العربية أحياناً تكتب الأسماء الأجنبية بشكل غريب (جوليين، شارليس، تيتيح)
+const ARAB = new Set(['Q851', 'Q878', 'Q846', 'Q817', 'Q398', 'Q842', 'Q805', 'Q796', 'Q858', 'Q810', 'Q822', 'Q219060', 'Q79', 'Q1049', 'Q1016', 'Q948', 'Q262', 'Q1028', 'Q1025', 'Q1045', 'Q977', 'Q970']);
+const arab = new Set(nat.filter(([p, c]) => ARAB.has(c)).map(([p]) => p));
 
 const arOf = {};
 const byName = {};
@@ -144,7 +160,7 @@ for (const [c, en] of clubs) {
 // ===== 2) المطابقة =====
 const src = JSON.parse(fs.readFileSync('names3_src.json', 'utf8')); // [[اسم, نادي]]
 const file = JSON.parse(fs.readFileSync('names3.json', 'utf8'));
-const report = { total: 0, changed: [], same: 0, noWikidata: 0, notSure: 0, wordsDiffer: [], noArabic: 0, byClub: 0, byNameOnly: 0, clubsFound: 0, clubsTotal: 0 };
+const report = { total: 0, changed: [], foreignKept: [], same: 0, noWikidata: 0, notSure: 0, wordsDiffer: [], noArabic: 0, byClub: 0, byNameOnly: 0, clubsFound: 0, clubsTotal: 0 };
 const clubSeen = {};
 for (const [name, club] of src) {
   if (!file.players[name]) continue;
@@ -168,6 +184,7 @@ for (const [name, club] of src) {
   const old = file.players[name].ar;
   if (loose(ar) === loose(old)) { report.same++; continue; }
   if (arWords(ar) !== enWords(name)) { report.wordsDiffer.push({ en: name, old, ar, q: pick }); continue; }
+  if (!arab.has(pick)) { report.foreignKept.push({ en: name, old, ar, q: pick, how }); continue; }
   how === 'club' ? report.byClub++ : report.byNameOnly++;
   report.changed.push({ en: name, club, old, ar, q: pick, how });
   if (!DRY) file.players[name].ar = ar;
@@ -176,5 +193,5 @@ report.kept = report.total - report.changed.length;
 report.missingClubs = Object.keys(clubSeen).filter((c) => !clubSeen[c]);
 fs.writeFileSync('names3_wd_report.json', JSON.stringify(report, null, 1));
 if (!DRY) fs.writeFileSync('names3.json', JSON.stringify(file));
-console.log(JSON.stringify({ ...report, changed: report.changed.length, wordsDiffer: report.wordsDiffer.length, missingClubs: report.missingClubs.length }));
-console.log(report.changed.slice(0, 40).map((x) => `${x.en} | ${x.old} -> ${x.ar} (${x.how})`).join('\n'));
+console.log(JSON.stringify({ ...report, changed: report.changed.length, wordsDiffer: report.wordsDiffer.length, foreignKept: report.foreignKept.length, missingClubs: report.missingClubs.length }));
+console.log(report.changed.slice(0, 60).map((x) => `${x.en} | ${x.old} -> ${x.ar} (${x.how})`).join('\n'));
