@@ -1,0 +1,33 @@
+# Qatar
+https://www.qsl.qa/ar
+https://www.qsl.qa/ar/clubs
+# UAE
+https://www.uaeproleague.ae/ar
+https://www.proleague.ae/ar
+# Egypt
+https://www.efa.com.eg/
+https://www.egyptianproleague.com/ar
+# Morocco
+https://www.lnfp.ma/
+https://frmf.ma/ar/
+# Kuwait / Bahrain / Oman / Iraq / Jordan
+https://www.kfa.org.kw/
+https://www.bfa.bh/
+https://www.ofa.om/
+https://www.jfa.jo/
+https://www.iraqfa.com/
+# Algeria / Tunisia
+https://lfp.dz/
+https://www.ftf.org.tn/ar/
+# Media
+https://www.kooora.com/
+https://www.yallakora.com/
+https://www.filgoal.com/
+https://www.beinsports.com/ar-mena/
+https://www.btolat.com/
+# Data providers
+https://www.fotmob.com/ar/players/30981/lionel-messi
+https://www.fotmob.com/api/playerData?id=30981
+https://api.fifa.com/api/v3/competitions/17?language=ar
+https://www.the-afc.com/ar/
+https://www.transfermarkt.com/
