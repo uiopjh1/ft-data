@@ -27,6 +27,8 @@ for (const u of urls) {
     row.arCount = ar.length;
     row.arSample = [...new Set(ar)].slice(0, 25).join(' | ');
     row.head = t.slice(0, 300).replace(/\s+/g, ' ');
+    const hrefs = [...t.matchAll(/(?:href=|\"url\":)\"([^\"]{3,200})\"/g)].map((m) => m[1]);
+    row.links = [...new Set(hrefs.filter((h) => /player|team|club|squad|roster|lineup|لاعب|اندية|فرق|profile|person/i.test(h)))].slice(0, 200);
   } catch (e) {
     row.err = String(e).slice(0, 150);
   }
