@@ -13,7 +13,7 @@ for (const u of urls) {
     const isJson = /json|xml/.test(r.headers.get('content-type') || '') || /^\s*[\[{<]\?*x?/.test(t.slice(0, 5)) && !/<html/i.test(t.slice(0, 500));
     const text = isJson ? t.slice(0, 6000) : t.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').slice(0, 4000);
     const scripts = isJson ? '' : [...t.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/gi)].map((m) => m[1]).filter((x) => /name/i.test(x) && x.length > 200).map((x) => x.slice(0, 2500)).slice(0, 3).join('\n---\n');
-    const sq = t.search(/Squad and Manager|squad/i); const win = sq >= 0 ? t.slice(sq, sq + 6000).replace(/\s+/g, ' ') : ''; fs.appendFileSync('probe_summary.txt', `\nWIN: ${win}\n`);
+    const wins = []; for (const key of ['id="nav-squad"', 'squad', 'Squad and Manager', '/player/']) { let k = 0, at = -1; while ((at = t.indexOf(key, at + 1)) >= 0 && k < 4) { k++; wins.push(key + ' @' + at + ': ' + t.slice(Math.max(0, at - 300), at + 2500).replace(/\s+/g, ' ')); } } const win = wins.join('\n\n'); fs.appendFileSync('probe_summary.txt', `\nWIN: ${win}\n`);
     const ctx = [...t.matchAll(/.{0,300}(?:player|squad).{0,300}/gi)].map((m) => m[0].replace(/\s+/g, ' ')).slice(0, 6).join('\n~~ ');
     const ttl = (t.match(/<title>([\s\S]*?)<\/title>/) || [])[1]; const h1 = [...t.matchAll(/<h[1-3][^>]*>([\s\S]{0,200}?)<\/h[1-3]>/g)].map((m) => m[1].replace(/<[^>]+>/g, '').trim()).slice(0, 15).join(' | ');
     fs.appendFileSync('probe_summary.txt', `TITLE: ${ttl}\nH: ${h1}\nCTX: ${ctx}\n`);
