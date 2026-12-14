@@ -15,7 +15,7 @@ PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 `;
 const sleep = (ms) => new Promise((s) => setTimeout(s, ms));
 
-async function sparql(name, q) {
+async function sparql(name, q, min = 0) {
   for (const ep of ENDPOINTS) {
     for (let i = 0; i < 3; i++) {
       try {
@@ -33,6 +33,11 @@ async function sparql(name, q) {
           continue;
         }
         const rows = txt.split('\n').slice(1).filter(Boolean).map((l) => l.split('\t').map(cell));
+        if (rows.length < min) {
+          console.log(name, ep, 'too few rows', rows.length, '- retry');
+          await sleep(65000);
+          continue;
+        }
         console.log(name, ep, 'rows', rows.length, 'sec', Math.round((Date.now() - t) / 1000), 'sample', JSON.stringify(rows.slice(0, 2)));
         return rows;
       } catch (e) {
@@ -105,7 +110,8 @@ const players = await sparql(
   ?a schema:about ?p ; schema:isPartOf <https://ar.wikipedia.org/> ; schema:name ?ar .
   { ?p rdfs:label ?en } UNION { ?p skos:altLabel ?en }
   FILTER(LANG(?en) = "en" || LANG(?en) = "mul")
-}`
+}`,
+  80000
 );
 await sleep(65000);
 const teams = await sparql(
