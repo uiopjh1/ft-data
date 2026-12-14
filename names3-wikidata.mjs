@@ -9,16 +9,22 @@ const CACHE_FILE = 'names3_wd_cache.json';
 const LIMIT = +(process.env.LIMIT || 0); // للتجربة على عدد صغير
 const DRY = process.env.DRY === '1';
 
+const t0 = Date.now();
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const cache = fs.existsSync(CACHE_FILE) ? JSON.parse(fs.readFileSync(CACHE_FILE, 'utf8')) : { s: {}, e: {} };
 let calls = 0;
+let fails = 0;
 
 async function api(params) {
   const u = API + '?' + new URLSearchParams({ format: 'json', maxlag: '5', ...params });
   for (let i = 0; i < 6; i++) {
     calls++;
     try {
-      const r = await fetch(u, { headers: { 'User-Agent': UA, 'Accept-Encoding': 'gzip' } });
+      const r = await fetch(u, { headers: { 'User-Agent': UA, 'Api-User-Agent': UA }, signal: AbortSignal.timeout(30000) });
+      if (r.status !== 200) {
+        if (fails++ < 20) console.log('http', r.status, params.action, (await r.text()).slice(0, 200).replace(/\s+/g, ' '));
+        if (r.status === 403) { await sleep(5000); continue; }
+      }
       if (r.status === 429 || r.status >= 500) {
         const ra = +(r.headers.get('retry-after') || 0);
         await sleep(Math.max(ra * 1000, 2000 * (i + 1)));
@@ -32,6 +38,7 @@ async function api(params) {
       await sleep(120);
       return j;
     } catch (e) {
+      if (fails++ < 20) console.log('err', params.action, String(e).slice(0, 200));
       await sleep(2000 * (i + 1));
     }
   }
@@ -118,7 +125,7 @@ const report = { changed: [], same: 0, noWikidata: 0, noArabic: 0, notSure: 0, n
 let n = 0;
 for (const [name, club] of list) {
   n++;
-  if (n % 250 === 0) { save(); console.log(n, 'calls', calls); }
+  if (n % 100 === 0) { save(); console.log(n, 'calls', calls, 'sec', Math.round((Date.now() - t0) / 1000)); }
   const r = await search(name);
   const cand = r.filter((x) => footballish(x.d)).map((x) => x.id);
   await entities(cand);
