@@ -1,0 +1,4161 @@
+{
+ "updated": "2026-12-14T21:31:23.953Z",
+ "source": "uaeproleague.ae (official)",
+ "players": [
+  {
+   "id": "abdaulla-mohammad-ismail-abdulghafoor-altamimi",
+   "en": "Abdulla Altamimi",
+   "ar": "عبدالله التميمي",
+   "club": "Ajman",
+   "clubSlug": "ajman"
+  },
+  {
+   "id": "ali-mohamed-ali-mohamed-alhosani",
+   "en": "Ali Al Hosani",
+   "ar": "علي الحوسني",
+   "club": "Ajman",
+   "clubSlug": "ajman"
+  },
+  {
+   "id": "alioune-sarr-ndao",
+   "en": "Alioune Ndao",
+   "ar": "عليون نادو",
+   "club": "Ajman",
+   "clubSlug": "ajman"
+  },
+  {
+   "id": "yousuf-ahmed-safar-shah-alblooshi",
+   "en": "Yousuf Ahmed",
+   "ar": "يوسف أحمد",
+   "club": "Ajman",
+   "clubSlug": "ajman"
+  },
+  {
+   "id": "abdalla-saleh-khamis-almukhani-aljneibi",
+   "en": "Abdulla Saleh",
+   "ar": "عبدالله صالح",
+   "club": "Ajman",
+   "clubSlug": "ajman"
+  },
+  {
+   "id": "abdulrahman-ahmed-abdulla-r",
+   "en": "Abdulrahman Rakan",
+   "ar": "عبدالرحمن راقان",
+   "club": "Ajman",
+   "clubSlug": "ajman"
+  },
+  {
+   "id": "ahmed-sulaiman-ahmed-kharkhash-alzeyoudi",
+   "en": "Ahmed Suliman",
+   "ar": "احمد سليمان",
+   "club": "Ajman",
+   "clubSlug": "ajman"
+  },
+  {
+   "id": "aleksandar-vasiljevic",
+   "en": "Aleksandar Vasiljevic",
+   "ar": "الكسندر فاسيلجيفك",
+   "club": "Ajman",
+   "clubSlug": "ajman"
+  },
+  {
+   "id": "fredj-ben-njima",
+   "en": "Fredj Ben Njima",
+   "ar": "فرج بن نجيمة",
+   "club": "Ajman",
+   "clubSlug": "ajman"
+  },
+  {
+   "id": "gjoko-zajkov",
+   "en": "Gjoko Zajkov",
+   "ar": "جوكو زايكوف",
+   "club": "Ajman",
+   "clubSlug": "ajman"
+  },
+  {
+   "id": "jay-matthew-baisley",
+   "en": "Jay Baisley",
+   "ar": "جاي بيسلي",
+   "club": "Ajman",
+   "clubSlug": "ajman"
+  },
+  {
+   "id": "jobson-souza-santos",
+   "en": "Jobson Santos",
+   "ar": "جوبسون سانتوس",
+   "club": "Ajman",
+   "clubSlug": "ajman"
+  },
+  {
+   "id": "salem-suliman-salem-mobarak",
+   "en": "Salem Suliman",
+   "ar": "سالم سليمان",
+   "club": "Ajman",
+   "clubSlug": "ajman"
+  },
+  {
+   "id": "vitor-hugo-brenneisen-vargas",
+   "en": "Vitor Vargas",
+   "ar": "فيتور فارجاس",
+   "club": "Ajman",
+   "clubSlug": "ajman"
+  },
+  {
+   "id": "jefferson-yuri-de-sousa-matias",
+   "en": "Yuri Matias",
+   "ar": "جيفرسون يوري",
+   "club": "Ajman",
+   "clubSlug": "ajman"
+  },
+  {
+   "id": "abdulla-abdulaziz-ahmed-saeed-alraeesi",
+   "en": "Abdulla Abdelaziz",
+   "ar": "عبدالله عبدالعزيز",
+   "club": "Ajman",
+   "clubSlug": "ajman"
+  },
+  {
+   "id": "anas-mtitache",
+   "en": "Anas Mtitache",
+   "ar": "انس امطيطش",
+   "club": "Ajman",
+   "clubSlug": "ajman"
+  },
+  {
+   "id": "bilal-yousif-abdalla-ali-alraeesi",
+   "en": "Bilal Yousif",
+   "ar": "بلال يوسف",
+   "club": "Ajman",
+   "clubSlug": "ajman"
+  },
+  {
+   "id": "carlos-vinicios-santos-de-jesus",
+   "en": "Carlos Vinicios",
+   "ar": "كارلوس فينيكيوس سانتوس",
+   "club": "Ajman",
+   "clubSlug": "ajman"
+  },
+  {
+   "id": "ismail-moumene",
+   "en": "Ismail Moumene",
+   "ar": "اسماعيل مؤمن",
+   "club": "Ajman",
+   "clubSlug": "ajman"
+  },
+  {
+   "id": "lithierry-silva-neves",
+   "en": "Lithierry Silva",
+   "ar": "ليذييري سيلفا",
+   "club": "Ajman",
+   "clubSlug": "ajman"
+  },
+  {
+   "id": "lourency-do-nascimento-rodrigues",
+   "en": "Lourency Do",
+   "ar": "لورينسي ناسسيمنتو",
+   "club": "Ajman",
+   "clubSlug": "ajman"
+  },
+  {
+   "id": "sekou-baba-gassama",
+   "en": "Sekou Baba",
+   "ar": "سيكو جاساما",
+   "club": "Ajman",
+   "clubSlug": "ajman"
+  },
+  {
+   "id": "victor-hugo-ramos-de-souza",
+   "en": "Victor Souza",
+   "ar": "فيكتور سوزا",
+   "club": "Ajman",
+   "clubSlug": "ajman"
+  },
+  {
+   "id": "yassine-jabri",
+   "en": "Yasin Jabri",
+   "ar": "ياسين جابري",
+   "club": "Ajman",
+   "clubSlug": "ajman"
+  },
+  {
+   "id": "mohammad-juma-eid-gharib-juma-albalooshi",
+   "en": "Mohammad Juma Eid",
+   "ar": "محمد جمعة",
+   "club": "Ajman",
+   "clubSlug": "ajman"
+  },
+  {
+   "id": "omar-mohamed-safwat-mohamed-moustafa",
+   "en": "Omar Safwat",
+   "ar": "عمر صفوت",
+   "club": "Ajman",
+   "clubSlug": "ajman"
+  },
+  {
+   "id": "rayan-ouadi",
+   "en": "Rayan Ouadi",
+   "ar": "ريان وديع",
+   "club": "Ajman",
+   "clubSlug": "ajman"
+  },
+  {
+   "id": "saad-elhadani",
+   "en": "Saad El Hadani",
+   "ar": "سعد الهداني",
+   "club": "Ajman",
+   "clubSlug": "ajman"
+  },
+  {
+   "id": "victor-henrique-cardoso-santos",
+   "en": "Victor Henrique",
+   "ar": "فيكتور هنريقو",
+   "club": "Ajman",
+   "clubSlug": "ajman"
+  },
+  {
+   "id": "oualid-azaro",
+   "en": "Waleed Azaro",
+   "ar": "وليد اعزرو",
+   "club": "Ajman",
+   "clubSlug": "ajman"
+  },
+  {
+   "id": "abdallah-hamisi-hassani",
+   "en": "Abdullah Hamisi",
+   "ar": "عبدالله حميسي",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "hassan-sani-muhammed",
+   "en": "Hassan Sani Mohamed",
+   "ar": "حسن ساني",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "julliard-benoit-seize-abeng-mefoe",
+   "en": "Julliard Benoit",
+   "ar": "جويلارد بينويت",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "khalid-eisa-mohamed-bilal",
+   "en": "Khalid Eisa",
+   "ar": "خالد عيسى",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "mohammed-saeed-busanda-ahmed-alfalahi",
+   "en": "Mohamed Bu Sanda",
+   "ar": "محمد بوسندة",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "saif-khaled-mohammed-ibrahim-almazam",
+   "en": "Saif Almaazmi",
+   "ar": "سيف المازمي",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "vedad-alibasic",
+   "en": "Vedad Alibasic",
+   "ar": "فيداد الباسيك",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "amadou-saidou-niang",
+   "en": "Amadu Niang",
+   "ar": "امادو نيانج",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "axell-amaral-gama",
+   "en": "Axell Amaral",
+   "ar": "اكسل امارال",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "dorde-skoko",
+   "en": "Dorde Skoko",
+   "ar": "دوردي سكوكو",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "erik-jorgens-de-menezes",
+   "en": "Erik Jorgens",
+   "ar": "إريك جورجينس",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "gnampa-ange-loco",
+   "en": "Gnampa Loco",
+   "ar": "جنامبا لوكو",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "ismaila-okpoti-ahmed",
+   "en": "Ismaila Okpoti",
+   "ar": "اسماعيل اوكبوتى",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "kaue-ricardo-da-silva",
+   "en": "Kaue Ricardo",
+   "ar": "كاوي ريكاردو",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "khaled-ali-nasser-saeed-alhassani",
+   "en": "Khalid Ali Al Hassani",
+   "ar": "خالد الحساني",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "mansoor-ali-abdallah-juma-albalushi-alblooshi",
+   "en": "Mansour Ali",
+   "ar": "منصور البلوشي",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "marcel-ratnik",
+   "en": "Marcel Ratnik",
+   "ar": "مارسيل راتنك",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "marcelo-ferreira-da-graca",
+   "en": "Marcelo Ferera",
+   "ar": "مارسيلو فيريرا",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "marcos-andre-paulino-maia",
+   "en": "Marcos André",
+   "ar": "ماركوس اندري",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "ndakh-deme-gueye",
+   "en": "Ndakh Gueye",
+   "ar": "نداخ ديمى",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "rafael-vela-rodrigues",
+   "en": "Rafael Vila",
+   "ar": "رافايل فيلا",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "ramy-hisham-abdelaziz-mostafa-rabia",
+   "en": "Rami Rabieea",
+   "ar": "رامي ربيعه",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "satine-kabi-de-oliveira",
+   "en": "Satine Olivera",
+   "ar": "ساتين كابي",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "yahya-benkhaleq",
+   "en": "Yahya Bin Khaliq",
+   "ar": "يحيى بنخالق",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "abdoul-karim-traore",
+   "en": "Abdulkarim Trawri",
+   "ar": "عبدالكريم تراوري",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "abdulla-rashed-abdulla-ali-mohamed",
+   "en": "Abdulla Rashid",
+   "ar": "عبدالله راشد",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "adis-jasic",
+   "en": "Adis Jasic",
+   "ar": "اديس جاسيتش",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "alejandro-sebastian-romero-gamarra",
+   "en": "Alejandro Romero",
+   "ar": "اليخاندرو روميرو",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "baba-ali-ouattara",
+   "en": "Baba Ali",
+   "ar": "بابا علي",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "derrick-bob-kirungi",
+   "en": "Derrick Bob",
+   "ar": "ديريك بوب",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "edward-agyapong",
+   "en": "Edward Agyapong",
+   "ar": "ادوارد اجيابونج",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "gustavo-mateus-silveira-ulguim",
+   "en": "Gustavo Mateus",
+   "ar": "جوستافو ماتيوس",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "hamid-mohammed",
+   "en": "Hamid Mohamed",
+   "ar": "حميد محمد",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "hazim-mohammad-abdallah-abbaas",
+   "en": "Hazim Abbas",
+   "ar": "حازم عباس",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "ibrahima-junior-ndiaye",
+   "en": "Ibrahim Junior",
+   "ar": "ابراهيم جونيور",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "jonatas-da-anunciacao-santos",
+   "en": "Jonatas Santos",
+   "ar": "جوناتاس سانتوس",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "joshua-udoh",
+   "en": "Joshua Udoh",
+   "ar": "جوشوا اودوه",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "marco-antonio-pereira-do-nascimento-da-silva",
+   "en": "Marco Pereira",
+   "ar": "ماركو بيريرا",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "marcos-ferreira-da-graca",
+   "en": "Marcos Ferera",
+   "ar": "ماركوس فيريرا",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "matias-damian-palacios",
+   "en": "Matias Palacios",
+   "ar": "ماتياس بلاسيوس",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "mohammed-abbas-ahmed-abdulla-hasan-al-baloushi",
+   "en": "Mohamed Abbas",
+   "ar": "محمد عباس",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "mohammed-abdulla-mohammed-ismeel-alzaabi",
+   "en": "Mohamed Alzaabi",
+   "ar": "محمد الزعابي",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "soufiane-rahimi",
+   "en": "Soufian Rahimi",
+   "ar": "ٍسفيان راحمي",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "teun-gijselhart",
+   "en": "Teun Gijselhart",
+   "ar": "تيون جيجسلهارت",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "valentin-lando-lazaro",
+   "en": "Valintin Lazro",
+   "ar": "فالنتين لازارو",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "warren-houessou",
+   "en": "Warren Huaisawi",
+   "ar": "وارين هويسوى",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "yaya-kader-tape",
+   "en": "Yaya Kadir",
+   "ar": "يحيى قادر",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "baba-bello-ilou",
+   "en": "Baba Bello Ilou",
+   "ar": "بابا بيلو ايلو",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "calido-djassi-le",
+   "en": "Calido Djassi",
+   "ar": "كاليدو جساسى",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "eid-mohamed-rubaye-saeed-alhammadi",
+   "en": "Eid Mohamed Alhammadi",
+   "ar": "عيد الحمادي",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "el-houssine-rahimi",
+   "en": "El Houssien Rahmi",
+   "ar": "الحسين راحمي",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "georgios-giakomakis",
+   "en": "Georgios Giakomakis",
+   "ar": "جورجيوس جياكوماكيس",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "halirou-ousmanou-abdoulhamid",
+   "en": "Haliro Ousmanou",
+   "ar": "هاليرو عسمانو",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "mame-boubou-niang",
+   "en": "Mame Niang",
+   "ar": "مامي نيناج",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "muntadher-muhanad-hassan-al-jenahi",
+   "en": "Muntadher Muhanad",
+   "ar": "منتظر مهند",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "nathanilel-awaitey",
+   "en": "Nathanelel Awaitey",
+   "ar": "ناثانيل عويطى",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "saif-khaled-alshalabi",
+   "en": "Saif Shalaby",
+   "ar": "سيف خالد",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "sharif-abdul-kadir",
+   "en": "Sharif Abdul Kadir",
+   "ar": "شريف عبدالقادر",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "yussif-suleiman",
+   "en": "Yussif Suleiman",
+   "ar": "يوسف سليمان",
+   "club": "Al Ain",
+   "clubSlug": "al-ain"
+  },
+  {
+   "id": "amjad-nezar-alsayed",
+   "en": "Amjad Alsayed",
+   "ar": "امجد السيد",
+   "club": "Al Dhafra",
+   "clubSlug": "al-dhafra"
+  },
+  {
+   "id": "eisa-ahmed-eisa-ali-alhoti",
+   "en": "Eisa Houti",
+   "ar": "عيسى احمد الهوتي",
+   "club": "Al Dhafra",
+   "clubSlug": "al-dhafra"
+  },
+  {
+   "id": "mazin-saleh-zayid",
+   "en": "Mazin Zayid",
+   "ar": "مازن زايد",
+   "club": "Al Dhafra",
+   "clubSlug": "al-dhafra"
+  },
+  {
+   "id": "sultan-omar-sultan-faraj-alzaabi",
+   "en": "Sultan Omar AlZaabi",
+   "ar": "سلطان عمر الزعابي",
+   "club": "Al Dhafra",
+   "clubSlug": "al-dhafra"
+  },
+  {
+   "id": "abdulla-faisal-nasser-nasser-al-karbi",
+   "en": "Abdulla Alkarbi",
+   "ar": "عبدالله فيصل الكربي",
+   "club": "Al Dhafra",
+   "clubSlug": "al-dhafra"
+  },
+  {
+   "id": "dramane-koumare",
+   "en": "Daraman Komari",
+   "ar": "درامان كوماري",
+   "club": "Al Dhafra",
+   "clubSlug": "al-dhafra"
+  },
+  {
+   "id": "ezeckiel-noumonvi",
+   "en": "Ezeckiel Noumonvi",
+   "ar": "ايزيكيل نومونفي",
+   "club": "Al Dhafra",
+   "clubSlug": "al-dhafra"
+  },
+  {
+   "id": "jose-welinton-campos-menezes",
+   "en": "Jose Welinton Menezes",
+   "ar": "جوس ويلينتون مينيزيس",
+   "club": "Al Dhafra",
+   "clubSlug": "al-dhafra"
+  },
+  {
+   "id": "leonard-offoe-amesimeku",
+   "en": "Leonard Offoe Amesimeku",
+   "ar": "ليونارد اميسيميكو",
+   "club": "Al Dhafra",
+   "clubSlug": "al-dhafra"
+  },
+  {
+   "id": "samir-caetano-de-souza-santos",
+   "en": "Samir Caetano Santos",
+   "ar": "سمير كايتانو سانتوس",
+   "club": "Al Dhafra",
+   "clubSlug": "al-dhafra"
+  },
+  {
+   "id": "vinicius-lima-serafim",
+   "en": "Vinicius Serafim",
+   "ar": "فينيكيوس سيرافيم",
+   "club": "Al Dhafra",
+   "clubSlug": "al-dhafra"
+  },
+  {
+   "id": "yousif-ahmed-saeed-ebrahim-hamaadi-almarzooqi",
+   "en": "Yousif Ahmed",
+   "ar": "يوسف احمد المرزوقي",
+   "club": "Al Dhafra",
+   "clubSlug": "al-dhafra"
+  },
+  {
+   "id": "dominique-mendy",
+   "en": "Dominique Mendy",
+   "ar": "دومينيك مندي",
+   "club": "Al Dhafra",
+   "clubSlug": "al-dhafra"
+  },
+  {
+   "id": "khalid-abdulraheem-mohamed-salem-bawazir",
+   "en": "Khalid Abdulraheem Bawazir",
+   "ar": "خالد عبدالرحيم باوزير",
+   "club": "Al Dhafra",
+   "clubSlug": "al-dhafra"
+  },
+  {
+   "id": "mansor-ibrahim-abdulla-shamsan-al-harbi",
+   "en": "Mansor Alharbi",
+   "ar": "منصور ابراهيم الحربي",
+   "club": "Al Dhafra",
+   "clubSlug": "al-dhafra"
+  },
+  {
+   "id": "rayan-yasiam-mohammed-oboudan-al-jaberi",
+   "en": "Rayan Yaslam",
+   "ar": "ريان يسلم الجابري",
+   "club": "Al Dhafra",
+   "clubSlug": "al-dhafra"
+  },
+  {
+   "id": "rostand-delord-menpweh-djooh",
+   "en": "Rostand Djooh",
+   "ar": "روستاند دجوه",
+   "club": "Al Dhafra",
+   "clubSlug": "al-dhafra"
+  },
+  {
+   "id": "zackariah-mohammed",
+   "en": "Zackariah Mohammed",
+   "ar": "زكريا محمد",
+   "club": "Al Dhafra",
+   "clubSlug": "al-dhafra"
+  },
+  {
+   "id": "abdullah-mohamad-batal",
+   "en": "Abdullah Batal",
+   "ar": "عبدالله بطل",
+   "club": "Al Dhafra",
+   "clubSlug": "al-dhafra"
+  },
+  {
+   "id": "arielson-sampaio-galvao",
+   "en": "Arielson Sampaio Galvao",
+   "ar": "اريلسون سامبايو جالفاو",
+   "club": "Al Dhafra",
+   "clubSlug": "al-dhafra"
+  },
+  {
+   "id": "edem-ben-fejria",
+   "en": "Edem Ben Fejria",
+   "ar": "ادم بنفجرية",
+   "club": "Al Dhafra",
+   "clubSlug": "al-dhafra"
+  },
+  {
+   "id": "karim-el-berkaoui",
+   "en": "Karim El Berkaoui",
+   "ar": "كريم البركاوي",
+   "club": "Al Dhafra",
+   "clubSlug": "al-dhafra"
+  },
+  {
+   "id": "marcelo-jose-de-lima-filho",
+   "en": "Marcelo Filho",
+   "ar": "مارسيلو خوسيه فيلهو",
+   "club": "Al Dhafra",
+   "clubSlug": "al-dhafra"
+  },
+  {
+   "id": "mohamad-ibrahim-mohamad-alhamadi",
+   "en": "Mohamad Ibrahim Alhamadi",
+   "ar": "محمد ابراهيم الحمادي",
+   "club": "Al Dhafra",
+   "clubSlug": "al-dhafra"
+  },
+  {
+   "id": "mohammed-elkhaloui",
+   "en": "Mohammed Elkhaloui",
+   "ar": "محمد الخلوي",
+   "club": "Al Dhafra",
+   "clubSlug": "al-dhafra"
+  },
+  {
+   "id": "muhamed-suwareh",
+   "en": "Muhamed Suwareh",
+   "ar": "محمد سواريه",
+   "club": "Al Dhafra",
+   "clubSlug": "al-dhafra"
+  },
+  {
+   "id": "rodrigo-garcia-de-lima-baz-de-medeiros",
+   "en": "Rodrigo Garcia",
+   "ar": "رودريجو جارسيا",
+   "club": "Al Dhafra",
+   "clubSlug": "al-dhafra"
+  },
+  {
+   "id": "sory-kaba",
+   "en": "Sory Kaba",
+   "ar": "سوري كابا",
+   "club": "Al Dhafra",
+   "clubSlug": "al-dhafra"
+  },
+  {
+   "id": "abdullla-mohamed-ahmed-abdulla-alhammadi",
+   "en": "Abulla Alhammadi",
+   "ar": "عبد الله الحمادي",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "ali-khaseif-humaid-khaseif-alhosani",
+   "en": "Ali Khaseif",
+   "ar": "على خصيف",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "ersin-destanoglu",
+   "en": "Ersin Eestanoglu",
+   "ar": "ايرسين ديستانو قلو",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "hamad-husain-tayea-omar-almenhali",
+   "en": "Hamad Almenhali",
+   "ar": "حمد المنهالي",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "mouhammed-thiam",
+   "en": "Mouhammed Thiam",
+   "ar": "محمد ثيم",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "saeed-abdulla-saeed-salem-alkalbani",
+   "en": "Saeed Al Kalbani",
+   "ar": "سعيد الكلباني",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "sultan-muhanad-abdulaziz-saleh-salah",
+   "en": "Sultan Salah",
+   "ar": "سلطان مهند",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "zayed-abdulla-husain-mohamed-naser-fadaq",
+   "en": "Zayed Fadaaq",
+   "ar": "زايد عبد الله",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "ali-abdulla-ali-mohamed-alyammahi",
+   "en": "Ali Abdulla",
+   "ar": "على عبد الله",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "anwar-moutawafiq",
+   "en": "Anwar Moutawafiq",
+   "ar": "انور موتاوافيق",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "ghanem-ahmed-saeed-ahmed-alrashedi",
+   "en": "Ghanem Ahmed",
+   "ar": "غانم احمد",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "hamdan-suhail-hamad-mohamed-aljunaibi",
+   "en": "Hamdan Suhail",
+   "ar": "حمدان سهيل",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "igor-eduardo-schlemper",
+   "en": "Igor Eduardo",
+   "ar": "اغور ادواردو",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "jean-faelix-mendy",
+   "en": "Jean Mendy",
+   "ar": "جان ميندي",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "kahlifa-mubarak-khalfan-khairi-alhammadi",
+   "en": "Khalifa Alhammadi",
+   "ar": "خليفة الحمادي",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "mhammed-rabii",
+   "en": "M Hammed Rabii",
+   "ar": "أمحمد ربيع",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "papa-mamadou-gassama",
+   "en": "Mamadou Gassama",
+   "ar": "مامادو جاساما",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "marcus-vinicius",
+   "en": "Marcus Vinicius",
+   "ar": "ماركوس ميلوني",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "mats-johan-edward-baangsbo",
+   "en": "Mats Johan",
+   "ar": "معتز جوهان",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "mohamed-omar-zain-mohsen-alattas",
+   "en": "Mohamed Al Attas",
+   "ar": "محمد العطاس",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "mohammad-yousuf-atiq-khamis-ahmad",
+   "en": "Mohammad Yousuf Atiq",
+   "ar": "محمد عتيق",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "nermin-mujkic",
+   "en": "Nermin Mujkic",
+   "ar": "نيرمين موجكيتش",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "ravil-tagir",
+   "en": "Ravil Tagir",
+   "ar": "رافل تاجير",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "ruben-filipe-canedo-amaral",
+   "en": "Ruben Filipe Canedo",
+   "ar": "روبين فيليب",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "saif-mohamed-jumaa-khamis-alotaiba",
+   "en": "Saif Mohamed",
+   "ar": "سيف العتيبة",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "salih-malkocoglu",
+   "en": "Salih Malkocoglu",
+   "ar": "صالح مالكوكوجلو",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "willyan-da-silva-rocha",
+   "en": "Willyan Rocha",
+   "ar": "ويليان روشا",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "zayed-khamis-masoud-dughum-alsheedi",
+   "en": "Zayed Khamis Alsheedi",
+   "ar": "زايد خميس",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "abdalla-ramadan-bekheet-soliman-bekheet",
+   "en": "Abdalla Ramadan",
+   "ar": "عبد الله رمضان",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "abdulaziz-mohameed-saleh-ahmed-almarzooqi",
+   "en": "Abdulaziz Mohamed",
+   "ar": "عبد العزيز محمد",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "ahmed-mohamed-saleh-ahmed-almarzooqi",
+   "en": "Ahmed Almarzooqi",
+   "ar": "أحمد المرزقي",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "ali-adnan-ali-qurayshi",
+   "en": "Ali Adnan",
+   "ar": "على عدنان",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "ammar-esam-zihrah",
+   "en": "Ammar Essam",
+   "ar": "عمار عصام",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "anthony-junior-dennis",
+   "en": "Anthony Dennis",
+   "ar": "انتوني دينيس",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "arouna-traore",
+   "en": "Arouna Traore",
+   "ar": "ارونا تراوري",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "jay-dee-geusens",
+   "en": "Jay Dee",
+   "ar": "جاي دي",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "kristjan-asllani",
+   "en": "Kristjan Asllani",
+   "ar": "كريستيان اصلاني",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "laieth-ahmed-tayem",
+   "en": "Laieth Tayem",
+   "ar": "ليث احمد",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "layth-gulzar",
+   "en": "Layth Gulzar",
+   "ar": "ليث جولزار",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "malcom-filipe-silva-de-oliveira",
+   "en": "Malcom Olivieira",
+   "ar": "ماكلوم اوليفيرا",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "mamadou-coulibaly",
+   "en": "Mamadou Coulibaly",
+   "ar": "مامادو كلوبالي",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "meshal-hamad-khamis-hadi-alahbabi",
+   "en": "Meshal Hamad",
+   "ar": "مشعل الاحبابي",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "mohamed-diao-diallo",
+   "en": "Mohamed Diao",
+   "ar": "محمد ديالو",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "momodou-jatta",
+   "en": "Momodou Jatta",
+   "ar": "مومودو جاتا",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "nahyan-mubarak-ali-mohamed-alhelali",
+   "en": "Nahyan Moubarak",
+   "ar": "نهيان الهلالي",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "nikola-vukic",
+   "en": "Nikola Vukic",
+   "ar": "نيكولا فوكيك",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "robert-lartey",
+   "en": "Robert Lartey",
+   "ar": "روبرت لارتي",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "saleh-issa-abdallah-al-hosani",
+   "en": "Saleh Issa Al Hosani",
+   "ar": "صالح الحوسنى",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "ali-mohamed-saeed-mohamed-abdulla-almemari",
+   "en": "Ali Almemari",
+   "ar": "على المعمري",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "anderson-souza-conceicao",
+   "en": "Anderson Souza",
+   "ar": "اندرسون سواز",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "appolinaire-bougma",
+   "en": "Appolinaire Bougma",
+   "ar": "ابولينايري بويجما",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "bruno-conceicao-de-oliveira",
+   "en": "Bruno De Oliveira",
+   "ar": "بونو دي اوليفيرا",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "felicio-mendes-joao",
+   "en": "Felicio Mendes",
+   "ar": "فليسيو مينديس",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "hamza-yassein-kamel-gouda-elseddeik",
+   "en": "Hamza Yassein Kamel",
+   "ar": "حمزة ياسين",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "juan-cruz-de-los-santos-da-luz",
+   "en": "Juan Cruz",
+   "ar": "خوان كروز",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "koffi-danpel-koblan",
+   "en": "Koffi Koblan",
+   "ar": "كوفي دانبيل",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "mamadou-ndiaye",
+   "en": "Mamadou Ndiaye",
+   "ar": "مامادو ندياي",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "mohamed-faisal-mohamed-khamis-aljneibi",
+   "en": "Mohamed Faisal",
+   "ar": "محمد فيصل",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "rashed-ahmed-rashed-ali-alshehhi",
+   "en": "Rashed Ahmed",
+   "ar": "راشد الشحي",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "sabri-jemni",
+   "en": "Sabri Jemni",
+   "ar": "صبري جمني",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "saeed-omar-abbod-bamasdoos",
+   "en": "Saeed Omar",
+   "ar": "سعيد بامسدوس",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "suhail-salem-khamis-abdulrahman-albreiki",
+   "en": "Suhail Salem",
+   "ar": "سهيل سالم",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "vinicius-silveira-de-mello",
+   "en": "Vinicius Mello",
+   "ar": "فينيسيوس ميلو",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "waleed-mallalla-fairouz-faraj-alhammadi",
+   "en": "Waleed Al Hammadi",
+   "ar": "وليد الحمادي",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "yasser-zahli",
+   "en": "Yasser Zahli",
+   "ar": "ياسر زهلي",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "adli-hatim-othman-husain-elkhidir-mohamed",
+   "en": "Adli Mohamed",
+   "ar": "عدلي محمد",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "ahmed-mohammad-shambih-bilal-albalooshi",
+   "en": "Ahmed Mohammad Shambih",
+   "ar": "أحمد البلوشي",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "jawad-jalal-sabah-mussa",
+   "en": "Jawad Mussa",
+   "ar": "جواد موسى",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "machakos-marko-liah-chany",
+   "en": "Machakos Marko Chany",
+   "ar": "ماتشاكوس ماركو شاني",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "saeed-salem-naser-humaid-bakheit-almaqdami",
+   "en": "Saeed Salem",
+   "ar": "سعيد مقدمي",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "stefan-pjanovic",
+   "en": "Stefan Pjanovic",
+   "ar": "ستيفان بجانوفيك",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "abdoulaye-sanago",
+   "en": "Abdoulaye Sanago",
+   "ar": "عبد الله سانوجو",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "abdulla-idrees-saqar-mubarak-al-hammadi",
+   "en": "Abdulla Idrees",
+   "ar": "عبدالله الحمادي",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "aydan-haani-nadeer-cholan-kunjaru-nadeer",
+   "en": "Aydan Nadeer",
+   "ar": "عيدان ندير",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "cheikh-seck",
+   "en": "Cheikh Seck",
+   "ar": "شيخخ سيك",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "david-petrovic",
+   "en": "David Petrovic",
+   "ar": "دافيد بتروفيك",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "felipe-de-souza-motta-marins",
+   "en": "Felipe Motta",
+   "ar": "فيليب مارينس",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "jamal-khalifa-sabaih-belal-al-saadi",
+   "en": "Gamal Khalifa",
+   "ar": "جمال السعدي",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "glauber-siqueira-dos-santos-lima",
+   "en": "Glauber siqueira Lima",
+   "ar": "جلاوبر ليما",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "gustavo-alex-mueller",
+   "en": "Gustavo Alex",
+   "ar": "جوستافو اليكس مويلير",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "joao-moreira-sanmartin-souza",
+   "en": "Joao Moreira Sanmartin",
+   "ar": "جواو موريرا سانمارتين",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "kaua-oliveira-branco",
+   "en": "Kaua Oliveira Branco",
+   "ar": "كاوا أوليفيرا برانكو",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "mubarak-ahmed-mubarak-saeed-salem-bani-zamah",
+   "en": "Mubarak Bani Zamah",
+   "ar": "مبارك بنى زامه",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "rashid-ahmed-mohamed-ahmed-abdulla-abdulrahman",
+   "en": "Rashid Abdulrahman",
+   "ar": "راشد عبدالرحمن",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "salem-sultan-salem-saeed-alsharji",
+   "en": "Salem Sultan",
+   "ar": "سالم الشرجي",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "suhail-alnoubi-malalla-almas-alsuwaidi",
+   "en": "Suhail Alnoubi Alsuwaidi",
+   "ar": "سهيل السويدي",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "suhail-khalid-obaid-khadim-mohammad",
+   "en": "Suhail Mohammad",
+   "ar": "سهيل محمد",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "suood-ali-abdulla-ali-shahabi-alblooshi",
+   "en": "Suood Ali",
+   "ar": "سعود البلوشي",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "yousef-mohd-mustafa-almaqableh",
+   "en": "Yousef Mohd",
+   "ar": "يوسف المقابله",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "zayed-sultan-ahmed-jassim-ibrahim-alzaabi",
+   "en": "zayed Sultan",
+   "ar": "زايد الزعابى",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "abdulla-khaled-ahmed-mohamed-alghailani-aljunaibi",
+   "en": "Abdulla Khaled",
+   "ar": "عبد الله الجنيبي",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "ahmed-raed-ali-alshammari",
+   "en": "Ahmed Raed Alshammari",
+   "ar": "أحمد الشمري",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "ajdin-hrustic",
+   "en": "Ajdin Hrustic",
+   "ar": "أجدين هروستيتش",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "ali-abdulaziz-abbas-abdulla",
+   "en": "Ali Abdulaziz Abbas",
+   "ar": "علي البلوشي",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "hussain-mahdi-mohammed-mahdi-sadeq",
+   "en": "Hussain Mahdi Mohammed",
+   "ar": "حسين صادق",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "issam-faiz",
+   "en": "Isam Faiz",
+   "ar": "عصام فائز",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "kaou-bassoum",
+   "en": "Kaou Bassoum",
+   "ar": "كاو باسوم",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "khamis-naser-khamis-mubarak-mukhaini-al-mazouqi",
+   "en": "Khamis Naser",
+   "ar": "خميس المرزوقي",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "luka-milivojevic",
+   "en": "Luka Milivojevic",
+   "ar": "لوكا ميليفويفيتش",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "mamadou-aliou-diallo",
+   "en": "Mamadou Aliou Diallo",
+   "ar": "مامادو عليو ديالو",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "marius-mihai-marin",
+   "en": "Marius Mihai Marin",
+   "ar": "ماريوس ميهاي مارين",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "mehdi-abdolhamid-ghayedi",
+   "en": "Mehdi Ghayedi",
+   "ar": "مهدي قايدي",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "mohamad-subhi-kassem",
+   "en": "Mohamad Subhi Kassem",
+   "ar": "محمد قاسم",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "mohammad-abdulbasit-mohd-a-al-abdulla",
+   "en": "Mohammad Abdulbasit",
+   "ar": "محمد العبد الله",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "moussa-ndiaye",
+   "en": "Moussa Ndiaye",
+   "ar": "موسى ندياى",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "pape-cheikh-ndao",
+   "en": "Pape Ndao",
+   "ar": "بابي نداو",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "shehab-hossam-sayed-abdallah",
+   "en": "Shehab Abdallah",
+   "ar": "شهاب عبدالله",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "zaid-osama-taha-osman",
+   "en": "Zaid Osama Taha",
+   "ar": "زيد عثمان",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "abdoulaye-toure",
+   "en": "Abdoulaye Toure",
+   "ar": "عبد الله تورى",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "chris-vianney-ryan-bile-bedia",
+   "en": "Chris Bedia",
+   "ar": "كريس بيديا",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "elias-ferraj",
+   "en": "Elias Ferraj",
+   "ar": "الياس فراج",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "kevin-andres-agudelo-ardila",
+   "en": "Kevin Andres Agudelo",
+   "ar": "كيفين أرديلا",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "lucas-louback-gomes",
+   "en": "Lucas Louback Gomes",
+   "ar": "لوكاس لوباك جوميس",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "nassim-said-chadli",
+   "en": "Nassim Chadli",
+   "ar": "نسيم شادلي",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "obaid-salem-rubaya-khamis-busamah",
+   "en": "Obaid Salem Rubaya",
+   "ar": "عبيد بوسماح",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "ramon-nazareno-mierez",
+   "en": "Ramon Mierez",
+   "ar": "رامون ميريز",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "wesley-bruno-lima-delgado",
+   "en": "Wesley Bruno Delgado",
+   "ar": "ويسلى برونو ديلجادو",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "abdullrahman-abdulla-khamis-mubarak-al-ameri",
+   "en": "Abdulrahman Alameri",
+   "ar": "عبدالرحمن العامري",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "facundo-ezequiel-insfran-lirussi",
+   "en": "Facoundo Lirussi",
+   "ar": "فاكوندو ليروسي",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "hazaa-hazaa-ammar-abdulhai-katem",
+   "en": "Hazaa Ammar",
+   "ar": "هزاع عمار",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "mayed-mohamed-ali-saeed-alyammahi",
+   "en": "Mayed Alyammahi",
+   "ar": "مايد اليماحي",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "momin-musabah-hashil-al-souli",
+   "en": "Momin Musabah",
+   "ar": "مؤمن بن مصبح",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "prince-hally-gueye",
+   "en": "Prince Hally",
+   "ar": "برنس هالي",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "zayed-ahmed-husain-ahmed-alhammadi",
+   "en": "Zayed Ahmed",
+   "ar": "زايد الحمادى",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "ala-eddine-zhir",
+   "en": "Ala Zhir",
+   "ar": "علاء الدين زهير",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "amen-allah-el-mejhed",
+   "en": "Amen Allah",
+   "ar": "أمان الله",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "favour-inyeka-ogbu",
+   "en": "Favour Ogbu",
+   "ar": "فافور أجبو",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "goncalo-moura-de-oliveira",
+   "en": "Goncalo De Oliveira",
+   "ar": "جونكالو مورا",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "hazza-shehab-abdelrahman-abdulla-alhammadi",
+   "en": "Haza Shehab",
+   "ar": "هزاع شهاب",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "khaled-naser-ahmed-omar-mubarak-al-jaberi",
+   "en": "Khaled Naser",
+   "ar": "خالد الجابري",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "lautaro-angel-ezequiel-montenegro",
+   "en": "Lautaro Montenegro",
+   "ar": "لاوتارو مونتينيجرو",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "lucas-pimenta-peres-lopes",
+   "en": "Lucas Pimenta",
+   "ar": "لوكس بيمينتا",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "mansour-saleh-barghash-jaralla-al-menhali",
+   "en": "Mansour Saleh",
+   "ar": "منصور صالح",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "moussa-diarra",
+   "en": "Moussa Diarra",
+   "ar": "موسي ديارا",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "rashed-issam-eid-ashtai",
+   "en": "Rashed Issam",
+   "ar": "راشد عصام",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "renne-alejandro-rivas-alezones",
+   "en": "Renne Alezones",
+   "ar": "ريني ريفاس",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "saad-mubarak-khamis-blook-almahri",
+   "en": "Saad Mubarak",
+   "ar": "سعد مبارك",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "zayid-sultan-salim-rashid-al-falahi",
+   "en": "Zayid Sultan",
+   "ar": "زايد سلطان",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "abdulla-hamad-mohamed-salmeen-al-menhali",
+   "en": "Abdulla Hamad",
+   "ar": "عبدالله حمد",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "abdulqader-abdullah-abdulqader-al-somhi",
+   "en": "Abdulqader Abdullah",
+   "ar": "عبدالقادر عبدالله",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "adam-gnezda-cerin",
+   "en": "Adam Cerin",
+   "ar": "ادم تشيرين",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "caio-canedo-correa",
+   "en": "Caio Canedo",
+   "ar": "كايو كانيدو",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "gaston-maximiliano-alvarez-suarez",
+   "en": "Gastón Suarez",
+   "ar": "جاستون سواريز",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "jadsom-meemyas-de-oliveira-da-silva",
+   "en": "Jadsom Da Silva",
+   "ar": "جادسوم دا سيلفا",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "james-mathis-wesley-chattuais-abada",
+   "en": "James Mathius",
+   "ar": "جيمس ماتيس",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "mobin-amir-dehghan",
+   "en": "Mobin Amir",
+   "ar": "مبين أمير",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "mohammad-rasoul-ghorbani",
+   "en": "Mohammad Rasoul",
+   "ar": "محمد غرباني",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "obaid-ahmed-mohamed-abdoh-ahmed",
+   "en": "Obaid Ahmed",
+   "ar": "عبيد احمد",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "souleymane-coulibaly",
+   "en": "Souleymane Coulibaly",
+   "ar": "سليماني كوليبالي",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "arnau-pradas-algaba",
+   "en": "Arnau Pradas",
+   "ar": "أرناو براداس",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "asher-chris-ofega-agbinone",
+   "en": "Asher Chris",
+   "ar": "أشير كريس",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "brahima-diarra",
+   "en": "Brahima Diarra",
+   "ar": "براهيما ديارا",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "christian-benteke-liolo",
+   "en": "Christian Benteke",
+   "ar": "كريستيان بنتيكي",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "facundo-daniel-kruspzky",
+   "en": "Facundo Daniel",
+   "ar": "فاكوندو دانيل",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "maid-ahmed-said-al-gheilani",
+   "en": "Maid Ahmed",
+   "ar": "مايد أحمد",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "omar-maher-khrbin",
+   "en": "Omar Khribin",
+   "ar": "عمر خريبين",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "sam-mark-koffie",
+   "en": "Sam Mark",
+   "ar": "سام مارك",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "yazan-al-dubai",
+   "en": "Yazan Al Dubai",
+   "ar": "يزن الدبعي",
+   "club": "Al Wahda",
+   "clubSlug": "al-wahda"
+  },
+  {
+   "id": "dinko-horkas",
+   "en": "Dinko Horkas",
+   "ar": "دينكو هوركاس",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "djiby-sylla-demba",
+   "en": "Djiby Demba",
+   "ar": "دجيبي ديمبا",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "mohamed-ali-ahmed-mohamed-qayoudhi",
+   "en": "Mohamed Ali",
+   "ar": "محمد علي",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "rashed-sulaiman-ahmad-abdulrahim-dashti",
+   "en": "Rashed Sulaiman Ahmad",
+   "ar": "راشد سليمان",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "suhail-abdulla-ibrahim-ali-al-mutawa",
+   "en": "Suhail Abdulla Ibrahim",
+   "ar": "سهيل عبدالله",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "yann-llahona-bonaterra",
+   "en": "Yann Llahona",
+   "ar": "يان لاهونا",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "yousuf-fahad-mohammad-alrahma",
+   "en": "Yousuf Fahad Alrahma",
+   "ar": "يوسف ال رحمه",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "abdelrahman-saleh-radi-rida-khamis",
+   "en": "Abdelrahman Saleh",
+   "ar": "عبدالرحمن صالح",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "abdulrahman-talal-juma-al-balushi",
+   "en": "Abdulrahman Talal",
+   "ar": "عبدالرحمن طلال",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "adryelson-shawann-lima-silva",
+   "en": "Adryelson Silva",
+   "ar": "أدريلسون سيلفا",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "ahmed-nassar-saeed-mohammad-alobaidli",
+   "en": "Ahmed Nassar Alobaidli",
+   "ar": "أحمد ناصر العبيدلي",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "gabriel-dos-santos-da-silva",
+   "en": "Gabriel Da Silva",
+   "ar": "غابرييل دوس سانتوس",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "hugo-goncalves-ferreira-neto",
+   "en": "Hugo Neto",
+   "ar": "هوجو نيتو",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "ibrahim-yousuf-ibrahim-alkhatan-aljasmi",
+   "en": "Ibrahim Yousuf Aljasmi",
+   "ar": "ابراهيم يوسف الجسمي",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "laelson-leandro-almeida-sousa",
+   "en": "Laelson Leandro",
+   "ar": "ليلسون لياندرو",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "lucas-souza-silva",
+   "en": "Lucas Souza Silva",
+   "ar": "لوكاس سوزا سيلفا",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "mohammad-abdulsalam-essa-mohammad-buzairi",
+   "en": "Mohammad Abdulsalam",
+   "ar": "محمد عبدالسلام",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "mouhamed-bobo-ba",
+   "en": "Mouhamed Bobo Ba",
+   "ar": "محمد بوبو با",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "pedro-jorge-goncalves-malheiro",
+   "en": "Pedro Malheiro",
+   "ar": "بيدرو ماليرو",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "rodrigo-oliveira-d-almeida",
+   "en": "Rodrigo Oliveira",
+   "ar": "رودريجو أوليفيرا",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "sasa-ivkovic",
+   "en": "Sasa Ivkovic",
+   "ar": "ساشا إيفكوفيش",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "soufiane-bouftini",
+   "en": "Soufiane Bouftini",
+   "ar": "سفيان بوفتيني",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "takashi-uchino",
+   "en": "Takashi Uchino",
+   "ar": "تاكاشي اوشينو",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "tarek-issaoui",
+   "en": "Tarek Issaoui",
+   "ar": "طارق عيساوي",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "abdulla-ahmed-abdulla-ahmed-abdulla",
+   "en": "Abdulla Ahmed",
+   "ar": "عبدالله أحمد",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "atiq-esam-atiq-juma-embarkoh-embarkoh",
+   "en": "Atiq Esam Atiq",
+   "ar": "عتيق عصام عتيق",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "cameron-mitchel-puertas-castro",
+   "en": "Cameron Puertas",
+   "ar": "كاميرون بويرتاس",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "dimas-candido-de-oliveira-filho",
+   "en": "Dimas Filho",
+   "ar": "ديماس فيلهو",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "joao-victor-alves-ferreira",
+   "en": "Joao Ferreira",
+   "ar": "جواو فيريرا",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "malek-moh-eddin-janeer",
+   "en": "Malek Janeer",
+   "ar": "مالك جنعير",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "marcus-vinicius-caetano-loureiro",
+   "en": "Marcus Vinicius",
+   "ar": "ماركوس فينيسيوس",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "mohamed-nasser-saeed-mohamed-alobaidli",
+   "en": "Mohamed Nasser Alobaidli",
+   "ar": "محمد ناصر العبيدلي",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "mohammad-fuad-abdulrahman-abdulla-ayoun",
+   "en": "Mohammed Fuad",
+   "ar": "محمد فؤاد عيون",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "nicolas-ezequiel-gimenez",
+   "en": "Nicolas Gimenez",
+   "ar": "نيكولاس خيمينيز",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "rashed-abdulla-mohammad-rashid-mohammad-almazrooei",
+   "en": "Rashed Almazrooei",
+   "ar": "راشد المزروعي",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "renato-fabrizio-tapia-cortijo",
+   "en": "Renato Tapia",
+   "ar": "ريناتو تابيا",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "ridwan-popoola-abdulrasaq",
+   "en": "Ridwan Popoola",
+   "ar": "رضوان بوبولا",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "siaka-sidibe",
+   "en": "Siaka Sidibe",
+   "ar": "سياكا سيديبي",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "yahia-nader-moustafa-elsharif",
+   "en": "Yahia Nader",
+   "ar": "يحيى نادر",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "abdramane-farouz-mawurobi-ouedraogo",
+   "en": "Abdramane Farouz",
+   "ar": "عبدالرحمن فيروز",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "abou-ibrahima-konate",
+   "en": "Abou Ibrahima Konate",
+   "ar": "ابو ابراهيما كوناتي",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "ali-saleh-ali-saleh-amro",
+   "en": "Ali Saleh",
+   "ar": "علي صالح",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "brahian-palacios-alzate",
+   "en": "Brahian Palacios",
+   "ar": "برايان بالاسيوس",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "fabio-virginio-de-lima",
+   "en": "Fabio De Lima",
+   "ar": "فابيو دي ليما",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "juan-manuel-campos",
+   "en": "Juan Campos",
+   "ar": "خوان كامبوس",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "leandro-spadacio-leite",
+   "en": "Leandro Spadacio leite",
+   "ar": "لياندرو سباداسيو",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "mario-zacarias-lastone",
+   "en": "Mario Zacarias",
+   "ar": "ماريو زاكارياس",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "matheus-bonifacio-saldanha-marinho",
+   "en": "Matheus Saldanha",
+   "ar": "ماتيوس سالدانها",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "mehdi-taremi",
+   "en": "Mehdi Taremi",
+   "ar": "مهدي طارمي",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "mohammed-matar-mohammed-abdulla-juma-al-mehairi",
+   "en": "Mohammed Al Mehairi",
+   "ar": "محمد المهيري",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "naif-ahmed-hasan-ahmed-mahyoub",
+   "en": "Naif Ahmed Mahyoub",
+   "ar": "نايف أحمد",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "rabee-hassan-ali-salmin-al-bloushi",
+   "en": "Rabee Hassan Salmin",
+   "ar": "ربيع حسن سالمين",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "renato-barbosa-dos-santos-junior",
+   "en": "Renato Junior",
+   "ar": "ريناتو جونيور",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "saif-nasser-abdulla-hassan-alfarsi",
+   "en": "Saif Nasser Alfarsi",
+   "ar": "سيف ناصر",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "sergio-correia-de-matos",
+   "en": "Sergio De Matos",
+   "ar": "سيرجيو دي ماتوس",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "sergio-pereira-andrade",
+   "en": "Sergio Pereira",
+   "ar": "سيرجيو بيريرا",
+   "club": "Al Wasl",
+   "clubSlug": "al-wasl"
+  },
+  {
+   "id": "adel-abu-baker-hussain-mohamed-fadaq",
+   "en": "Adel Abu Baker",
+   "ar": "عادل الهاشمي",
+   "club": "Bani Yas",
+   "clubSlug": "bani-yas"
+  },
+  {
+   "id": "fahad-mohamed-ahmed-hassan-aldhanhani",
+   "en": "Fahad Mohamed Aldhanhani",
+   "ar": "فهد الظنحاني",
+   "club": "Bani Yas",
+   "clubSlug": "bani-yas"
+  },
+  {
+   "id": "luiz-guilherme-turatto-de-almeida",
+   "en": "Luiz De Almeida",
+   "ar": "لويز دي الميدا",
+   "club": "Bani Yas",
+   "clubSlug": "bani-yas"
+  },
+  {
+   "id": "mohamed-ahmed-mohamed-khalaf-alhammadi",
+   "en": "Mohamed Khalaf Alhammadi",
+   "ar": "محمد الحمادي",
+   "club": "Bani Yas",
+   "clubSlug": "bani-yas"
+  },
+  {
+   "id": "muhammed-gassama",
+   "en": "Muhammed Gassama",
+   "ar": "محمد جاساما",
+   "club": "Bani Yas",
+   "clubSlug": "bani-yas"
+  },
+  {
+   "id": "hasan-mohamed-hasan-ali-almuharrami",
+   "en": "Hasan Mohamed Almuharrami",
+   "ar": "حسن المحرمي",
+   "club": "Bani Yas",
+   "clubSlug": "bani-yas"
+  },
+  {
+   "id": "joao-victor-lucas-wesner",
+   "en": "Joao Victor Wesner",
+   "ar": "جواو ويسنير",
+   "club": "Bani Yas",
+   "clubSlug": "bani-yas"
+  },
+  {
+   "id": "khalid-mohamed-ahmed-hussain-hashemi",
+   "en": "Khalid Mohamed Hashemi",
+   "ar": "خالد الهاشمي",
+   "club": "Bani Yas",
+   "clubSlug": "bani-yas"
+  },
+  {
+   "id": "khamis-ahmed-jar-allah-hussain-al-mansoori",
+   "en": "Khamis Ahmed Al Mansoori",
+   "ar": "خميس المنصوري",
+   "club": "Bani Yas",
+   "clubSlug": "bani-yas"
+  },
+  {
+   "id": "khamis-saleh-ismaeil-khalil-alhammadi",
+   "en": "Khamis Saleh AlHammadi",
+   "ar": "خميس الحمادي",
+   "club": "Bani Yas",
+   "clubSlug": "bani-yas"
+  },
+  {
+   "id": "mackenzie-james-hunt",
+   "en": "Mackenzie Hunt",
+   "ar": "ماكينزي هانت",
+   "club": "Bani Yas",
+   "clubSlug": "bani-yas"
+  },
+  {
+   "id": "mahamadou-camara",
+   "en": "Mahamadou Camara",
+   "ar": "محمدو كامارا",
+   "club": "Bani Yas",
+   "clubSlug": "bani-yas"
+  },
+  {
+   "id": "nemanja-dekovic",
+   "en": "Nemanja Dekovic",
+   "ar": "نيمانجا ديكوفيك",
+   "club": "Bani Yas",
+   "clubSlug": "bani-yas"
+  },
+  {
+   "id": "solomon-sosu",
+   "en": "Solomon Sosu",
+   "ar": "سولومون سوسو",
+   "club": "Bani Yas",
+   "clubSlug": "bani-yas"
+  },
+  {
+   "id": "suhail-ahmed-alnoobi-saeed",
+   "en": "Suhail Ahmed Alnoobi",
+   "ar": "سهيل سعيد",
+   "club": "Bani Yas",
+   "clubSlug": "bani-yas"
+  },
+  {
+   "id": "alassane-diallo",
+   "en": "Alassane Diallo",
+   "ar": "الاسان ديالو",
+   "club": "Bani Yas",
+   "clubSlug": "bani-yas"
+  },
+  {
+   "id": "azizjon-ganiev",
+   "en": "Azizjon Ganiev",
+   "ar": "عزيزجون جانيف",
+   "club": "Bani Yas",
+   "clubSlug": "bani-yas"
+  },
+  {
+   "id": "burak-ince",
+   "en": "Burak Ince",
+   "ar": "بوراك انسى",
+   "club": "Bani Yas",
+   "clubSlug": "bani-yas"
+  },
+  {
+   "id": "ebrahim-mohamed-omair-mohamed-alharthi",
+   "en": "Ebrahim Alharthi",
+   "ar": "ابراهيم الحارثي",
+   "club": "Bani Yas",
+   "clubSlug": "bani-yas"
+  },
+  {
+   "id": "fawaz-awana-ahmed-hussain-almesabi",
+   "en": "Fawaz Awana Almesabi",
+   "ar": "فواز المصعبي",
+   "club": "Bani Yas",
+   "clubSlug": "bani-yas"
+  },
+  {
+   "id": "jacob-gildas-awoute",
+   "en": "Jacob Awoute",
+   "ar": "جاكوب اووته",
+   "club": "Bani Yas",
+   "clubSlug": "bani-yas"
+  },
+  {
+   "id": "lionel-sebastian-verde",
+   "en": "Lionel Verde",
+   "ar": "ليونيل فيردي",
+   "club": "Bani Yas",
+   "clubSlug": "bani-yas"
+  },
+  {
+   "id": "saif-saleh-saeed-salem-saeed-al-menhali",
+   "en": "Saif Saleh Al Menhali",
+   "ar": "سيف المنهالي",
+   "club": "Bani Yas",
+   "clubSlug": "bani-yas"
+  },
+  {
+   "id": "ahmed-fawzi-johar-faraj",
+   "en": "Ahmed Fawzi",
+   "ar": "احمد عبدالله",
+   "club": "Bani Yas",
+   "clubSlug": "bani-yas"
+  },
+  {
+   "id": "alhassan-koroma",
+   "en": "Alhassan Koroma",
+   "ar": "الحسن كوروما",
+   "club": "Bani Yas",
+   "clubSlug": "bani-yas"
+  },
+  {
+   "id": "mater-salem-yousef-juma-alhosani",
+   "en": "Mater Salem Alhosani",
+   "ar": "مطر الحوسني",
+   "club": "Bani Yas",
+   "clubSlug": "bani-yas"
+  },
+  {
+   "id": "mohamed-awad-alla-hassan-ibramim",
+   "en": "Mohamed Awad",
+   "ar": "محمد حسن",
+   "club": "Bani Yas",
+   "clubSlug": "bani-yas"
+  },
+  {
+   "id": "rad-bader-saleh-obaid-al-massabi",
+   "en": "Rad Bader Al Massabi",
+   "ar": "رعد العريفي",
+   "club": "Bani Yas",
+   "clubSlug": "bani-yas"
+  },
+  {
+   "id": "rocky-marciano-tchatchoua-tchato",
+   "en": "Rocky Marciano",
+   "ar": "روكي تشاتو",
+   "club": "Bani Yas",
+   "clubSlug": "bani-yas"
+  },
+  {
+   "id": "saviour-amunde-godwin",
+   "en": "Saviour Godwin",
+   "ar": "سيفيور قودوين",
+   "club": "Bani Yas",
+   "clubSlug": "bani-yas"
+  },
+  {
+   "id": "youssoufou-niakate",
+   "en": "Youssoufou Niakate",
+   "ar": "يوسفو نيكتيه",
+   "club": "Bani Yas",
+   "clubSlug": "bani-yas"
+  },
+  {
+   "id": "ahmed-eid-obaid-salem-albadwawi",
+   "en": "Ahmed Eid",
+   "ar": "احمد البدواوي",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "ibrahim-essa-ali-ibrahim-al-balooshi",
+   "en": "Ibrahim Essa Al Balooshi",
+   "ar": "ابراهيم عيسي",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "marzooq-rashed-marzooq-saqer-albadwawi",
+   "en": "Marzooq Rashed",
+   "ar": "مرزوق البدواوي",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "saeed-khameis-saeed-ali-almesmari",
+   "en": "Saeed Khameis",
+   "ar": "سعيد المسماري",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "abdulla-abbas-ibrahim-salem-al-balooshi",
+   "en": "Abdulla Abbas Al Balooshi",
+   "ar": "عبدالله البلوشي",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "adham-khalid-ali-abdelhameed",
+   "en": "Adham Khalid",
+   "ar": "ادهم حجازي",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "atiq-walid-atiq-malalla-walid",
+   "en": "Atiq Walid Atiq",
+   "ar": "عتيق وليد",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "bruno-leonardo-dos-santos-covas",
+   "en": "Bruno Leonardo",
+   "ar": "برونو ليوناردو",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "hamad-madhad-saif-madhad-al-badwawi",
+   "en": "Hamad AlBedwawi",
+   "ar": "حمد البدواوي",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "hamed-juma-ali-al-balushi",
+   "en": "Hamed Al Balushi",
+   "ar": "حمد البلوشى",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "jocelyn-thuram-doumbia",
+   "en": "Jocelyn Doumbia",
+   "ar": "جوسلين دومبيا",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "omar-saeed-mohammed-saleem-binsouaf-alesmaili",
+   "en": "Omar Saeed",
+   "ar": "عمر بن سواف",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "saad-farid",
+   "en": "Saad Farid",
+   "ar": "سعد فاريد",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "saeed-suleiman-salem-mobarak",
+   "en": "Saeed Suleiman Salem",
+   "ar": "سعيد سليمان",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "anass-taouil",
+   "en": "Anass Taouil",
+   "ar": "أنس الطويل",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "dominique-celidor-simon",
+   "en": "Dominique Simon",
+   "ar": "دومينيك سيمون",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "ghaith-ouahabi",
+   "en": "Ghaith Ouahabi",
+   "ar": "غيث وهابي",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "hamdan-humaid-hasan-ahmed",
+   "en": "Hamdan Humaid Hasan",
+   "ar": "حمدان البشر",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "juan-sebastian-pedroza-perdomo",
+   "en": "Juan Perdomo",
+   "ar": "خوان بيردومو",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "kaua-bastian-santana",
+   "en": "Kaua Bastian",
+   "ar": "كاوا سانتانا",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "khalid-salem-khalfan-ghumail-mubarak",
+   "en": "Khaled Salem",
+   "ar": "خالد مبارك",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "khaled-mohammed-husain-mousa-alblooshi",
+   "en": "Khalid Al Blooshi",
+   "ar": "خالد البلوشي",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "mohamed-firas-ben-arbi",
+   "en": "M. Ben Alarbi",
+   "ar": "فراس بن العربي",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "mansoor-eid-obaid-salem-albadwawi",
+   "en": "Mansoor Eid",
+   "ar": "منصور البدواوي",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "mateja-radonjic",
+   "en": "Mateja Radonjic",
+   "ar": "ماتيجا رادونجيك",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "mohammed-salem-jawhar-salmeen-alkhateri",
+   "en": "Mohammed Salem",
+   "ar": "محمد سالمين",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "salem-hassan-salem-joaher-farage",
+   "en": "Salem Hassan Salem",
+   "ar": "سالم جوهر",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "tahnoon-hamdan-saeed-a-badal-al-zaabi",
+   "en": "Tahnoon Alzaabi",
+   "ar": "طحنون الزعابي",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "ayman-rchoq",
+   "en": "Ayman Rchoq",
+   "ar": "ايمن رشوق",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "bernard-babacar-faye",
+   "en": "Bernard Faye",
+   "ar": "بيرنارد فاى",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "drissa-coulibaly",
+   "en": "Drissa Coulibaly",
+   "ar": "دريسا كوليبالي",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "khalifa-khamis-saad-mubarak-saad",
+   "en": "Khalifa Khamis Saad",
+   "ar": "خليفه العبادله",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "khauan-schlickmann-carmon",
+   "en": "Khauan Carmon",
+   "ar": "خوان كارمون",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "pedro-henrique-leao-alves-lopes",
+   "en": "Pedro Leao",
+   "ar": "بيدرو ليو",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "pedro-henrique-fonseca-de-araujo-martins",
+   "en": "Pedro Martins",
+   "ar": "بيدرو مارتينس",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "rashed-salem-khalfan-ghemail-mubarak",
+   "en": "Rashed Salem",
+   "ar": "راشد مبارك",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "saif-salem-khalfan-ghamil-mubarak",
+   "en": "Saif Salem",
+   "ar": "سيف سالم",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "seifeddine-jaziri",
+   "en": "Seifeddine Jaziri",
+   "ar": "سيف الدين الجزيري",
+   "club": "Hatta",
+   "clubSlug": "hatta"
+  },
+  {
+   "id": "hamad-abdulla-nasser-abdulla-almansoori",
+   "en": "Hamad Al Mansoori",
+   "ar": "حمد المنصوري",
+   "club": "Kalba",
+   "clubSlug": "kalba"
+  },
+  {
+   "id": "saif-yousif-saif-ali-alzaabi",
+   "en": "Saif Alzaabi",
+   "ar": "سيف الزعابي",
+   "club": "Kalba",
+   "clubSlug": "kalba"
+  },
+  {
+   "id": "sultan-abdulla-saeed-al-manthari",
+   "en": "Sultan Al Manthari",
+   "ar": "سلطان المنذري",
+   "club": "Kalba",
+   "clubSlug": "kalba"
+  },
+  {
+   "id": "abdul-sallam-mohameed-suliman-al-dabdoub",
+   "en": "Abdul Sallam Mohameed",
+   "ar": "عبدالسلام الدبدوب",
+   "club": "Kalba",
+   "clubSlug": "kalba"
+  },
+  {
+   "id": "alejandro-vergaz-lozano",
+   "en": "Alejandro Lozano",
+   "ar": "اليجاندرو لوزانو",
+   "club": "Kalba",
+   "clubSlug": "kalba"
+  },
+  {
+   "id": "amirhossein-bagher-samdaliri",
+   "en": "Amirhossein Samdaliri",
+   "ar": "اميرحسين سام دليرى",
+   "club": "Kalba",
+   "clubSlug": "kalba"
+  },
+  {
+   "id": "bader-nasser-abaelaziz-mohammad",
+   "en": "Bader Nasser Abaelaziz Mohammad",
+   "ar": "بدر محمد",
+   "club": "Kalba",
+   "clubSlug": "kalba"
+  },
+  {
+   "id": "ibrahim-cisse",
+   "en": "Ibrahim Cisse",
+   "ar": "إبراهيم سيسيه",
+   "club": "Kalba",
+   "clubSlug": "kalba"
+  },
+  {
+   "id": "koray-gunter",
+   "en": "Koray Gunter",
+   "ar": "كوراي غونتر",
+   "club": "Kalba",
+   "clubSlug": "kalba"
+  },
+  {
+   "id": "mamadou-abdoulaye-ndoye",
+   "en": "Mamadou Ndoye",
+   "ar": "مامادو ندوي",
+   "club": "Kalba",
+   "clubSlug": "kalba"
+  },
+  {
+   "id": "marwan-fahad-hamza-hassan-alwatani",
+   "en": "Marwan Fahad Hamza",
+   "ar": "مروان الوطنى",
+   "club": "Kalba",
+   "clubSlug": "kalba"
+  },
+  {
+   "id": "salim-rashid-obaid-sanad-rashid",
+   "en": "Salim Rashid",
+   "ar": "سالم راشد",
+   "club": "Kalba",
+   "clubSlug": "kalba"
+  },
+  {
+   "id": "waleed-rashid-sultan-ali-ahmed-almuhrizi",
+   "en": "Waleed Rashid",
+   "ar": "وليد المحرزي",
+   "club": "Kalba",
+   "clubSlug": "kalba"
+  },
+  {
+   "id": "yousif-ali-bakhit-nasir-almheiri",
+   "en": "Yousif Ali Almheiri",
+   "ar": "يوسف المهيري",
+   "club": "Kalba",
+   "clubSlug": "kalba"
+  },
+  {
+   "id": "ahmad-noorollah-noorolahi",
+   "en": "Ahmad Noorollah",
+   "ar": "احمد نور اللهى",
+   "club": "Kalba",
+   "clubSlug": "kalba"
+  },
+  {
+   "id": "ali-hassan-ali-salmin-al-bloushi",
+   "en": "Ali Hassan Salmin",
+   "ar": "على البلوشي",
+   "club": "Kalba",
+   "clubSlug": "kalba"
+  },
+  {
+   "id": "antonio-fialho-de-carvalho-neto",
+   "en": "Antonio Fialho",
+   "ar": "انتونيو نيتو",
+   "club": "Kalba",
+   "clubSlug": "kalba"
+  },
+  {
+   "id": "caio-eduardo-germano",
+   "en": "Caio Eduardo Germano",
+   "ar": "كايو جيرمانو",
+   "club": "Kalba",
+   "clubSlug": "kalba"
+  },
+  {
+   "id": "guilherme-sucigan-mafra-cunha",
+   "en": "Guilherme Sucigan",
+   "ar": "جويلهرم كونها",
+   "club": "Kalba",
+   "clubSlug": "kalba"
+  },
+  {
+   "id": "khalid-ali-khamis-binmahmoud-aldarmaki",
+   "en": "Khalid Ali Aldarmaki",
+   "ar": "خالد الدرمكي",
+   "club": "Kalba",
+   "clubSlug": "kalba"
+  },
+  {
+   "id": "rejan-alivoda",
+   "en": "Rejan Alivoda",
+   "ar": "ريجان اليفودا",
+   "club": "Kalba",
+   "clubSlug": "kalba"
+  },
+  {
+   "id": "saile-samuel-da-silva-souza",
+   "en": "Saile Samuel Souza",
+   "ar": "سيل سوزا",
+   "club": "Kalba",
+   "clubSlug": "kalba"
+  },
+  {
+   "id": "saman-ghoddos",
+   "en": "Saman Ghoddos",
+   "ar": "سامان قدوس",
+   "club": "Kalba",
+   "clubSlug": "kalba"
+  },
+  {
+   "id": "antonio-valmor-assis-da-silva-junior",
+   "en": "antonio junior",
+   "ar": "انتونيو جونيور",
+   "club": "Kalba",
+   "clubSlug": "kalba"
+  },
+  {
+   "id": "adyson-do-nascimento-soares",
+   "en": "Adyson Soares",
+   "ar": "اديسون سواريس",
+   "club": "Kalba",
+   "clubSlug": "kalba"
+  },
+  {
+   "id": "ahmed-shehda-mohamed-hussin-abunamous",
+   "en": "Ahmed Shehda Abunamous",
+   "ar": "احمد ابوناموس",
+   "club": "Kalba",
+   "clubSlug": "kalba"
+  },
+  {
+   "id": "benjamin-tetteh",
+   "en": "Benjamin Tetteh",
+   "ar": "بنجامين تيتيه",
+   "club": "Kalba",
+   "clubSlug": "kalba"
+  },
+  {
+   "id": "carlos-alberto-gomes-da-silva-filho",
+   "en": "Carlos Filho",
+   "ar": "كارلوس فيلهو",
+   "club": "Kalba",
+   "clubSlug": "kalba"
+  },
+  {
+   "id": "nemanja-jovic",
+   "en": "Nemanja Jovic",
+   "ar": "نيمانجا جوفيك",
+   "club": "Kalba",
+   "clubSlug": "kalba"
+  },
+  {
+   "id": "yan-philipe-oliveira-lemos",
+   "en": "Yan Lemos",
+   "ar": "يان ليموس",
+   "club": "Kalba",
+   "clubSlug": "kalba"
+  },
+  {
+   "id": "yaser-hassan-mohamed-hassan-alblooshi",
+   "en": "Yaser Alblooshi",
+   "ar": "ياسر البلوشي",
+   "club": "Kalba",
+   "clubSlug": "kalba"
+  },
+  {
+   "id": "ahmed-hamdan-ibrahim-saeed-alhosani",
+   "en": "Ahmed Hamdan Alhosani",
+   "ar": "أحمد حمدان الحوسني",
+   "club": "Khorfakkan",
+   "clubSlug": "khorfakkan"
+  },
+  {
+   "id": "rashed-ali-salem-mubarak-alsuwaidi",
+   "en": "Rashed Ali",
+   "ar": "راشد السويدي",
+   "club": "Khorfakkan",
+   "clubSlug": "khorfakkan"
+  },
+  {
+   "id": "rashid-abdalla-suhail-abdalla-almusharrkh",
+   "en": "Rashid Abdalla Suhail",
+   "ar": "راشد المشرخ",
+   "club": "Khorfakkan",
+   "clubSlug": "khorfakkan"
+  },
+  {
+   "id": "ahmed-dballa-mohamad-jshak",
+   "en": "Ahmed Abdalla Mohamad",
+   "ar": "أحمد جشك",
+   "club": "Khorfakkan",
+   "clubSlug": "khorfakkan"
+  },
+  {
+   "id": "ahmed-barman-ali-barman-alhamoudi",
+   "en": "Ahmed Barman",
+   "ar": "أحمد برمان",
+   "club": "Khorfakkan",
+   "clubSlug": "khorfakkan"
+  },
+  {
+   "id": "akram-nakach",
+   "en": "Akram Nakach",
+   "ar": "أكرم نقاش",
+   "club": "Khorfakkan",
+   "clubSlug": "khorfakkan"
+  },
+  {
+   "id": "ilyass-lagrimi",
+   "en": "Ilyess Lagrimi",
+   "ar": "الياس لكريمي",
+   "club": "Khorfakkan",
+   "clubSlug": "khorfakkan"
+  },
+  {
+   "id": "luis-fernando-haquin-lopez",
+   "en": "Luis Fernando",
+   "ar": "لويس فيرننادو",
+   "club": "Khorfakkan",
+   "clubSlug": "khorfakkan"
+  },
+  {
+   "id": "pedro-javier-pavlov",
+   "en": "Pedro Pavlov",
+   "ar": "بيدرو بافلوف",
+   "club": "Khorfakkan",
+   "clubSlug": "khorfakkan"
+  },
+  {
+   "id": "rafael-antonio-pereira",
+   "en": "Rafael Pereira",
+   "ar": "رافايل انتونيو",
+   "club": "Khorfakkan",
+   "clubSlug": "khorfakkan"
+  },
+  {
+   "id": "sultan-saeed-rashid-saif-alzaabi",
+   "en": "Sultan Alzaabi",
+   "ar": "سلطان الزعابي",
+   "club": "Khorfakkan",
+   "clubSlug": "khorfakkan"
+  },
+  {
+   "id": "yousef-abdulkareem-mohamed-saeed-al-ameri",
+   "en": "Yousef Al Ameri",
+   "ar": "يوسف العامري",
+   "club": "Khorfakkan",
+   "clubSlug": "khorfakkan"
+  },
+  {
+   "id": "abdalla-ali-hassan-mohamed-alnaqbi",
+   "en": "Abdalla Ali Hassan",
+   "ar": "عبدالله النقبي",
+   "club": "Khorfakkan",
+   "clubSlug": "khorfakkan"
+  },
+  {
+   "id": "abubakar-sadick-adams",
+   "en": "Abubakar Sadick Adams",
+   "ar": "ابوبكر صادق ادمس",
+   "club": "Khorfakkan",
+   "clubSlug": "khorfakkan"
+  },
+  {
+   "id": "ahmadou-camara",
+   "en": "Ahmadou Camara",
+   "ar": "أحمدو كامارا",
+   "club": "Khorfakkan",
+   "clubSlug": "khorfakkan"
+  },
+  {
+   "id": "ahmed-mohmoud-hasan-ahmed-alhammadi",
+   "en": "Ahmed Mahmoud",
+   "ar": "احمد الحمادي",
+   "club": "Khorfakkan",
+   "clubSlug": "khorfakkan"
+  },
+  {
+   "id": "oumar-traore",
+   "en": "Oumar Traore",
+   "ar": "عمار تراوري",
+   "club": "Khorfakkan",
+   "clubSlug": "khorfakkan"
+  },
+  {
+   "id": "selim-amallah",
+   "en": "Selim Amallah",
+   "ar": "سليم أملاح",
+   "club": "Khorfakkan",
+   "clubSlug": "khorfakkan"
+  },
+  {
+   "id": "serano-franklin-pedro-seymor",
+   "en": "Serano Seymor",
+   "ar": "سيرانو سيمور",
+   "club": "Khorfakkan",
+   "clubSlug": "khorfakkan"
+  },
+  {
+   "id": "adama-alain-diallo",
+   "en": "Adama Diallo",
+   "ar": "اداما ديالو",
+   "club": "Khorfakkan",
+   "clubSlug": "khorfakkan"
+  },
+  {
+   "id": "aylton-filipe-boa-morte",
+   "en": "Aylton Filipe",
+   "ar": "أيلتون فيليبي",
+   "club": "Khorfakkan",
+   "clubSlug": "khorfakkan"
+  },
+  {
+   "id": "rilwanu-haliru-sarki",
+   "en": "Haliru Sarki",
+   "ar": "ريلانو ساركي",
+   "club": "Khorfakkan",
+   "clubSlug": "khorfakkan"
+  },
+  {
+   "id": "kayque-soares-campos",
+   "en": "Kayque Soares Campos",
+   "ar": "كايكوى سواريس",
+   "club": "Khorfakkan",
+   "clubSlug": "khorfakkan"
+  },
+  {
+   "id": "malang-sagna",
+   "en": "Malang Sagna",
+   "ar": "مالانج ساجنا",
+   "club": "Khorfakkan",
+   "clubSlug": "khorfakkan"
+  },
+  {
+   "id": "nguessan-jean-frederic-kouadio",
+   "en": "N'Guessan Jean Kouadio",
+   "ar": "نجوسيان جين فريدرك",
+   "club": "Khorfakkan",
+   "clubSlug": "khorfakkan"
+  },
+  {
+   "id": "ramiro-vaca-ponce",
+   "en": "Ramiro Vaca Ponce",
+   "ar": "راميرو فانكا بونسي",
+   "club": "Khorfakkan",
+   "clubSlug": "khorfakkan"
+  },
+  {
+   "id": "tarik-tissoudali",
+   "en": "Tarik Tissoudali",
+   "ar": "طارق تيسودالي",
+   "club": "Khorfakkan",
+   "clubSlug": "khorfakkan"
+  },
+  {
+   "id": "hamad-abdulla-mohamed-salim-almeqbaali",
+   "en": "Hamad Abdullah Almeqbaali",
+   "ar": "حمد عبدالله المقبالي",
+   "club": "Shabab AlAhli",
+   "clubSlug": "shabab-alahli"
+  },
+  {
+   "id": "khaled-saif-hamad-ali-alsenaani",
+   "en": "Khaled Saif Alsenaani",
+   "ar": "خالد سيف الجنيبي",
+   "club": "Shabab AlAhli",
+   "clubSlug": "shabab-alahli"
+  },
+  {
+   "id": "matheus-planelles-donelli",
+   "en": "Matheus Planelles Donelli",
+   "ar": "ماثيوس بلانيليس دونيلي",
+   "club": "Shabab AlAhli",
+   "clubSlug": "shabab-alahli"
+  },
+  {
+   "id": "rakaan-waleed-saleh-mubarak-almenhali",
+   "en": "Rakan Waleed",
+   "ar": "راكان وليد المنهالي",
+   "club": "Shabab AlAhli",
+   "clubSlug": "shabab-alahli"
+  },
+  {
+   "id": "abdulla-essa-ismail-rubaya-belabd",
+   "en": "Abdulla Essa Belabd",
+   "ar": "عبدالله عيسى بالعبد",
+   "club": "Shabab AlAhli",
+   "clubSlug": "shabab-alahli"
+  },
+  {
+   "id": "igor-gomes-silva",
+   "en": "Igor Gomes Silva",
+   "ar": "ايجور كوميس سيلفا",
+   "club": "Shabab AlAhli",
+   "clubSlug": "shabab-alahli"
+  },
+  {
+   "id": "jorge-filipe-oliveira-fernandes",
+   "en": "Jorge Filipe Fernandes",
+   "ar": "جورجي فيليب فيرنانديز",
+   "club": "Shabab AlAhli",
+   "clubSlug": "shabab-alahli"
+  },
+  {
+   "id": "kauan-santos-silva",
+   "en": "Kauan Santos Silva",
+   "ar": "كون سانتوس سيلفا",
+   "club": "Shabab AlAhli",
+   "clubSlug": "shabab-alahli"
+  },
+  {
+   "id": "mateus-henrique-alves-silva",
+   "en": "Mateus Henrique Silva",
+   "ar": "ماتيوس هنريقو سيلفا",
+   "club": "Shabab AlAhli",
+   "clubSlug": "shabab-alahli"
+  },
+  {
+   "id": "mersad-fariborz-seifi",
+   "en": "Mersad Seifi",
+   "ar": "مرصاد سيفي",
+   "club": "Shabab AlAhli",
+   "clubSlug": "shabab-alahli"
+  },
+  {
+   "id": "oumar-keita",
+   "en": "Oumar Keita",
+   "ar": "عمر كيتا",
+   "club": "Shabab AlAhli",
+   "clubSlug": "shabab-alahli"
+  },
+  {
+   "id": "renan-victor-da-silva",
+   "en": "Renan Victor Da Silva",
+   "ar": "رينان فيكتور داسيلفا",
+   "club": "Shabab AlAhli",
+   "clubSlug": "shabab-alahli"
+  },
+  {
+   "id": "rikelme-hernandes-amorim-rocha",
+   "en": "Rikelme Hernandes Rocha",
+   "ar": "ريكيلم هيرنانديز روشا",
+   "club": "Shabab AlAhli",
+   "clubSlug": "shabab-alahli"
+  },
+  {
+   "id": "wout-felix-l-faes",
+   "en": "Wout Felix Faes",
+   "ar": "يوت فيليكس فانس",
+   "club": "Shabab AlAhli",
+   "clubSlug": "shabab-alahli"
+  },
+  {
+   "id": "breno-cascardo-lemos",
+   "en": "Breno Cascardo Lemos",
+   "ar": "برنو كاسكاردو ليموس",
+   "club": "Shabab AlAhli",
+   "clubSlug": "shabab-alahli"
+  },
+  {
+   "id": "eid-khamis-eid-khamis-alnuaimi",
+   "en": "Eid Khamis Eid",
+   "ar": "عيد خميس عيد",
+   "club": "Shabab AlAhli",
+   "clubSlug": "shabab-alahli"
+  },
+  {
+   "id": "elian-mateo-irala",
+   "en": "Elian Mateo Irala",
+   "ar": "عليان ماتيو ارالا",
+   "club": "Shabab AlAhli",
+   "clubSlug": "shabab-alahli"
+  },
+  {
+   "id": "federico-nicolas-cartabia",
+   "en": "FEDERICO NICOLAS CARTABIA",
+   "ar": "فيديريكو نقولا كارتابيا",
+   "club": "Shabab AlAhli",
+   "clubSlug": "shabab-alahli"
+  },
+  {
+   "id": "ghaith-bader-suhail-moosa-allootah",
+   "en": "Ghaith Bader Suhail",
+   "ar": "غيث بدر سهيل",
+   "club": "Shabab AlAhli",
+   "clubSlug": "shabab-alahli"
+  },
+  {
+   "id": "guilherme-da-silva-goncalves",
+   "en": "Guilherme Da Silva",
+   "ar": "جويلهرم دا سيلفا",
+   "club": "Shabab AlAhli",
+   "clubSlug": "shabab-alahli"
+  },
+  {
+   "id": "jahnoah-guevara-markelo",
+   "en": "Jahnoah Guevara Markelo",
+   "ar": "جانواه جويفارا ماركيلو",
+   "club": "Shabab AlAhli",
+   "clubSlug": "shabab-alahli"
+  },
+  {
+   "id": "juan-alvina-bezerra",
+   "en": "Juan Alvina Bezerra",
+   "ar": "جوان الفينا بيزيرا",
+   "club": "Shabab AlAhli",
+   "clubSlug": "shabab-alahli"
+  },
+  {
+   "id": "mohammed-jumah-abdulla-darwish-almansoori",
+   "en": "Mohammed Almansoori",
+   "ar": "محمد جمعه المنصوري",
+   "club": "Shabab AlAhli",
+   "clubSlug": "shabab-alahli"
+  },
+  {
+   "id": "nemanja-maksimovic",
+   "en": "Nemanja Maksimović",
+   "ar": "نيمانيا ماكسيموفيتش",
+   "club": "Shabab AlAhli",
+   "clubSlug": "shabab-alahli"
+  },
+  {
+   "id": "saeid-nader-ezatolahi-afagh",
+   "en": "Saeid Ezatolahi",
+   "ar": "سعيد عزت اللهي",
+   "club": "Shabab AlAhli",
+   "clubSlug": "shabab-alahli"
+  },
+  {
+   "id": "sergio-damian-garcia-grana",
+   "en": "Sergio Damian Garcia",
+   "ar": "سيرجيو داميان جارسيا",
+   "club": "Shabab AlAhli",
+   "clubSlug": "shabab-alahli"
+  },
+  {
+   "id": "thiago-sa-gomes-scarpino",
+   "en": "Thiago Scarpino",
+   "ar": "تياغو سكاربينو",
+   "club": "Shabab AlAhli",
+   "clubSlug": "shabab-alahli"
+  },
+  {
+   "id": "yuri-cesar-santos-de-oliveira-silva",
+   "en": "Yuri Cesar",
+   "ar": "يوري سيسار سانتوس",
+   "club": "Shabab AlAhli",
+   "clubSlug": "shabab-alahli"
+  },
+  {
+   "id": "joao-marcelo-soares-de-freitas",
+   "en": "Joao Marcelo Soares",
+   "ar": "جواو مارسيلو سواريس",
+   "club": "Shabab AlAhli",
+   "clubSlug": "shabab-alahli"
+  },
+  {
+   "id": "mateus-dias-lima",
+   "en": "Mateus Lima",
+   "ar": "ماتيوس دياس ليما",
+   "club": "Shabab AlAhli",
+   "clubSlug": "shabab-alahli"
+  },
+  {
+   "id": "reza-hasan-ghandi-pour",
+   "en": "Reza Ghandi Pour",
+   "ar": "رضا غندي بور",
+   "club": "Shabab AlAhli",
+   "clubSlug": "shabab-alahli"
+  },
+  {
+   "id": "sardar-khalil-azmoun",
+   "en": "Sardar Khalil Azmoum",
+   "ar": "سردار خليل آزمون",
+   "club": "Shabab AlAhli",
+   "clubSlug": "shabab-alahli"
+  },
+  {
+   "id": "sultan-adill-mohamed-abdalla-alamiri",
+   "en": "Sultan Adill",
+   "ar": "سلطان عادل الأميري",
+   "club": "Shabab AlAhli",
+   "clubSlug": "shabab-alahli"
+  },
+  {
+   "id": "abdalla-zaal-matar-khamis-alshamsi",
+   "en": "Abdalla Zaal",
+   "ar": "عبدالله زعل",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "adel-mohamed-ali-mohamed-alhosani",
+   "en": "Adel Alhosani",
+   "ar": "عادل الحوسني",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "hamdan-mohamed-ahmed-malalla-alhammadi",
+   "en": "Hamdan Alhammadi",
+   "ar": "حمدان الحمادي",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "khaled-tawhid-mohammad-taher-abdulla-almohtadi",
+   "en": "Khaled Tawhid",
+   "ar": "خالد توحيد",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "mayed-muhsin-musabeh-faraj-fayrouz",
+   "en": "Mayed Muhsin",
+   "ar": "مايد محسن",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "mayed-salim-ali-salim-akaabi",
+   "en": "Mayed Salim",
+   "ar": "مايد سالم",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "abdalla-ahmed-abdalla-ahmed-alblooshi",
+   "en": "Abdalla Alblooshi",
+   "ar": "عبدالله البلوشي",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "abdelrahman-saad-bilal-mubarak-jabadi",
+   "en": "Abdelrahman Saad",
+   "ar": "عبدالرحمن سعد",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "abdollah-hassan-esmaeili",
+   "en": "Abdollah Esmaeili",
+   "ar": "عبدالله اسماعيلي",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "ali-abdulqader-dashti-nejad",
+   "en": "Ali Abdulqader",
+   "ar": "علي عبد القادر",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "ali-hassan-abdulla-murad",
+   "en": "Ali Hassan Abdulla",
+   "ar": "علي حسن",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "ali-tahir-ibrahim-abdalla-ali",
+   "en": "Ali Tahir",
+   "ar": "علي طاهر",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "badir-ibrahim-abdalla-juma-al-suwaidi",
+   "en": "Badir Al Suwaidi",
+   "ar": "بدر إبراهيم",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "charles-monginda-pickel",
+   "en": "Charles Monginda",
+   "ar": "تشارلز مونجيندا",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "david-gondim-de-oliveira-costa",
+   "en": "David Gondim",
+   "ar": "دافيد جونديم",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "edilson-alberto-monteiro-sanches-borges",
+   "en": "Edilson Alberto",
+   "ar": "اديلسون البيرتو",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "joao-pedro-chermont-crema",
+   "en": "Joao Chermont",
+   "ar": "جواو شيرمونت",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "leandro-viana-da-silva-gama",
+   "en": "Leandro Gama",
+   "ar": "لياندرو فيانا",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "maro-katinic",
+   "en": "Maro Katinic",
+   "ar": "مارو كاتينيك",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "nawaf-jasim-masoud-zuwaid-fairouz-baniyas",
+   "en": "Nawaf Jasim",
+   "ar": "نواف جاسم",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "omair-yousif-abdalla-yousif-alrayssi",
+   "en": "Omair Yousif",
+   "ar": "عمير يوسف",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "ousseynou-ndiaye",
+   "en": "Ousseynou Ndiaye",
+   "ar": "اوسينيو نديى",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "saeed-amer-ibrahim-khamis-mohammad",
+   "en": "Saeed Amer",
+   "ar": "سعيد عامر",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "shaheen-abdalla-abdelrahman-shaheen-almaazmi",
+   "en": "Shaheen Abdalla",
+   "ar": "شاهين عبدالله",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "vladimir-prijovic",
+   "en": "Vladimir Prijovic",
+   "ar": "فلاديمير بريجوفيك",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "abdelkarim-mostafa-ahmed-abdelhamid",
+   "en": "Abdelkarim Mostafa",
+   "ar": "عبدالكريم مصطفى",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "abdelrahman-yousif-hassan-abdalla-al-jesmi",
+   "en": "Abdelrahman Yousif",
+   "ar": "عبدالرحمن يوسف",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "agner-moura-izigethy-de-souza",
+   "en": "Agner Souza",
+   "ar": "اجنير سوزا",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "arshia-majid-sarshogh",
+   "en": "Arshia Majid",
+   "ar": "ارشيا مجيد",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "carlos-andre-silva-de-lima",
+   "en": "Carlos Silva",
+   "ar": "كارلوس اندري",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "clinton-nsiala-makengo",
+   "en": "Clinton Makengo",
+   "ar": "كلينتون ماكنغو",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "harib-abdulla-suhail",
+   "en": "Harib Abdalla Suhail",
+   "ar": "حارب عبدالله",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "igor-caique-coronado",
+   "en": "Igor Coronado",
+   "ar": "إيجور كورنادو",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "khaled-ebraheim-helal-alghais-aldhanhani",
+   "en": "Khaled Ebraheim Aldhanhani",
+   "ar": "خالد الظنحاني",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "khalifa-abdelrahman-saleh-sembaij-al-ali",
+   "en": "Khalifa Sembaij",
+   "ar": "خليفه آل علي",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "leonardo-de-azevedo-silva",
+   "en": "Leonardo Silva",
+   "ar": "ليوناردو سيلفا",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "luan-martins-pereira",
+   "en": "Luan Pereira",
+   "ar": "لوان مارتينس",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "majid-rashid-sultan-alkhabeel-almehrzi",
+   "en": "Majed Almherzi",
+   "ar": "ماجد راشد",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "majed-hassan-ahmed-abdulla-alahmadi",
+   "en": "Majed Hassan Ahmed",
+   "ar": "ماجد حسن",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "matar-zaal-matar-khamis-alshamsi",
+   "en": "Matar Zaal",
+   "ar": "مطر زعل",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "mohamed-ali-mohamed-ali-al-ali",
+   "en": "Mohamed Al Ali",
+   "ar": "محمد علي",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "ousmane-camara",
+   "en": "Ousmane Camara",
+   "ar": "عثمان كامارا",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "saif-obaid-saeed-obaid-alkaabi",
+   "en": "Saif Alkaabi",
+   "ar": "سيف عبيد",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "sultan-mohamad-abdelrahman-alhamadi",
+   "en": "Sultan Alhamadi",
+   "ar": "سلطان الحمادي",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "yahya-ali-said-al-ghassani",
+   "en": "Yahya AlGhassani",
+   "ar": "يحيى الغساني",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "caio-lucas-fernandes",
+   "en": "Caio Lucas",
+   "ar": "كايو لوكاس",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "cheickna-doumbia",
+   "en": "Cheickna Doumbia",
+   "ar": "شيكنا دومبيا",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "dhari-fahad-mousa-ibrahim-al-mazam",
+   "en": "Dhari Fahad",
+   "ar": "ضاري فهد",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "fahad-jasim-mohamed-abdalla-yousif-al-ali",
+   "en": "Fahad Jasim",
+   "ar": "فهد جاسم",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "francisco-licinio-silva-pinho",
+   "en": "Francisco Licinio",
+   "ar": "فرانسيسكو ليسينيو",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "ghaith-abdalla-suhail-abdalla-almusharrekh",
+   "en": "Ghaith Abdalla Suhail",
+   "ar": "غيث عبدالله",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "julimar-silva-oliveira-junior",
+   "en": "Julimar Silva",
+   "ar": "جوليمار سيلفا",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "kodjo-fo-doh-laba",
+   "en": "Laba Kodjo",
+   "ar": "لابا كودجو",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "lorran-lucas-pereira-de-sousa",
+   "en": "Lorran De Sousa",
+   "ar": "لوران دي سوسا",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "mayed-saeed-hassan-salim-saeed",
+   "en": "Mayed Saeed",
+   "ar": "مايد سعيد",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "sultan-saleh-dhahi-obaid-al-saadi",
+   "en": "Sultan Alsaadi",
+   "ar": "سلطان السعدي",
+   "club": "Sharjah",
+   "clubSlug": "sharjah"
+  },
+  {
+   "id": "ahmadou-toumany-dieye",
+   "en": "Ahmadou Dieye",
+   "ar": "أحمدو ديي",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "inayatullah-noor-nawaz",
+   "en": "Inayatullh Noor",
+   "ar": "عنايات نور",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "mayed-ahmed-abdulla-fardan-alfardan",
+   "en": "Mayed Alfardan",
+   "ar": "مايد الفردان",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "mohammad-tareq-ayesh",
+   "en": "Mohammad Ayesh",
+   "ar": "محمد عايش",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "moosa-abdulla-moosa-ali-al-balooshi",
+   "en": "Moosa Abdulla Moosa",
+   "ar": "موسي عبدالله",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "rashed-salem-naser-humaid-maqdami",
+   "en": "Rashed Salem Maqdami",
+   "ar": "راشد مقدمي",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "salem-khairi-ahmed-khairi-muftah",
+   "en": "Salam Khairi",
+   "ar": "سالم خيري",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "stojan-lekovic",
+   "en": "Stojan Lekovic",
+   "ar": "ستوجان ليكوفيتش",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "aleksa-puric",
+   "en": "Aleksa Puric",
+   "ar": "آليكسا بوريتش",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "aniss-karimi",
+   "en": "Aniss Karimi",
+   "ar": "انيس كريمي",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "ben-exauce-likibi",
+   "en": "Ben Exauce Likibi",
+   "ar": "بن ليكبي",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "hamid-yahya-mohammed-aljabri",
+   "en": "Hamid Yahya",
+   "ar": "حامد يحيي",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "hussain-abbas-juma-kharam",
+   "en": "Hussain Abbas",
+   "ar": "حسين عباس",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "kouame-autonne-kouadio",
+   "en": "KOUAME AUTONNE",
+   "ar": "كوامي اوتون",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "khalid-ali",
+   "en": "Khalid Ali",
+   "ar": "خالد علي",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "majid-ibrahim-surour-khamis-salim",
+   "en": "Majid Surour",
+   "ar": "ماجد سرور",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "marcos-souza-moraes",
+   "en": "Marcos Souza",
+   "ar": "ماركوس سوزا",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "nagoro-brahima-dao",
+   "en": "Nagoro Dao",
+   "ar": "نيجيرو ضو",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "othman-jamal-eddin-othman-ramadan",
+   "en": "Othman Jamal Eddin Othman",
+   "ar": "عثمان جمال الدين",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "adeel-wgdan-mahmood-alchadli",
+   "en": "Adeel Wgdan Alchadli",
+   "ar": "عادل وجدان",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "ahmad-jassim-hassan-hassan-al-balooshi",
+   "en": "Ahmad Jassim Al Balooshi",
+   "ar": "احمد البلوشي",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "akwasi-wiredu",
+   "en": "Akwasi Wiredu",
+   "ar": "اكواسي وردو",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "baidy-kane-diakite",
+   "en": "Baidy Kane",
+   "ar": "بايدي كاني",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "bandar-mohamed-mohamed-saeed-alahbabi",
+   "en": "Bandar Al Ahbabi",
+   "ar": "بندر الاحبابي",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "habib-fardan-abdulla-fardan-alfardan",
+   "en": "Habib Al Fardan",
+   "ar": "حبيب الفردان",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "hamad-aref-ahmed-mohamed-alhammadi",
+   "en": "Hamad Aref Ahmed",
+   "ar": "حمد الحمادي",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "jean-david-aka",
+   "en": "Jan Aka",
+   "ar": "جان اكا",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "jonas-naafo",
+   "en": "Jonas Naafo",
+   "ar": "جوناس نافو",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "khalil-ibrahim-ali-abdulla-al-hammadi",
+   "en": "Khalil Ibrahim",
+   "ar": "خليل الحمادي",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "mahmoud-dahoud",
+   "en": "Mahmoud Dahoud",
+   "ar": "محمود داوود",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "maxwell-azafokpe",
+   "en": "Maxwell Azafokpe",
+   "ar": "ماكسويل أزافوكبي",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "mohammad-yousuf-ghulam-murad-ali",
+   "en": "Mohammed Yousuf Ghulam",
+   "ar": "محمد يوسف",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "moussa-ouattara-kouman",
+   "en": "Moussa Ouattara Kouman",
+   "ar": "موسي كومان",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "mustafa-ahmed-raslan",
+   "en": "Mustafa Raslan",
+   "ar": "مصطفي رسلان",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "moustapha-name",
+   "en": "Mustapha Name",
+   "ar": "مصطفي نام",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "seif-atef-mohamed-fadel",
+   "en": "Saif Ataf",
+   "ar": "سيف عاطف",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "sulaiman-khaled-sulaiman-darweish-alshehhi",
+   "en": "Sulaiman Alshehhi",
+   "ar": "سليمان الشحي",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "sultan-abu-daken",
+   "en": "Sultan Abu daken",
+   "ar": "سلطان ابو ذقن",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "willy-johosn-semedo-afonso",
+   "en": "Willy Semedo",
+   "ar": "ويلي سيميدو",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "al-emhdi-maouhoub",
+   "en": "Alemhdi Maouhoub",
+   "ar": "المهدي موهوب",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "dieu-merci-ndembo-michel",
+   "en": "Dieu Merci",
+   "ar": "ديو ميرسي",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "haris-seferovic",
+   "en": "Haris Seferovic",
+   "ar": "هاريس سيفيروفيش",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "pape-bacary-gueye",
+   "en": "Pape Bacary Gueye",
+   "ar": "بابي جوبي",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "cedrick-steve-nana-gjeunou",
+   "en": "Sedrick Nana",
+   "ar": "سيدرك نانا",
+   "club": "United",
+   "clubSlug": "united"
+  },
+  {
+   "id": "shavy-warren-babicka",
+   "en": "Shavy Babicka",
+   "ar": "شافي بابيكا",
+   "club": "United",
+   "clubSlug": "united"
+  }
+ ],
+ "_debug": {
+  "season": "[{\"id\":\"b8785e20-745f-11f1-82d0-f556dfffd44c\",\"name\":\"ADNOC PRO LEAGUE\"},{\"id\":\"05e5f710-7460-11f1-8060-fd4f2e8e9899\",\"name\":\"ADIB Cup\"},{\"id\":\"a3f40a60-cd13-11f1-8da1-01981915f0e8\",\"name\":\"EMAAR Super Cup\"},{\"id\":\"6dda6da0-7460-11f1-b066-1d7466f815cf\",\"name\":\"Pro League U23\"},{\"id\":\"ac1e1440-e271-11f1-8362-d321af527aca\",\"name\":\"Challenge Cup (QAT - UAE)\"},{\"id\":\"38a4df30-e271-11f1-bd5c-c7721d3a7312\",\"name\":\"Super Shield (UAE - QAT)\"},{\"id\":\"13a62fd0-e274-11f1-9cba-ff6aaa65ec8d\",\"name\":\"Challenge Shield (QAT - UAE)\"},{\"id\":\"86025e60-e26a-11f1-9ea8-65b4836e4459\",\"name\":\"Super Cup (UAE - QAT)\"}]",
+  "sample": "<div class=\"managerWrap\"> <div class=\"imgWrap\"> <img src=\"https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/person/small/personSmall_1646986414.png\" alt=\"\"> </div> <span class=\"position\"> Team Manager </span> <span class=\"name\"> Goran Tufegdzic </span> <div class=\"country-start\"> <img src=\"https://www.uaeproleague.ae/flags/RS.png\" alt=\"\"> Serbia </div> </div> <div class=\"teamWrap\"> <h3 class=\"catTitle\">Goalkeepers</h3> <div class=\"teamSub-main\"> <div class=\"teamSub\"> <a href=\"https://www.uaeproleague.ae/en/player/abdaulla-mohammad-ismail-abdulghafoor-altamimi/adnoc-pro-league-5\" class=\"cell\"> <div class=\"profileWrap\"> <span class=\"jerseyNum\">40</span> <img src=\"https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/person/small/personSmall_52994741.png\" alt=\"Abdulla Altamimi\"> </div> <div class=\"dataWrap\"> <div class=\"row countrySubWrap\"> <div class=\"col-6\"> <div class=\"left\"> <img src=\"https://www.uaeproleague.ae/flags/AE.png\" alt=\"\"> U A E <span class=\"citizen-info\"> UAE Citizen </span> </div> </div> <div class=\"col-6\"> <div class=\"right\"> Age: 33 </div> </div> </div> <div class=\"row\"> <div class=\"col-6\"> <div class=\"left\"> Appearances </div> </div> <div class=\"col-6\"> <div class=\"right\"> - </div> </div> </div> <div class=\"row\"> <div class=\"col-6\"> <div class=\"left\"> Clean Sheets </div> </div> <div class=\"col-6\"> <div class=\"right\"> - </div> </div> </div> <div class=\"row\"> <div class=\"col-6\"> <div class=\"left\"> Goals </div> </div> <div class=\"col-6\"> <div class=\"right\"> - </div> </div> </div> </div> <hr> <div class=\"meta\"> <span class=\"position\"> GK </span> <span class=\"fullname\"> Abdulla Altamimi </span> </div> </a> <a href=\"https://www.uaeproleague.ae/en/player/ali-mohamed-ali-mohamed-alhosani/adnoc-pro-league-5\" class=\"cell\"> <div class=\"profileWrap\"> <span class=\"jerseyNum\">81</span> <img src=\"https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/person/small/personSmall_1051349017.png\" alt=\"Ali Al Hosani\"> </div> <div class=\"dataWrap\"> <div class=\"row countrySubWrap\"> <div class=\"col-6\"> <div class=\"left\"> <img src=\"https://www.uaeproleague.ae/flags/AE.png\" alt=\"\"> U A E <span class=\"citizen-info\"> UAE Citizen </span> </div> </div> <div class=\"col-6\"> <div class=\"right\"> Age: 38 </div> </div> </div> <div class=\"row\"> <div class=\"col-6\"> <div class=\"left\"> Appearances </div> </div> <div class=\"col-6\"> <div class=\"right\"> 10 </div> </div> </div> <div class=\"row\"> <div class=\"col-6\"> <div class=\"left\"> Clean Sheets </di\n-----\n<div class=\"managerWrap\"> <div class=\"imgWrap\"> <img src=\"https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/person/small/personSmall_1646986414.png\" alt=\"\"> </div> <span class=\"position\"> مدير الفريق </span> <span class=\"name\"> جوران توفجذريك </span> <div class=\"country-start\"> <img src=\"https://www.uaeproleague.ae/flags/RS.png\" alt=\"\"> جمهورية صربيا </div> </div> <div class=\"teamWrap\"> <h3 class=\"catTitle\"> حراسة المرمى </h3> <div class=\"teamSub-main\"> <div class=\"teamSub\"> <a href=\"https://www.uaeproleague.ae/ar/player/abdaulla-mohammad-ismail-abdulghafoor-altamimi/adnoc-pro-league-5\" class=\"cell\"> <div class=\"profileWrap\"> <span class=\"jerseyNum\">40</span> <img src=\"https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/person/small/personSmall_52994741.png\" alt=\"عبدالله التميمي\"> </div> <div class=\"dataWrap\"> <div class=\"row countrySubWrap\"> <div class=\"col-6\"> <div class=\"left\"> <img src=\"https://www.uaeproleague.ae/flags/AE.png\" alt=\"\"> الإمارات <span class=\"citizen-info\"> مواطن </span> </div> </div> <div class=\"col-6\"> <div class=\"right\"> العمر: 33 </div> </div> </div> <div class=\"row\"> <div class=\"col-6\"> <div class=\"left\"> تواجد في القائمة </div> </div> <div class=\"col-6\"> <div class=\"right\"> - </div> </div> </div> <div class=\"row\"> <div class=\"col-6\"> <div class=\"left\"> شباك نظيفة </div> </div> <div class=\"col-6\"> <div class=\"right\"> - </div> </div> </div> <div class=\"row\"> <div class=\"col-6\"> <div class=\"left\"> أهداف </div> </div> <div class="
+ }
+}
