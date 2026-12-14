@@ -1,12 +1,29 @@
 {
- "t": "2026-12-14T00:04:26.604972",
+ "t": "2026-12-14T14:45:32.638357",
  "seen": [
+  {
+   "club": "Al Ittihad",
+   "type": "sack",
+   "n": 1,
+   "hosts": [
+    "goal.com"
+   ]
+  },
   {
    "club": "Napoli",
    "type": "sack",
    "n": 1,
    "hosts": [
     "calciomercato.com"
+   ]
+  },
+  {
+   "club": "Stade Rennais",
+   "type": "hire",
+   "n": 2,
+   "hosts": [
+    "footmercato.net",
+    "ouest-france.fr"
    ]
   }
  ],
@@ -17,6 +34,15 @@
    "n": 1,
    "hosts": [
     "calciomercato.com"
+   ]
+  },
+  {
+   "club": "Stade Rennais",
+   "type": "hire",
+   "n": 2,
+   "hosts": [
+    "footmercato.net",
+    "ouest-france.fr"
    ]
   }
  ]
