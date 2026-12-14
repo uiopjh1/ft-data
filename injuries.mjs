@@ -21,7 +21,7 @@ for (const slug of SLUGS) {
       if (String(e.status || '') !== 'Active') return;
       items.push({ p: pr.affectedAthleteName || '', type: e.name || '', from: pr.startDate || '', to: pr.endDate || '', games: pr.gamesMissed == null ? null : pr.gamesMissed });
     });
-    out.teams[slug] = { name: team || slug, mod: feed.dateModified || '', items };
+    out.teams[slug] = { name: ({ 'al-hazm': 'Al Hazem' })[slug] || team || slug, mod: feed.dateModified || '', items };
   } catch (e) { out.failed[slug] = String(e && e.message || e).slice(0, 60); }
   await new Promise((r) => setTimeout(r, 400));
 }
