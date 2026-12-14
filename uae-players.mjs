@@ -20,8 +20,11 @@ function players(html) {
   while ((m = re.exec(html))) {
     const inner = m[2];
     const named = inner.match(/class=["'][^"']*(?:name|title)[^"']*["'][^>]*>([\s\S]*?)<\//i);
-    const nm = dec(named ? named[1] : inner);
-    if (nm && (!out[m[1]] || nm.length > out[m[1]].length)) out[m[1]] = nm;
+    const full = inner.match(/class=["'][^"']*fullname[^"']*["'][^>]*>([\s\S]*?)<\//i);
+    const nm = dec(full ? full[1] : named ? named[1] : inner);
+    const nat = (inner.match(/\/flags\/([A-Z]{2})\.png/) || [])[1] || '';
+    const cit = dec((inner.match(/citizen-info[^>]*>([\s\S]*?)<\//) || [])[1]);
+    if (nm && (!out[m[1]] || nm.length > out[m[1]].name.length)) out[m[1]] = { name: nm, nat, cit };
   }
   return out;
 }
@@ -57,11 +60,11 @@ for (const slug of slugs) {
     let n = 0;
     for (const [ps, nameEn] of Object.entries(pe)) {
       if (!pa[ps]) continue;
-      rows.push({ id: ps, en: nameEn, ar: pa[ps], club: clubEn || slug, clubSlug: slug });
+      rows.push({ id: ps, en: nameEn.name, ar: pa[ps].name, nat: nameEn.nat, status: nameEn.cit, club: clubEn || slug, clubSlug: slug });
       n++;
     }
     console.log(slug, uuid, 'sc', sc, 'en', Object.keys(pe).length, 'ar', Object.keys(pa).length, 'pairs', n);
   } catch (e) { console.log('ERR', slug, String(e).slice(0, 150)); }
 }
-fs.writeFileSync('uae_players.json', JSON.stringify({ updated: new Date().toISOString(), source: 'uaeproleague.ae (official)', players: rows, _debug: debug }, null, 1));
+fs.writeFileSync('uae_players.json', JSON.stringify({ updated: new Date().toISOString(), source: 'uaeproleague.ae (official)', players: rows }, null, 1));
 console.log('total', rows.length);
