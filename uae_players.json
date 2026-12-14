@@ -1,11 +1,13 @@
 {
- "updated": "2026-12-14T21:31:23.953Z",
+ "updated": "2026-12-14T21:34:27.185Z",
  "source": "uaeproleague.ae (official)",
  "players": [
   {
    "id": "abdaulla-mohammad-ismail-abdulghafoor-altamimi",
    "en": "Abdulla Altamimi",
    "ar": "عبدالله التميمي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Ajman",
    "clubSlug": "ajman"
   },
@@ -13,6 +15,8 @@
    "id": "ali-mohamed-ali-mohamed-alhosani",
    "en": "Ali Al Hosani",
    "ar": "علي الحوسني",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Ajman",
    "clubSlug": "ajman"
   },
@@ -20,6 +24,8 @@
    "id": "alioune-sarr-ndao",
    "en": "Alioune Ndao",
    "ar": "عليون نادو",
+   "nat": "SN",
+   "status": "Residence",
    "club": "Ajman",
    "clubSlug": "ajman"
   },
@@ -27,6 +33,8 @@
    "id": "yousuf-ahmed-safar-shah-alblooshi",
    "en": "Yousuf Ahmed",
    "ar": "يوسف أحمد",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Ajman",
    "clubSlug": "ajman"
   },
@@ -34,6 +42,8 @@
    "id": "abdalla-saleh-khamis-almukhani-aljneibi",
    "en": "Abdulla Saleh",
    "ar": "عبدالله صالح",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Ajman",
    "clubSlug": "ajman"
   },
@@ -41,6 +51,8 @@
    "id": "abdulrahman-ahmed-abdulla-r",
    "en": "Abdulrahman Rakan",
    "ar": "عبدالرحمن راقان",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Ajman",
    "clubSlug": "ajman"
   },
@@ -48,6 +60,8 @@
    "id": "ahmed-sulaiman-ahmed-kharkhash-alzeyoudi",
    "en": "Ahmed Suliman",
    "ar": "احمد سليمان",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Ajman",
    "clubSlug": "ajman"
   },
@@ -55,6 +69,8 @@
    "id": "aleksandar-vasiljevic",
    "en": "Aleksandar Vasiljevic",
    "ar": "الكسندر فاسيلجيفك",
+   "nat": "RS",
+   "status": "Residence",
    "club": "Ajman",
    "clubSlug": "ajman"
   },
@@ -62,6 +78,8 @@
    "id": "fredj-ben-njima",
    "en": "Fredj Ben Njima",
    "ar": "فرج بن نجيمة",
+   "nat": "TN",
+   "status": "Residence",
    "club": "Ajman",
    "clubSlug": "ajman"
   },
@@ -69,6 +87,8 @@
    "id": "gjoko-zajkov",
    "en": "Gjoko Zajkov",
    "ar": "جوكو زايكوف",
+   "nat": "BE",
+   "status": "Foreign",
    "club": "Ajman",
    "clubSlug": "ajman"
   },
@@ -76,6 +96,8 @@
    "id": "jay-matthew-baisley",
    "en": "Jay Baisley",
    "ar": "جاي بيسلي",
+   "nat": "GB",
+   "status": "Residence",
    "club": "Ajman",
    "clubSlug": "ajman"
   },
@@ -83,6 +105,8 @@
    "id": "jobson-souza-santos",
    "en": "Jobson Santos",
    "ar": "جوبسون سانتوس",
+   "nat": "BR",
+   "status": "Foreign",
    "club": "Ajman",
    "clubSlug": "ajman"
   },
@@ -90,6 +114,8 @@
    "id": "salem-suliman-salem-mobarak",
    "en": "Salem Suliman",
    "ar": "سالم سليمان",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Ajman",
    "clubSlug": "ajman"
   },
@@ -97,6 +123,8 @@
    "id": "vitor-hugo-brenneisen-vargas",
    "en": "Vitor Vargas",
    "ar": "فيتور فارجاس",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Ajman",
    "clubSlug": "ajman"
   },
@@ -104,6 +132,8 @@
    "id": "jefferson-yuri-de-sousa-matias",
    "en": "Yuri Matias",
    "ar": "جيفرسون يوري",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Ajman",
    "clubSlug": "ajman"
   },
@@ -111,6 +141,8 @@
    "id": "abdulla-abdulaziz-ahmed-saeed-alraeesi",
    "en": "Abdulla Abdelaziz",
    "ar": "عبدالله عبدالعزيز",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Ajman",
    "clubSlug": "ajman"
   },
@@ -118,6 +150,8 @@
    "id": "anas-mtitache",
    "en": "Anas Mtitache",
    "ar": "انس امطيطش",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Ajman",
    "clubSlug": "ajman"
   },
@@ -125,6 +159,8 @@
    "id": "bilal-yousif-abdalla-ali-alraeesi",
    "en": "Bilal Yousif",
    "ar": "بلال يوسف",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Ajman",
    "clubSlug": "ajman"
   },
@@ -132,6 +168,8 @@
    "id": "carlos-vinicios-santos-de-jesus",
    "en": "Carlos Vinicios",
    "ar": "كارلوس فينيكيوس سانتوس",
+   "nat": "BR",
+   "status": "Foreign",
    "club": "Ajman",
    "clubSlug": "ajman"
   },
@@ -139,6 +177,8 @@
    "id": "ismail-moumene",
    "en": "Ismail Moumene",
    "ar": "اسماعيل مؤمن",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Ajman",
    "clubSlug": "ajman"
   },
@@ -146,6 +186,8 @@
    "id": "lithierry-silva-neves",
    "en": "Lithierry Silva",
    "ar": "ليذييري سيلفا",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Ajman",
    "clubSlug": "ajman"
   },
@@ -153,6 +195,8 @@
    "id": "lourency-do-nascimento-rodrigues",
    "en": "Lourency Do",
    "ar": "لورينسي ناسسيمنتو",
+   "nat": "BR",
+   "status": "Foreign",
    "club": "Ajman",
    "clubSlug": "ajman"
   },
@@ -160,6 +204,8 @@
    "id": "sekou-baba-gassama",
    "en": "Sekou Baba",
    "ar": "سيكو جاساما",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Ajman",
    "clubSlug": "ajman"
   },
@@ -167,6 +213,8 @@
    "id": "victor-hugo-ramos-de-souza",
    "en": "Victor Souza",
    "ar": "فيكتور سوزا",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Ajman",
    "clubSlug": "ajman"
   },
@@ -174,6 +222,8 @@
    "id": "yassine-jabri",
    "en": "Yasin Jabri",
    "ar": "ياسين جابري",
+   "nat": "MA",
+   "status": "Residence",
    "club": "Ajman",
    "clubSlug": "ajman"
   },
@@ -181,6 +231,8 @@
    "id": "mohammad-juma-eid-gharib-juma-albalooshi",
    "en": "Mohammad Juma Eid",
    "ar": "محمد جمعة",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Ajman",
    "clubSlug": "ajman"
   },
@@ -188,6 +240,8 @@
    "id": "omar-mohamed-safwat-mohamed-moustafa",
    "en": "Omar Safwat",
    "ar": "عمر صفوت",
+   "nat": "EG",
+   "status": "Residence",
    "club": "Ajman",
    "clubSlug": "ajman"
   },
@@ -195,6 +249,8 @@
    "id": "rayan-ouadi",
    "en": "Rayan Ouadi",
    "ar": "ريان وديع",
+   "nat": "MA",
+   "status": "Residence",
    "club": "Ajman",
    "clubSlug": "ajman"
   },
@@ -202,6 +258,8 @@
    "id": "saad-elhadani",
    "en": "Saad El Hadani",
    "ar": "سعد الهداني",
+   "nat": "MA",
+   "status": "Residence",
    "club": "Ajman",
    "clubSlug": "ajman"
   },
@@ -209,6 +267,8 @@
    "id": "victor-henrique-cardoso-santos",
    "en": "Victor Henrique",
    "ar": "فيكتور هنريقو",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Ajman",
    "clubSlug": "ajman"
   },
@@ -216,6 +276,8 @@
    "id": "oualid-azaro",
    "en": "Waleed Azaro",
    "ar": "وليد اعزرو",
+   "nat": "MA",
+   "status": "Foreign",
    "club": "Ajman",
    "clubSlug": "ajman"
   },
@@ -223,6 +285,8 @@
    "id": "abdallah-hamisi-hassani",
    "en": "Abdullah Hamisi",
    "ar": "عبدالله حميسي",
+   "nat": "TZ",
+   "status": "Residence",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -230,6 +294,8 @@
    "id": "hassan-sani-muhammed",
    "en": "Hassan Sani Mohamed",
    "ar": "حسن ساني",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -237,6 +303,8 @@
    "id": "julliard-benoit-seize-abeng-mefoe",
    "en": "Julliard Benoit",
    "ar": "جويلارد بينويت",
+   "nat": "CM",
+   "status": "Residence",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -244,6 +312,8 @@
    "id": "khalid-eisa-mohamed-bilal",
    "en": "Khalid Eisa",
    "ar": "خالد عيسى",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -251,6 +321,8 @@
    "id": "mohammed-saeed-busanda-ahmed-alfalahi",
    "en": "Mohamed Bu Sanda",
    "ar": "محمد بوسندة",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -258,6 +330,8 @@
    "id": "saif-khaled-mohammed-ibrahim-almazam",
    "en": "Saif Almaazmi",
    "ar": "سيف المازمي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -265,6 +339,8 @@
    "id": "vedad-alibasic",
    "en": "Vedad Alibasic",
    "ar": "فيداد الباسيك",
+   "nat": "",
+   "status": "Residence",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -272,6 +348,8 @@
    "id": "amadou-saidou-niang",
    "en": "Amadu Niang",
    "ar": "امادو نيانج",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -279,6 +357,8 @@
    "id": "axell-amaral-gama",
    "en": "Axell Amaral",
    "ar": "اكسل امارال",
+   "nat": "UY",
+   "status": "Residence",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -286,6 +366,8 @@
    "id": "dorde-skoko",
    "en": "Dorde Skoko",
    "ar": "دوردي سكوكو",
+   "nat": "RS",
+   "status": "Residence",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -293,6 +375,8 @@
    "id": "erik-jorgens-de-menezes",
    "en": "Erik Jorgens",
    "ar": "إريك جورجينس",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -300,6 +384,8 @@
    "id": "gnampa-ange-loco",
    "en": "Gnampa Loco",
    "ar": "جنامبا لوكو",
+   "nat": "CI",
+   "status": "Residence",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -307,6 +393,8 @@
    "id": "ismaila-okpoti-ahmed",
    "en": "Ismaila Okpoti",
    "ar": "اسماعيل اوكبوتى",
+   "nat": "GH",
+   "status": "Residence",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -314,6 +402,8 @@
    "id": "kaue-ricardo-da-silva",
    "en": "Kaue Ricardo",
    "ar": "كاوي ريكاردو",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -321,6 +411,8 @@
    "id": "khaled-ali-nasser-saeed-alhassani",
    "en": "Khalid Ali Al Hassani",
    "ar": "خالد الحساني",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -328,6 +420,8 @@
    "id": "mansoor-ali-abdallah-juma-albalushi-alblooshi",
    "en": "Mansour Ali",
    "ar": "منصور البلوشي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -335,6 +429,8 @@
    "id": "marcel-ratnik",
    "en": "Marcel Ratnik",
    "ar": "مارسيل راتنك",
+   "nat": "SI",
+   "status": "Residence",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -342,6 +438,8 @@
    "id": "marcelo-ferreira-da-graca",
    "en": "Marcelo Ferera",
    "ar": "مارسيلو فيريرا",
+   "nat": "CV",
+   "status": "Residence",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -349,6 +447,8 @@
    "id": "marcos-andre-paulino-maia",
    "en": "Marcos André",
    "ar": "ماركوس اندري",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -356,6 +456,8 @@
    "id": "ndakh-deme-gueye",
    "en": "Ndakh Gueye",
    "ar": "نداخ ديمى",
+   "nat": "SN",
+   "status": "Residence",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -363,6 +465,8 @@
    "id": "rafael-vela-rodrigues",
    "en": "Rafael Vila",
    "ar": "رافايل فيلا",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -370,6 +474,8 @@
    "id": "ramy-hisham-abdelaziz-mostafa-rabia",
    "en": "Rami Rabieea",
    "ar": "رامي ربيعه",
+   "nat": "EG",
+   "status": "Foreign",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -377,6 +483,8 @@
    "id": "satine-kabi-de-oliveira",
    "en": "Satine Olivera",
    "ar": "ساتين كابي",
+   "nat": "GW",
+   "status": "Residence",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -384,6 +492,8 @@
    "id": "yahya-benkhaleq",
    "en": "Yahya Bin Khaliq",
    "ar": "يحيى بنخالق",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -391,6 +501,8 @@
    "id": "abdoul-karim-traore",
    "en": "Abdulkarim Trawri",
    "ar": "عبدالكريم تراوري",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -398,6 +510,8 @@
    "id": "abdulla-rashed-abdulla-ali-mohamed",
    "en": "Abdulla Rashid",
    "ar": "عبدالله راشد",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -405,6 +519,8 @@
    "id": "adis-jasic",
    "en": "Adis Jasic",
    "ar": "اديس جاسيتش",
+   "nat": "AT",
+   "status": "Residence",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -412,6 +528,8 @@
    "id": "alejandro-sebastian-romero-gamarra",
    "en": "Alejandro Romero",
    "ar": "اليخاندرو روميرو",
+   "nat": "AR",
+   "status": "Foreign",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -419,6 +537,8 @@
    "id": "baba-ali-ouattara",
    "en": "Baba Ali",
    "ar": "بابا علي",
+   "nat": "CI",
+   "status": "Residence",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -426,6 +546,8 @@
    "id": "derrick-bob-kirungi",
    "en": "Derrick Bob",
    "ar": "ديريك بوب",
+   "nat": "UG",
+   "status": "Residence",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -433,6 +555,8 @@
    "id": "edward-agyapong",
    "en": "Edward Agyapong",
    "ar": "ادوارد اجيابونج",
+   "nat": "GH",
+   "status": "Residence",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -440,6 +564,8 @@
    "id": "gustavo-mateus-silveira-ulguim",
    "en": "Gustavo Mateus",
    "ar": "جوستافو ماتيوس",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -447,6 +573,8 @@
    "id": "hamid-mohammed",
    "en": "Hamid Mohamed",
    "ar": "حميد محمد",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -454,6 +582,8 @@
    "id": "hazim-mohammad-abdallah-abbaas",
    "en": "Hazim Abbas",
    "ar": "حازم عباس",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -461,6 +591,8 @@
    "id": "ibrahima-junior-ndiaye",
    "en": "Ibrahim Junior",
    "ar": "ابراهيم جونيور",
+   "nat": "SN",
+   "status": "Residence",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -468,6 +600,8 @@
    "id": "jonatas-da-anunciacao-santos",
    "en": "Jonatas Santos",
    "ar": "جوناتاس سانتوس",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -475,6 +609,8 @@
    "id": "joshua-udoh",
    "en": "Joshua Udoh",
    "ar": "جوشوا اودوه",
+   "nat": "NG",
+   "status": "Residence",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -482,6 +618,8 @@
    "id": "marco-antonio-pereira-do-nascimento-da-silva",
    "en": "Marco Pereira",
    "ar": "ماركو بيريرا",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -489,6 +627,8 @@
    "id": "marcos-ferreira-da-graca",
    "en": "Marcos Ferera",
    "ar": "ماركوس فيريرا",
+   "nat": "CV",
+   "status": "Residence",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -496,6 +636,8 @@
    "id": "matias-damian-palacios",
    "en": "Matias Palacios",
    "ar": "ماتياس بلاسيوس",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -503,6 +645,8 @@
    "id": "mohammed-abbas-ahmed-abdulla-hasan-al-baloushi",
    "en": "Mohamed Abbas",
    "ar": "محمد عباس",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -510,6 +654,8 @@
    "id": "mohammed-abdulla-mohammed-ismeel-alzaabi",
    "en": "Mohamed Alzaabi",
    "ar": "محمد الزعابي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -517,6 +663,8 @@
    "id": "soufiane-rahimi",
    "en": "Soufian Rahimi",
    "ar": "ٍسفيان راحمي",
+   "nat": "MA",
+   "status": "Foreign",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -524,6 +672,8 @@
    "id": "teun-gijselhart",
    "en": "Teun Gijselhart",
    "ar": "تيون جيجسلهارت",
+   "nat": "NL",
+   "status": "Residence",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -531,6 +681,8 @@
    "id": "valentin-lando-lazaro",
    "en": "Valintin Lazro",
    "ar": "فالنتين لازارو",
+   "nat": "AT",
+   "status": "Foreign",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -538,6 +690,8 @@
    "id": "warren-houessou",
    "en": "Warren Huaisawi",
    "ar": "وارين هويسوى",
+   "nat": "BJ",
+   "status": "Residence",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -545,6 +699,8 @@
    "id": "yaya-kader-tape",
    "en": "Yaya Kadir",
    "ar": "يحيى قادر",
+   "nat": "CI",
+   "status": "Residence",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -552,6 +708,8 @@
    "id": "baba-bello-ilou",
    "en": "Baba Bello Ilou",
    "ar": "بابا بيلو ايلو",
+   "nat": "CM",
+   "status": "Residence",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -559,6 +717,8 @@
    "id": "calido-djassi-le",
    "en": "Calido Djassi",
    "ar": "كاليدو جساسى",
+   "nat": "GW",
+   "status": "Residence",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -566,6 +726,8 @@
    "id": "eid-mohamed-rubaye-saeed-alhammadi",
    "en": "Eid Mohamed Alhammadi",
    "ar": "عيد الحمادي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -573,6 +735,8 @@
    "id": "el-houssine-rahimi",
    "en": "El Houssien Rahmi",
    "ar": "الحسين راحمي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -580,6 +744,8 @@
    "id": "georgios-giakomakis",
    "en": "Georgios Giakomakis",
    "ar": "جورجيوس جياكوماكيس",
+   "nat": "GR",
+   "status": "Foreign",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -587,6 +753,8 @@
    "id": "halirou-ousmanou-abdoulhamid",
    "en": "Haliro Ousmanou",
    "ar": "هاليرو عسمانو",
+   "nat": "CM",
+   "status": "Residence",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -594,6 +762,8 @@
    "id": "mame-boubou-niang",
    "en": "Mame Niang",
    "ar": "مامي نيناج",
+   "nat": "SN",
+   "status": "Residence",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -601,6 +771,8 @@
    "id": "muntadher-muhanad-hassan-al-jenahi",
    "en": "Muntadher Muhanad",
    "ar": "منتظر مهند",
+   "nat": "SE",
+   "status": "Residence",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -608,6 +780,8 @@
    "id": "nathanilel-awaitey",
    "en": "Nathanelel Awaitey",
    "ar": "ناثانيل عويطى",
+   "nat": "GH",
+   "status": "Residence",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -615,6 +789,8 @@
    "id": "saif-khaled-alshalabi",
    "en": "Saif Shalaby",
    "ar": "سيف خالد",
+   "nat": "SY",
+   "status": "UAE Born",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -622,6 +798,8 @@
    "id": "sharif-abdul-kadir",
    "en": "Sharif Abdul Kadir",
    "ar": "شريف عبدالقادر",
+   "nat": "GH",
+   "status": "Residence",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -629,6 +807,8 @@
    "id": "yussif-suleiman",
    "en": "Yussif Suleiman",
    "ar": "يوسف سليمان",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Ain",
    "clubSlug": "al-ain"
   },
@@ -636,6 +816,8 @@
    "id": "amjad-nezar-alsayed",
    "en": "Amjad Alsayed",
    "ar": "امجد السيد",
+   "nat": "SY",
+   "status": "UAE Born",
    "club": "Al Dhafra",
    "clubSlug": "al-dhafra"
   },
@@ -643,6 +825,8 @@
    "id": "eisa-ahmed-eisa-ali-alhoti",
    "en": "Eisa Houti",
    "ar": "عيسى احمد الهوتي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Dhafra",
    "clubSlug": "al-dhafra"
   },
@@ -650,6 +834,8 @@
    "id": "mazin-saleh-zayid",
    "en": "Mazin Zayid",
    "ar": "مازن زايد",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Dhafra",
    "clubSlug": "al-dhafra"
   },
@@ -657,6 +843,8 @@
    "id": "sultan-omar-sultan-faraj-alzaabi",
    "en": "Sultan Omar AlZaabi",
    "ar": "سلطان عمر الزعابي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Dhafra",
    "clubSlug": "al-dhafra"
   },
@@ -664,6 +852,8 @@
    "id": "abdulla-faisal-nasser-nasser-al-karbi",
    "en": "Abdulla Alkarbi",
    "ar": "عبدالله فيصل الكربي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Dhafra",
    "clubSlug": "al-dhafra"
   },
@@ -671,6 +861,8 @@
    "id": "dramane-koumare",
    "en": "Daraman Komari",
    "ar": "درامان كوماري",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Dhafra",
    "clubSlug": "al-dhafra"
   },
@@ -678,6 +870,8 @@
    "id": "ezeckiel-noumonvi",
    "en": "Ezeckiel Noumonvi",
    "ar": "ايزيكيل نومونفي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Dhafra",
    "clubSlug": "al-dhafra"
   },
@@ -685,6 +879,8 @@
    "id": "jose-welinton-campos-menezes",
    "en": "Jose Welinton Menezes",
    "ar": "جوس ويلينتون مينيزيس",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Al Dhafra",
    "clubSlug": "al-dhafra"
   },
@@ -692,6 +888,8 @@
    "id": "leonard-offoe-amesimeku",
    "en": "Leonard Offoe Amesimeku",
    "ar": "ليونارد اميسيميكو",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Dhafra",
    "clubSlug": "al-dhafra"
   },
@@ -699,6 +897,8 @@
    "id": "samir-caetano-de-souza-santos",
    "en": "Samir Caetano Santos",
    "ar": "سمير كايتانو سانتوس",
+   "nat": "BR",
+   "status": "Foreign",
    "club": "Al Dhafra",
    "clubSlug": "al-dhafra"
   },
@@ -706,6 +906,8 @@
    "id": "vinicius-lima-serafim",
    "en": "Vinicius Serafim",
    "ar": "فينيكيوس سيرافيم",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Al Dhafra",
    "clubSlug": "al-dhafra"
   },
@@ -713,6 +915,8 @@
    "id": "yousif-ahmed-saeed-ebrahim-hamaadi-almarzooqi",
    "en": "Yousif Ahmed",
    "ar": "يوسف احمد المرزوقي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Dhafra",
    "clubSlug": "al-dhafra"
   },
@@ -720,6 +924,8 @@
    "id": "dominique-mendy",
    "en": "Dominique Mendy",
    "ar": "دومينيك مندي",
+   "nat": "SN",
+   "status": "Foreign",
    "club": "Al Dhafra",
    "clubSlug": "al-dhafra"
   },
@@ -727,6 +933,8 @@
    "id": "khalid-abdulraheem-mohamed-salem-bawazir",
    "en": "Khalid Abdulraheem Bawazir",
    "ar": "خالد عبدالرحيم باوزير",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Dhafra",
    "clubSlug": "al-dhafra"
   },
@@ -734,6 +942,8 @@
    "id": "mansor-ibrahim-abdulla-shamsan-al-harbi",
    "en": "Mansor Alharbi",
    "ar": "منصور ابراهيم الحربي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Dhafra",
    "clubSlug": "al-dhafra"
   },
@@ -741,6 +951,8 @@
    "id": "rayan-yasiam-mohammed-oboudan-al-jaberi",
    "en": "Rayan Yaslam",
    "ar": "ريان يسلم الجابري",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Dhafra",
    "clubSlug": "al-dhafra"
   },
@@ -748,6 +960,8 @@
    "id": "rostand-delord-menpweh-djooh",
    "en": "Rostand Djooh",
    "ar": "روستاند دجوه",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Dhafra",
    "clubSlug": "al-dhafra"
   },
@@ -755,6 +969,8 @@
    "id": "zackariah-mohammed",
    "en": "Zackariah Mohammed",
    "ar": "زكريا محمد",
+   "nat": "GH",
+   "status": "Residence",
    "club": "Al Dhafra",
    "clubSlug": "al-dhafra"
   },
@@ -762,6 +978,8 @@
    "id": "abdullah-mohamad-batal",
    "en": "Abdullah Batal",
    "ar": "عبدالله بطل",
+   "nat": "SY",
+   "status": "Residence",
    "club": "Al Dhafra",
    "clubSlug": "al-dhafra"
   },
@@ -769,6 +987,8 @@
    "id": "arielson-sampaio-galvao",
    "en": "Arielson Sampaio Galvao",
    "ar": "اريلسون سامبايو جالفاو",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Al Dhafra",
    "clubSlug": "al-dhafra"
   },
@@ -776,6 +996,8 @@
    "id": "edem-ben-fejria",
    "en": "Edem Ben Fejria",
    "ar": "ادم بنفجرية",
+   "nat": "TN",
+   "status": "Residence",
    "club": "Al Dhafra",
    "clubSlug": "al-dhafra"
   },
@@ -783,6 +1005,8 @@
    "id": "karim-el-berkaoui",
    "en": "Karim El Berkaoui",
    "ar": "كريم البركاوي",
+   "nat": "MA",
+   "status": "Foreign",
    "club": "Al Dhafra",
    "clubSlug": "al-dhafra"
   },
@@ -790,6 +1014,8 @@
    "id": "marcelo-jose-de-lima-filho",
    "en": "Marcelo Filho",
    "ar": "مارسيلو خوسيه فيلهو",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Al Dhafra",
    "clubSlug": "al-dhafra"
   },
@@ -797,6 +1023,8 @@
    "id": "mohamad-ibrahim-mohamad-alhamadi",
    "en": "Mohamad Ibrahim Alhamadi",
    "ar": "محمد ابراهيم الحمادي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Dhafra",
    "clubSlug": "al-dhafra"
   },
@@ -804,6 +1032,8 @@
    "id": "mohammed-elkhaloui",
    "en": "Mohammed Elkhaloui",
    "ar": "محمد الخلوي",
+   "nat": "MA",
+   "status": "Foreign",
    "club": "Al Dhafra",
    "clubSlug": "al-dhafra"
   },
@@ -811,6 +1041,8 @@
    "id": "muhamed-suwareh",
    "en": "Muhamed Suwareh",
    "ar": "محمد سواريه",
+   "nat": "GM",
+   "status": "Residence",
    "club": "Al Dhafra",
    "clubSlug": "al-dhafra"
   },
@@ -818,6 +1050,8 @@
    "id": "rodrigo-garcia-de-lima-baz-de-medeiros",
    "en": "Rodrigo Garcia",
    "ar": "رودريجو جارسيا",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Al Dhafra",
    "clubSlug": "al-dhafra"
   },
@@ -825,6 +1059,8 @@
    "id": "sory-kaba",
    "en": "Sory Kaba",
    "ar": "سوري كابا",
+   "nat": "GN",
+   "status": "Foreign",
    "club": "Al Dhafra",
    "clubSlug": "al-dhafra"
   },
@@ -832,6 +1068,8 @@
    "id": "abdullla-mohamed-ahmed-abdulla-alhammadi",
    "en": "Abulla Alhammadi",
    "ar": "عبد الله الحمادي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -839,6 +1077,8 @@
    "id": "ali-khaseif-humaid-khaseif-alhosani",
    "en": "Ali Khaseif",
    "ar": "على خصيف",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -846,6 +1086,8 @@
    "id": "ersin-destanoglu",
    "en": "Ersin Eestanoglu",
    "ar": "ايرسين ديستانو قلو",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -853,6 +1095,8 @@
    "id": "hamad-husain-tayea-omar-almenhali",
    "en": "Hamad Almenhali",
    "ar": "حمد المنهالي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -860,6 +1104,8 @@
    "id": "mouhammed-thiam",
    "en": "Mouhammed Thiam",
    "ar": "محمد ثيم",
+   "nat": "SN",
+   "status": "Residence",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -867,6 +1113,8 @@
    "id": "saeed-abdulla-saeed-salem-alkalbani",
    "en": "Saeed Al Kalbani",
    "ar": "سعيد الكلباني",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -874,6 +1122,8 @@
    "id": "sultan-muhanad-abdulaziz-saleh-salah",
    "en": "Sultan Salah",
    "ar": "سلطان مهند",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -881,6 +1131,8 @@
    "id": "zayed-abdulla-husain-mohamed-naser-fadaq",
    "en": "Zayed Fadaaq",
    "ar": "زايد عبد الله",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -888,6 +1140,8 @@
    "id": "ali-abdulla-ali-mohamed-alyammahi",
    "en": "Ali Abdulla",
    "ar": "على عبد الله",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -895,6 +1149,8 @@
    "id": "anwar-moutawafiq",
    "en": "Anwar Moutawafiq",
    "ar": "انور موتاوافيق",
+   "nat": "GB",
+   "status": "Residence",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -902,6 +1158,8 @@
    "id": "ghanem-ahmed-saeed-ahmed-alrashedi",
    "en": "Ghanem Ahmed",
    "ar": "غانم احمد",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -909,6 +1167,8 @@
    "id": "hamdan-suhail-hamad-mohamed-aljunaibi",
    "en": "Hamdan Suhail",
    "ar": "حمدان سهيل",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -916,6 +1176,8 @@
    "id": "igor-eduardo-schlemper",
    "en": "Igor Eduardo",
    "ar": "اغور ادواردو",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -923,6 +1185,8 @@
    "id": "jean-faelix-mendy",
    "en": "Jean Mendy",
    "ar": "جان ميندي",
+   "nat": "SN",
+   "status": "Residence",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -930,6 +1194,8 @@
    "id": "kahlifa-mubarak-khalfan-khairi-alhammadi",
    "en": "Khalifa Alhammadi",
    "ar": "خليفة الحمادي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -937,6 +1203,8 @@
    "id": "mhammed-rabii",
    "en": "M Hammed Rabii",
    "ar": "أمحمد ربيع",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -944,6 +1212,8 @@
    "id": "papa-mamadou-gassama",
    "en": "Mamadou Gassama",
    "ar": "مامادو جاساما",
+   "nat": "SN",
+   "status": "Residence",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -951,6 +1221,8 @@
    "id": "marcus-vinicius",
    "en": "Marcus Vinicius",
    "ar": "ماركوس ميلوني",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -958,6 +1230,8 @@
    "id": "mats-johan-edward-baangsbo",
    "en": "Mats Johan",
    "ar": "معتز جوهان",
+   "nat": "SE",
+   "status": "Residence",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -965,6 +1239,8 @@
    "id": "mohamed-omar-zain-mohsen-alattas",
    "en": "Mohamed Al Attas",
    "ar": "محمد العطاس",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -972,6 +1248,8 @@
    "id": "mohammad-yousuf-atiq-khamis-ahmad",
    "en": "Mohammad Yousuf Atiq",
    "ar": "محمد عتيق",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -979,6 +1257,8 @@
    "id": "nermin-mujkic",
    "en": "Nermin Mujkic",
    "ar": "نيرمين موجكيتش",
+   "nat": "HR",
+   "status": "Residence",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -986,6 +1266,8 @@
    "id": "ravil-tagir",
    "en": "Ravil Tagir",
    "ar": "رافل تاجير",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -993,6 +1275,8 @@
    "id": "ruben-filipe-canedo-amaral",
    "en": "Ruben Filipe Canedo",
    "ar": "روبين فيليب",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1000,6 +1284,8 @@
    "id": "saif-mohamed-jumaa-khamis-alotaiba",
    "en": "Saif Mohamed",
    "ar": "سيف العتيبة",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1007,6 +1293,8 @@
    "id": "salih-malkocoglu",
    "en": "Salih Malkocoglu",
    "ar": "صالح مالكوكوجلو",
+   "nat": "TR",
+   "status": "Residence",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1014,6 +1302,8 @@
    "id": "willyan-da-silva-rocha",
    "en": "Willyan Rocha",
    "ar": "ويليان روشا",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1021,6 +1311,8 @@
    "id": "zayed-khamis-masoud-dughum-alsheedi",
    "en": "Zayed Khamis Alsheedi",
    "ar": "زايد خميس",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1028,6 +1320,8 @@
    "id": "abdalla-ramadan-bekheet-soliman-bekheet",
    "en": "Abdalla Ramadan",
    "ar": "عبد الله رمضان",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1035,6 +1329,8 @@
    "id": "abdulaziz-mohameed-saleh-ahmed-almarzooqi",
    "en": "Abdulaziz Mohamed",
    "ar": "عبد العزيز محمد",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1042,6 +1338,8 @@
    "id": "ahmed-mohamed-saleh-ahmed-almarzooqi",
    "en": "Ahmed Almarzooqi",
    "ar": "أحمد المرزقي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1049,6 +1347,8 @@
    "id": "ali-adnan-ali-qurayshi",
    "en": "Ali Adnan",
    "ar": "على عدنان",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1056,6 +1356,8 @@
    "id": "ammar-esam-zihrah",
    "en": "Ammar Essam",
    "ar": "عمار عصام",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1063,6 +1365,8 @@
    "id": "anthony-junior-dennis",
    "en": "Anthony Dennis",
    "ar": "انتوني دينيس",
+   "nat": "NG",
+   "status": "Residence",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1070,6 +1374,8 @@
    "id": "arouna-traore",
    "en": "Arouna Traore",
    "ar": "ارونا تراوري",
+   "nat": "ML",
+   "status": "Residence",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1077,6 +1383,8 @@
    "id": "jay-dee-geusens",
    "en": "Jay Dee",
    "ar": "جاي دي",
+   "nat": "BE",
+   "status": "Residence",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1084,6 +1392,8 @@
    "id": "kristjan-asllani",
    "en": "Kristjan Asllani",
    "ar": "كريستيان اصلاني",
+   "nat": "AL",
+   "status": "Foreign",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1091,6 +1401,8 @@
    "id": "laieth-ahmed-tayem",
    "en": "Laieth Tayem",
    "ar": "ليث احمد",
+   "nat": "PS",
+   "status": "Residence",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1098,6 +1410,8 @@
    "id": "layth-gulzar",
    "en": "Layth Gulzar",
    "ar": "ليث جولزار",
+   "nat": "GB",
+   "status": "Residence",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1105,6 +1419,8 @@
    "id": "malcom-filipe-silva-de-oliveira",
    "en": "Malcom Olivieira",
    "ar": "ماكلوم اوليفيرا",
+   "nat": "BR",
+   "status": "Foreign",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1112,6 +1428,8 @@
    "id": "mamadou-coulibaly",
    "en": "Mamadou Coulibaly",
    "ar": "مامادو كلوبالي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1119,6 +1437,8 @@
    "id": "meshal-hamad-khamis-hadi-alahbabi",
    "en": "Meshal Hamad",
    "ar": "مشعل الاحبابي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1126,6 +1446,8 @@
    "id": "mohamed-diao-diallo",
    "en": "Mohamed Diao",
    "ar": "محمد ديالو",
+   "nat": "GN",
+   "status": "Residence",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1133,6 +1455,8 @@
    "id": "momodou-jatta",
    "en": "Momodou Jatta",
    "ar": "مومودو جاتا",
+   "nat": "GM",
+   "status": "Residence",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1140,6 +1464,8 @@
    "id": "nahyan-mubarak-ali-mohamed-alhelali",
    "en": "Nahyan Moubarak",
    "ar": "نهيان الهلالي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1147,6 +1473,8 @@
    "id": "nikola-vukic",
    "en": "Nikola Vukic",
    "ar": "نيكولا فوكيك",
+   "nat": "RS",
+   "status": "Residence",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1154,6 +1482,8 @@
    "id": "robert-lartey",
    "en": "Robert Lartey",
    "ar": "روبرت لارتي",
+   "nat": "GH",
+   "status": "Residence",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1161,6 +1491,8 @@
    "id": "saleh-issa-abdallah-al-hosani",
    "en": "Saleh Issa Al Hosani",
    "ar": "صالح الحوسنى",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1168,6 +1500,8 @@
    "id": "ali-mohamed-saeed-mohamed-abdulla-almemari",
    "en": "Ali Almemari",
    "ar": "على المعمري",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1175,6 +1509,8 @@
    "id": "anderson-souza-conceicao",
    "en": "Anderson Souza",
    "ar": "اندرسون سواز",
+   "nat": "BR",
+   "status": "Foreign",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1182,6 +1518,8 @@
    "id": "appolinaire-bougma",
    "en": "Appolinaire Bougma",
    "ar": "ابولينايري بويجما",
+   "nat": "BF",
+   "status": "Residence",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1189,6 +1527,8 @@
    "id": "bruno-conceicao-de-oliveira",
    "en": "Bruno De Oliveira",
    "ar": "بونو دي اوليفيرا",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1196,6 +1536,8 @@
    "id": "felicio-mendes-joao",
    "en": "Felicio Mendes",
    "ar": "فليسيو مينديس",
+   "nat": "AO",
+   "status": "Foreign",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1203,6 +1545,8 @@
    "id": "hamza-yassein-kamel-gouda-elseddeik",
    "en": "Hamza Yassein Kamel",
    "ar": "حمزة ياسين",
+   "nat": "EG",
+   "status": "Residence",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1210,6 +1554,8 @@
    "id": "juan-cruz-de-los-santos-da-luz",
    "en": "Juan Cruz",
    "ar": "خوان كروز",
+   "nat": "UY",
+   "status": "Residence",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1217,6 +1563,8 @@
    "id": "koffi-danpel-koblan",
    "en": "Koffi Koblan",
    "ar": "كوفي دانبيل",
+   "nat": "CI",
+   "status": "Residence",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1224,6 +1572,8 @@
    "id": "mamadou-ndiaye",
    "en": "Mamadou Ndiaye",
    "ar": "مامادو ندياي",
+   "nat": "SN",
+   "status": "Residence",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1231,6 +1581,8 @@
    "id": "mohamed-faisal-mohamed-khamis-aljneibi",
    "en": "Mohamed Faisal",
    "ar": "محمد فيصل",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1238,6 +1590,8 @@
    "id": "rashed-ahmed-rashed-ali-alshehhi",
    "en": "Rashed Ahmed",
    "ar": "راشد الشحي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1245,6 +1599,8 @@
    "id": "sabri-jemni",
    "en": "Sabri Jemni",
    "ar": "صبري جمني",
+   "nat": "FR",
+   "status": "Residence",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1252,6 +1608,8 @@
    "id": "saeed-omar-abbod-bamasdoos",
    "en": "Saeed Omar",
    "ar": "سعيد بامسدوس",
+   "nat": "YE",
+   "status": "UAE Born",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1259,6 +1617,8 @@
    "id": "suhail-salem-khamis-abdulrahman-albreiki",
    "en": "Suhail Salem",
    "ar": "سهيل سالم",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1266,6 +1626,8 @@
    "id": "vinicius-silveira-de-mello",
    "en": "Vinicius Mello",
    "ar": "فينيسيوس ميلو",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1273,6 +1635,8 @@
    "id": "waleed-mallalla-fairouz-faraj-alhammadi",
    "en": "Waleed Al Hammadi",
    "ar": "وليد الحمادي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1280,6 +1644,8 @@
    "id": "yasser-zahli",
    "en": "Yasser Zahli",
    "ar": "ياسر زهلي",
+   "nat": "MA",
+   "status": "Residence",
    "club": "Al Jazira",
    "clubSlug": "al-jazira"
   },
@@ -1287,6 +1653,8 @@
    "id": "adli-hatim-othman-husain-elkhidir-mohamed",
    "en": "Adli Mohamed",
    "ar": "عدلي محمد",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1294,6 +1662,8 @@
    "id": "ahmed-mohammad-shambih-bilal-albalooshi",
    "en": "Ahmed Mohammad Shambih",
    "ar": "أحمد البلوشي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1301,6 +1671,8 @@
    "id": "jawad-jalal-sabah-mussa",
    "en": "Jawad Mussa",
    "ar": "جواد موسى",
+   "nat": "KM",
+   "status": "UAE Born",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1308,6 +1680,8 @@
    "id": "machakos-marko-liah-chany",
    "en": "Machakos Marko Chany",
    "ar": "ماتشاكوس ماركو شاني",
+   "nat": "ZA",
+   "status": "Residence",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1315,6 +1689,8 @@
    "id": "saeed-salem-naser-humaid-bakheit-almaqdami",
    "en": "Saeed Salem",
    "ar": "سعيد مقدمي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1322,6 +1698,8 @@
    "id": "stefan-pjanovic",
    "en": "Stefan Pjanovic",
    "ar": "ستيفان بجانوفيك",
+   "nat": "RS",
+   "status": "Residence",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1329,6 +1707,8 @@
    "id": "abdoulaye-sanago",
    "en": "Abdoulaye Sanago",
    "ar": "عبد الله سانوجو",
+   "nat": "ML",
+   "status": "Residence",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1336,6 +1716,8 @@
    "id": "abdulla-idrees-saqar-mubarak-al-hammadi",
    "en": "Abdulla Idrees",
    "ar": "عبدالله الحمادي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1343,6 +1725,8 @@
    "id": "aydan-haani-nadeer-cholan-kunjaru-nadeer",
    "en": "Aydan Nadeer",
    "ar": "عيدان ندير",
+   "nat": "IN",
+   "status": "UAE Born",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1350,6 +1734,8 @@
    "id": "cheikh-seck",
    "en": "Cheikh Seck",
    "ar": "شيخخ سيك",
+   "nat": "SN",
+   "status": "Residence",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1357,6 +1743,8 @@
    "id": "david-petrovic",
    "en": "David Petrovic",
    "ar": "دافيد بتروفيك",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1364,6 +1752,8 @@
    "id": "felipe-de-souza-motta-marins",
    "en": "Felipe Motta",
    "ar": "فيليب مارينس",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1371,6 +1761,8 @@
    "id": "jamal-khalifa-sabaih-belal-al-saadi",
    "en": "Gamal Khalifa",
    "ar": "جمال السعدي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1378,6 +1770,8 @@
    "id": "glauber-siqueira-dos-santos-lima",
    "en": "Glauber siqueira Lima",
    "ar": "جلاوبر ليما",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1385,6 +1779,8 @@
    "id": "gustavo-alex-mueller",
    "en": "Gustavo Alex",
    "ar": "جوستافو اليكس مويلير",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1392,6 +1788,8 @@
    "id": "joao-moreira-sanmartin-souza",
    "en": "Joao Moreira Sanmartin",
    "ar": "جواو موريرا سانمارتين",
+   "nat": "PT",
+   "status": "Residence",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1399,6 +1797,8 @@
    "id": "kaua-oliveira-branco",
    "en": "Kaua Oliveira Branco",
    "ar": "كاوا أوليفيرا برانكو",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1406,6 +1806,8 @@
    "id": "mubarak-ahmed-mubarak-saeed-salem-bani-zamah",
    "en": "Mubarak Bani Zamah",
    "ar": "مبارك بنى زامه",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1413,6 +1815,8 @@
    "id": "rashid-ahmed-mohamed-ahmed-abdulla-abdulrahman",
    "en": "Rashid Abdulrahman",
    "ar": "راشد عبدالرحمن",
+   "nat": "AE",
+   "status": "Passport Holders",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1420,6 +1824,8 @@
    "id": "salem-sultan-salem-saeed-alsharji",
    "en": "Salem Sultan",
    "ar": "سالم الشرجي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1427,6 +1833,8 @@
    "id": "suhail-alnoubi-malalla-almas-alsuwaidi",
    "en": "Suhail Alnoubi Alsuwaidi",
    "ar": "سهيل السويدي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1434,6 +1842,8 @@
    "id": "suhail-khalid-obaid-khadim-mohammad",
    "en": "Suhail Mohammad",
    "ar": "سهيل محمد",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1441,6 +1851,8 @@
    "id": "suood-ali-abdulla-ali-shahabi-alblooshi",
    "en": "Suood Ali",
    "ar": "سعود البلوشي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1448,6 +1860,8 @@
    "id": "yousef-mohd-mustafa-almaqableh",
    "en": "Yousef Mohd",
    "ar": "يوسف المقابله",
+   "nat": "JO",
+   "status": "UAE Born",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1455,6 +1869,8 @@
    "id": "zayed-sultan-ahmed-jassim-ibrahim-alzaabi",
    "en": "zayed Sultan",
    "ar": "زايد الزعابى",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1462,6 +1878,8 @@
    "id": "abdulla-khaled-ahmed-mohamed-alghailani-aljunaibi",
    "en": "Abdulla Khaled",
    "ar": "عبد الله الجنيبي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1469,6 +1887,8 @@
    "id": "ahmed-raed-ali-alshammari",
    "en": "Ahmed Raed Alshammari",
    "ar": "أحمد الشمري",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1476,6 +1896,8 @@
    "id": "ajdin-hrustic",
    "en": "Ajdin Hrustic",
    "ar": "أجدين هروستيتش",
+   "nat": "AU",
+   "status": "Foreign",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1483,6 +1905,8 @@
    "id": "ali-abdulaziz-abbas-abdulla",
    "en": "Ali Abdulaziz Abbas",
    "ar": "علي البلوشي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1490,6 +1914,8 @@
    "id": "hussain-mahdi-mohammed-mahdi-sadeq",
    "en": "Hussain Mahdi Mohammed",
    "ar": "حسين صادق",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1497,6 +1923,8 @@
    "id": "issam-faiz",
    "en": "Isam Faiz",
    "ar": "عصام فائز",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1504,6 +1932,8 @@
    "id": "kaou-bassoum",
    "en": "Kaou Bassoum",
    "ar": "كاو باسوم",
+   "nat": "ML",
+   "status": "Residence",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1511,6 +1941,8 @@
    "id": "khamis-naser-khamis-mubarak-mukhaini-al-mazouqi",
    "en": "Khamis Naser",
    "ar": "خميس المرزوقي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1518,6 +1950,8 @@
    "id": "luka-milivojevic",
    "en": "Luka Milivojevic",
    "ar": "لوكا ميليفويفيتش",
+   "nat": "RS",
+   "status": "Foreign",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1525,6 +1959,8 @@
    "id": "mamadou-aliou-diallo",
    "en": "Mamadou Aliou Diallo",
    "ar": "مامادو عليو ديالو",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1532,6 +1968,8 @@
    "id": "marius-mihai-marin",
    "en": "Marius Mihai Marin",
    "ar": "ماريوس ميهاي مارين",
+   "nat": "RO",
+   "status": "Foreign",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1539,6 +1977,8 @@
    "id": "mehdi-abdolhamid-ghayedi",
    "en": "Mehdi Ghayedi",
    "ar": "مهدي قايدي",
+   "nat": "IR",
+   "status": "Foreign",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1546,6 +1986,8 @@
    "id": "mohamad-subhi-kassem",
    "en": "Mohamad Subhi Kassem",
    "ar": "محمد قاسم",
+   "nat": "PS",
+   "status": "Residence",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1553,6 +1995,8 @@
    "id": "mohammad-abdulbasit-mohd-a-al-abdulla",
    "en": "Mohammad Abdulbasit",
    "ar": "محمد العبد الله",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1560,6 +2004,8 @@
    "id": "moussa-ndiaye",
    "en": "Moussa Ndiaye",
    "ar": "موسى ندياى",
+   "nat": "SN",
+   "status": "Residence",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1567,6 +2013,8 @@
    "id": "pape-cheikh-ndao",
    "en": "Pape Ndao",
    "ar": "بابي نداو",
+   "nat": "SN",
+   "status": "Residence",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1574,6 +2022,8 @@
    "id": "shehab-hossam-sayed-abdallah",
    "en": "Shehab Abdallah",
    "ar": "شهاب عبدالله",
+   "nat": "EG",
+   "status": "Residence",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1581,6 +2031,8 @@
    "id": "zaid-osama-taha-osman",
    "en": "Zaid Osama Taha",
    "ar": "زيد عثمان",
+   "nat": "SD",
+   "status": "UAE Born",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1588,6 +2040,8 @@
    "id": "abdoulaye-toure",
    "en": "Abdoulaye Toure",
    "ar": "عبد الله تورى",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1595,6 +2049,8 @@
    "id": "chris-vianney-ryan-bile-bedia",
    "en": "Chris Bedia",
    "ar": "كريس بيديا",
+   "nat": "FR",
+   "status": "Foreign",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1602,6 +2058,8 @@
    "id": "elias-ferraj",
    "en": "Elias Ferraj",
    "ar": "الياس فراج",
+   "nat": "MA",
+   "status": "Residence",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1609,6 +2067,8 @@
    "id": "kevin-andres-agudelo-ardila",
    "en": "Kevin Andres Agudelo",
    "ar": "كيفين أرديلا",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1616,6 +2076,8 @@
    "id": "lucas-louback-gomes",
    "en": "Lucas Louback Gomes",
    "ar": "لوكاس لوباك جوميس",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1623,6 +2085,8 @@
    "id": "nassim-said-chadli",
    "en": "Nassim Chadli",
    "ar": "نسيم شادلي",
+   "nat": "FR",
+   "status": "Residence",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1630,6 +2094,8 @@
    "id": "obaid-salem-rubaya-khamis-busamah",
    "en": "Obaid Salem Rubaya",
    "ar": "عبيد بوسماح",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1637,6 +2103,8 @@
    "id": "ramon-nazareno-mierez",
    "en": "Ramon Mierez",
    "ar": "رامون ميريز",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1644,6 +2112,8 @@
    "id": "wesley-bruno-lima-delgado",
    "en": "Wesley Bruno Delgado",
    "ar": "ويسلى برونو ديلجادو",
+   "nat": "CV",
+   "status": "Residence",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
@@ -1651,6 +2121,8 @@
    "id": "abdullrahman-abdulla-khamis-mubarak-al-ameri",
    "en": "Abdulrahman Alameri",
    "ar": "عبدالرحمن العامري",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1658,6 +2130,8 @@
    "id": "facundo-ezequiel-insfran-lirussi",
    "en": "Facoundo Lirussi",
    "ar": "فاكوندو ليروسي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1665,6 +2139,8 @@
    "id": "hazaa-hazaa-ammar-abdulhai-katem",
    "en": "Hazaa Ammar",
    "ar": "هزاع عمار",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1672,6 +2148,8 @@
    "id": "mayed-mohamed-ali-saeed-alyammahi",
    "en": "Mayed Alyammahi",
    "ar": "مايد اليماحي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1679,6 +2157,8 @@
    "id": "momin-musabah-hashil-al-souli",
    "en": "Momin Musabah",
    "ar": "مؤمن بن مصبح",
+   "nat": "OM",
+   "status": "Residence",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1686,6 +2166,8 @@
    "id": "prince-hally-gueye",
    "en": "Prince Hally",
    "ar": "برنس هالي",
+   "nat": "SN",
+   "status": "Residence",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1693,6 +2175,8 @@
    "id": "zayed-ahmed-husain-ahmed-alhammadi",
    "en": "Zayed Ahmed",
    "ar": "زايد الحمادى",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1700,6 +2184,8 @@
    "id": "ala-eddine-zhir",
    "en": "Ala Zhir",
    "ar": "علاء الدين زهير",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1707,6 +2193,8 @@
    "id": "amen-allah-el-mejhed",
    "en": "Amen Allah",
    "ar": "أمان الله",
+   "nat": "TN",
+   "status": "Residence",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1714,6 +2202,8 @@
    "id": "favour-inyeka-ogbu",
    "en": "Favour Ogbu",
    "ar": "فافور أجبو",
+   "nat": "NG",
+   "status": "Residence",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1721,6 +2211,8 @@
    "id": "goncalo-moura-de-oliveira",
    "en": "Goncalo De Oliveira",
    "ar": "جونكالو مورا",
+   "nat": "PT",
+   "status": "Residence",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1728,6 +2220,8 @@
    "id": "hazza-shehab-abdelrahman-abdulla-alhammadi",
    "en": "Haza Shehab",
    "ar": "هزاع شهاب",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1735,6 +2229,8 @@
    "id": "khaled-naser-ahmed-omar-mubarak-al-jaberi",
    "en": "Khaled Naser",
    "ar": "خالد الجابري",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1742,6 +2238,8 @@
    "id": "lautaro-angel-ezequiel-montenegro",
    "en": "Lautaro Montenegro",
    "ar": "لاوتارو مونتينيجرو",
+   "nat": "AR",
+   "status": "Residence",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1749,6 +2247,8 @@
    "id": "lucas-pimenta-peres-lopes",
    "en": "Lucas Pimenta",
    "ar": "لوكس بيمينتا",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1756,6 +2256,8 @@
    "id": "mansour-saleh-barghash-jaralla-al-menhali",
    "en": "Mansour Saleh",
    "ar": "منصور صالح",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1763,6 +2265,8 @@
    "id": "moussa-diarra",
    "en": "Moussa Diarra",
    "ar": "موسي ديارا",
+   "nat": "FR",
+   "status": "Foreign",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1770,6 +2274,8 @@
    "id": "rashed-issam-eid-ashtai",
    "en": "Rashed Issam",
    "ar": "راشد عصام",
+   "nat": "AE",
+   "status": "Citizen Child",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1777,6 +2283,8 @@
    "id": "renne-alejandro-rivas-alezones",
    "en": "Renne Alezones",
    "ar": "ريني ريفاس",
+   "nat": "VE",
+   "status": "Residence",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1784,6 +2292,8 @@
    "id": "saad-mubarak-khamis-blook-almahri",
    "en": "Saad Mubarak",
    "ar": "سعد مبارك",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1791,6 +2301,8 @@
    "id": "zayid-sultan-salim-rashid-al-falahi",
    "en": "Zayid Sultan",
    "ar": "زايد سلطان",
+   "nat": "AE",
+   "status": "Citizen Child",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1798,6 +2310,8 @@
    "id": "abdulla-hamad-mohamed-salmeen-al-menhali",
    "en": "Abdulla Hamad",
    "ar": "عبدالله حمد",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1805,6 +2319,8 @@
    "id": "abdulqader-abdullah-abdulqader-al-somhi",
    "en": "Abdulqader Abdullah",
    "ar": "عبدالقادر عبدالله",
+   "nat": "YE",
+   "status": "UAE Born",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1812,6 +2328,8 @@
    "id": "adam-gnezda-cerin",
    "en": "Adam Cerin",
    "ar": "ادم تشيرين",
+   "nat": "SI",
+   "status": "Foreign",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1819,6 +2337,8 @@
    "id": "caio-canedo-correa",
    "en": "Caio Canedo",
    "ar": "كايو كانيدو",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1826,6 +2346,8 @@
    "id": "gaston-maximiliano-alvarez-suarez",
    "en": "Gastón Suarez",
    "ar": "جاستون سواريز",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1833,6 +2355,8 @@
    "id": "jadsom-meemyas-de-oliveira-da-silva",
    "en": "Jadsom Da Silva",
    "ar": "جادسوم دا سيلفا",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1840,6 +2364,8 @@
    "id": "james-mathis-wesley-chattuais-abada",
    "en": "James Mathius",
    "ar": "جيمس ماتيس",
+   "nat": "CM",
+   "status": "Residence",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1847,6 +2373,8 @@
    "id": "mobin-amir-dehghan",
    "en": "Mobin Amir",
    "ar": "مبين أمير",
+   "nat": "IR",
+   "status": "Residence",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1854,6 +2382,8 @@
    "id": "mohammad-rasoul-ghorbani",
    "en": "Mohammad Rasoul",
    "ar": "محمد غرباني",
+   "nat": "IR",
+   "status": "Foreign",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1861,6 +2391,8 @@
    "id": "obaid-ahmed-mohamed-abdoh-ahmed",
    "en": "Obaid Ahmed",
    "ar": "عبيد احمد",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1868,6 +2400,8 @@
    "id": "souleymane-coulibaly",
    "en": "Souleymane Coulibaly",
    "ar": "سليماني كوليبالي",
+   "nat": "CI",
+   "status": "Residence",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1875,6 +2409,8 @@
    "id": "arnau-pradas-algaba",
    "en": "Arnau Pradas",
    "ar": "أرناو براداس",
+   "nat": "ES",
+   "status": "Residence",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1882,6 +2418,8 @@
    "id": "asher-chris-ofega-agbinone",
    "en": "Asher Chris",
    "ar": "أشير كريس",
+   "nat": "GB",
+   "status": "Residence",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1889,6 +2427,8 @@
    "id": "brahima-diarra",
    "en": "Brahima Diarra",
    "ar": "براهيما ديارا",
+   "nat": "FR",
+   "status": "Residence",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1896,6 +2436,8 @@
    "id": "christian-benteke-liolo",
    "en": "Christian Benteke",
    "ar": "كريستيان بنتيكي",
+   "nat": "BE",
+   "status": "Foreign",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1903,6 +2445,8 @@
    "id": "facundo-daniel-kruspzky",
    "en": "Facundo Daniel",
    "ar": "فاكوندو دانيل",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1910,6 +2454,8 @@
    "id": "maid-ahmed-said-al-gheilani",
    "en": "Maid Ahmed",
    "ar": "مايد أحمد",
+   "nat": "AE",
+   "status": "Citizen Child",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1917,6 +2463,8 @@
    "id": "omar-maher-khrbin",
    "en": "Omar Khribin",
    "ar": "عمر خريبين",
+   "nat": "SY",
+   "status": "Foreign",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1924,6 +2472,8 @@
    "id": "sam-mark-koffie",
    "en": "Sam Mark",
    "ar": "سام مارك",
+   "nat": "GH",
+   "status": "Residence",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1931,6 +2481,8 @@
    "id": "yazan-al-dubai",
    "en": "Yazan Al Dubai",
    "ar": "يزن الدبعي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wahda",
    "clubSlug": "al-wahda"
   },
@@ -1938,6 +2490,8 @@
    "id": "dinko-horkas",
    "en": "Dinko Horkas",
    "ar": "دينكو هوركاس",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -1945,6 +2499,8 @@
    "id": "djiby-sylla-demba",
    "en": "Djiby Demba",
    "ar": "دجيبي ديمبا",
+   "nat": "SN",
+   "status": "Residence",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -1952,6 +2508,8 @@
    "id": "mohamed-ali-ahmed-mohamed-qayoudhi",
    "en": "Mohamed Ali",
    "ar": "محمد علي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -1959,6 +2517,8 @@
    "id": "rashed-sulaiman-ahmad-abdulrahim-dashti",
    "en": "Rashed Sulaiman Ahmad",
    "ar": "راشد سليمان",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -1966,6 +2526,8 @@
    "id": "suhail-abdulla-ibrahim-ali-al-mutawa",
    "en": "Suhail Abdulla Ibrahim",
    "ar": "سهيل عبدالله",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -1973,6 +2535,8 @@
    "id": "yann-llahona-bonaterra",
    "en": "Yann Llahona",
    "ar": "يان لاهونا",
+   "nat": "FR",
+   "status": "Residence",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -1980,6 +2544,8 @@
    "id": "yousuf-fahad-mohammad-alrahma",
    "en": "Yousuf Fahad Alrahma",
    "ar": "يوسف ال رحمه",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -1987,6 +2553,8 @@
    "id": "abdelrahman-saleh-radi-rida-khamis",
    "en": "Abdelrahman Saleh",
    "ar": "عبدالرحمن صالح",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -1994,6 +2562,8 @@
    "id": "abdulrahman-talal-juma-al-balushi",
    "en": "Abdulrahman Talal",
    "ar": "عبدالرحمن طلال",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2001,6 +2571,8 @@
    "id": "adryelson-shawann-lima-silva",
    "en": "Adryelson Silva",
    "ar": "أدريلسون سيلفا",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2008,6 +2580,8 @@
    "id": "ahmed-nassar-saeed-mohammad-alobaidli",
    "en": "Ahmed Nassar Alobaidli",
    "ar": "أحمد ناصر العبيدلي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2015,6 +2589,8 @@
    "id": "gabriel-dos-santos-da-silva",
    "en": "Gabriel Da Silva",
    "ar": "غابرييل دوس سانتوس",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2022,6 +2598,8 @@
    "id": "hugo-goncalves-ferreira-neto",
    "en": "Hugo Neto",
    "ar": "هوجو نيتو",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2029,6 +2607,8 @@
    "id": "ibrahim-yousuf-ibrahim-alkhatan-aljasmi",
    "en": "Ibrahim Yousuf Aljasmi",
    "ar": "ابراهيم يوسف الجسمي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2036,6 +2616,8 @@
    "id": "laelson-leandro-almeida-sousa",
    "en": "Laelson Leandro",
    "ar": "ليلسون لياندرو",
+   "nat": "CV",
+   "status": "Residence",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2043,6 +2625,8 @@
    "id": "lucas-souza-silva",
    "en": "Lucas Souza Silva",
    "ar": "لوكاس سوزا سيلفا",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2050,6 +2634,8 @@
    "id": "mohammad-abdulsalam-essa-mohammad-buzairi",
    "en": "Mohammad Abdulsalam",
    "ar": "محمد عبدالسلام",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2057,6 +2643,8 @@
    "id": "mouhamed-bobo-ba",
    "en": "Mouhamed Bobo Ba",
    "ar": "محمد بوبو با",
+   "nat": "SN",
+   "status": "Residence",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2064,6 +2652,8 @@
    "id": "pedro-jorge-goncalves-malheiro",
    "en": "Pedro Malheiro",
    "ar": "بيدرو ماليرو",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2071,6 +2661,8 @@
    "id": "rodrigo-oliveira-d-almeida",
    "en": "Rodrigo Oliveira",
    "ar": "رودريجو أوليفيرا",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2078,6 +2670,8 @@
    "id": "sasa-ivkovic",
    "en": "Sasa Ivkovic",
    "ar": "ساشا إيفكوفيش",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2085,6 +2679,8 @@
    "id": "soufiane-bouftini",
    "en": "Soufiane Bouftini",
    "ar": "سفيان بوفتيني",
+   "nat": "MA",
+   "status": "Foreign",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2092,6 +2688,8 @@
    "id": "takashi-uchino",
    "en": "Takashi Uchino",
    "ar": "تاكاشي اوشينو",
+   "nat": "JP",
+   "status": "Residence",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2099,6 +2697,8 @@
    "id": "tarek-issaoui",
    "en": "Tarek Issaoui",
    "ar": "طارق عيساوي",
+   "nat": "FR",
+   "status": "Residence",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2106,6 +2706,8 @@
    "id": "abdulla-ahmed-abdulla-ahmed-abdulla",
    "en": "Abdulla Ahmed",
    "ar": "عبدالله أحمد",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2113,6 +2715,8 @@
    "id": "atiq-esam-atiq-juma-embarkoh-embarkoh",
    "en": "Atiq Esam Atiq",
    "ar": "عتيق عصام عتيق",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2120,6 +2724,8 @@
    "id": "cameron-mitchel-puertas-castro",
    "en": "Cameron Puertas",
    "ar": "كاميرون بويرتاس",
+   "nat": "ES",
+   "status": "Foreign",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2127,6 +2733,8 @@
    "id": "dimas-candido-de-oliveira-filho",
    "en": "Dimas Filho",
    "ar": "ديماس فيلهو",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2134,6 +2742,8 @@
    "id": "joao-victor-alves-ferreira",
    "en": "Joao Ferreira",
    "ar": "جواو فيريرا",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2141,6 +2751,8 @@
    "id": "malek-moh-eddin-janeer",
    "en": "Malek Janeer",
    "ar": "مالك جنعير",
+   "nat": "SY",
+   "status": "Residence",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2148,6 +2760,8 @@
    "id": "marcus-vinicius-caetano-loureiro",
    "en": "Marcus Vinicius",
    "ar": "ماركوس فينيسيوس",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2155,6 +2769,8 @@
    "id": "mohamed-nasser-saeed-mohamed-alobaidli",
    "en": "Mohamed Nasser Alobaidli",
    "ar": "محمد ناصر العبيدلي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2162,6 +2778,8 @@
    "id": "mohammad-fuad-abdulrahman-abdulla-ayoun",
    "en": "Mohammed Fuad",
    "ar": "محمد فؤاد عيون",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2169,6 +2787,8 @@
    "id": "nicolas-ezequiel-gimenez",
    "en": "Nicolas Gimenez",
    "ar": "نيكولاس خيمينيز",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2176,6 +2796,8 @@
    "id": "rashed-abdulla-mohammad-rashid-mohammad-almazrooei",
    "en": "Rashed Almazrooei",
    "ar": "راشد المزروعي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2183,6 +2805,8 @@
    "id": "renato-fabrizio-tapia-cortijo",
    "en": "Renato Tapia",
    "ar": "ريناتو تابيا",
+   "nat": "ES",
+   "status": "Foreign",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2190,6 +2814,8 @@
    "id": "ridwan-popoola-abdulrasaq",
    "en": "Ridwan Popoola",
    "ar": "رضوان بوبولا",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2197,6 +2823,8 @@
    "id": "siaka-sidibe",
    "en": "Siaka Sidibe",
    "ar": "سياكا سيديبي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2204,6 +2832,8 @@
    "id": "yahia-nader-moustafa-elsharif",
    "en": "Yahia Nader",
    "ar": "يحيى نادر",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2211,6 +2841,8 @@
    "id": "abdramane-farouz-mawurobi-ouedraogo",
    "en": "Abdramane Farouz",
    "ar": "عبدالرحمن فيروز",
+   "nat": "BF",
+   "status": "Residence",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2218,6 +2850,8 @@
    "id": "abou-ibrahima-konate",
    "en": "Abou Ibrahima Konate",
    "ar": "ابو ابراهيما كوناتي",
+   "nat": "SN",
+   "status": "Residence",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2225,6 +2859,8 @@
    "id": "ali-saleh-ali-saleh-amro",
    "en": "Ali Saleh",
    "ar": "علي صالح",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2232,6 +2868,8 @@
    "id": "brahian-palacios-alzate",
    "en": "Brahian Palacios",
    "ar": "برايان بالاسيوس",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2239,6 +2877,8 @@
    "id": "fabio-virginio-de-lima",
    "en": "Fabio De Lima",
    "ar": "فابيو دي ليما",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2246,6 +2886,8 @@
    "id": "juan-manuel-campos",
    "en": "Juan Campos",
    "ar": "خوان كامبوس",
+   "nat": "VE",
+   "status": "Residence",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2253,6 +2895,8 @@
    "id": "leandro-spadacio-leite",
    "en": "Leandro Spadacio leite",
    "ar": "لياندرو سباداسيو",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2260,6 +2904,8 @@
    "id": "mario-zacarias-lastone",
    "en": "Mario Zacarias",
    "ar": "ماريو زاكارياس",
+   "nat": "MZ",
+   "status": "Residence",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2267,6 +2913,8 @@
    "id": "matheus-bonifacio-saldanha-marinho",
    "en": "Matheus Saldanha",
    "ar": "ماتيوس سالدانها",
+   "nat": "BR",
+   "status": "Foreign",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2274,6 +2922,8 @@
    "id": "mehdi-taremi",
    "en": "Mehdi Taremi",
    "ar": "مهدي طارمي",
+   "nat": "IR",
+   "status": "Foreign",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2281,6 +2931,8 @@
    "id": "mohammed-matar-mohammed-abdulla-juma-al-mehairi",
    "en": "Mohammed Al Mehairi",
    "ar": "محمد المهيري",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2288,6 +2940,8 @@
    "id": "naif-ahmed-hasan-ahmed-mahyoub",
    "en": "Naif Ahmed Mahyoub",
    "ar": "نايف أحمد",
+   "nat": "YE",
+   "status": "Residence",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2295,6 +2949,8 @@
    "id": "rabee-hassan-ali-salmin-al-bloushi",
    "en": "Rabee Hassan Salmin",
    "ar": "ربيع حسن سالمين",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2302,6 +2958,8 @@
    "id": "renato-barbosa-dos-santos-junior",
    "en": "Renato Junior",
    "ar": "ريناتو جونيور",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2309,6 +2967,8 @@
    "id": "saif-nasser-abdulla-hassan-alfarsi",
    "en": "Saif Nasser Alfarsi",
    "ar": "سيف ناصر",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2316,6 +2976,8 @@
    "id": "sergio-correia-de-matos",
    "en": "Sergio De Matos",
    "ar": "سيرجيو دي ماتوس",
+   "nat": "GW",
+   "status": "Residence",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2323,6 +2985,8 @@
    "id": "sergio-pereira-andrade",
    "en": "Sergio Pereira",
    "ar": "سيرجيو بيريرا",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Wasl",
    "clubSlug": "al-wasl"
   },
@@ -2330,6 +2994,8 @@
    "id": "adel-abu-baker-hussain-mohamed-fadaq",
    "en": "Adel Abu Baker",
    "ar": "عادل الهاشمي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Bani Yas",
    "clubSlug": "bani-yas"
   },
@@ -2337,6 +3003,8 @@
    "id": "fahad-mohamed-ahmed-hassan-aldhanhani",
    "en": "Fahad Mohamed Aldhanhani",
    "ar": "فهد الظنحاني",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Bani Yas",
    "clubSlug": "bani-yas"
   },
@@ -2344,6 +3012,8 @@
    "id": "luiz-guilherme-turatto-de-almeida",
    "en": "Luiz De Almeida",
    "ar": "لويز دي الميدا",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Bani Yas",
    "clubSlug": "bani-yas"
   },
@@ -2351,6 +3021,8 @@
    "id": "mohamed-ahmed-mohamed-khalaf-alhammadi",
    "en": "Mohamed Khalaf Alhammadi",
    "ar": "محمد الحمادي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Bani Yas",
    "clubSlug": "bani-yas"
   },
@@ -2358,6 +3030,8 @@
    "id": "muhammed-gassama",
    "en": "Muhammed Gassama",
    "ar": "محمد جاساما",
+   "nat": "GM",
+   "status": "Residence",
    "club": "Bani Yas",
    "clubSlug": "bani-yas"
   },
@@ -2365,6 +3039,8 @@
    "id": "hasan-mohamed-hasan-ali-almuharrami",
    "en": "Hasan Mohamed Almuharrami",
    "ar": "حسن المحرمي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Bani Yas",
    "clubSlug": "bani-yas"
   },
@@ -2372,6 +3048,8 @@
    "id": "joao-victor-lucas-wesner",
    "en": "Joao Victor Wesner",
    "ar": "جواو ويسنير",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Bani Yas",
    "clubSlug": "bani-yas"
   },
@@ -2379,6 +3057,8 @@
    "id": "khalid-mohamed-ahmed-hussain-hashemi",
    "en": "Khalid Mohamed Hashemi",
    "ar": "خالد الهاشمي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Bani Yas",
    "clubSlug": "bani-yas"
   },
@@ -2386,6 +3066,8 @@
    "id": "khamis-ahmed-jar-allah-hussain-al-mansoori",
    "en": "Khamis Ahmed Al Mansoori",
    "ar": "خميس المنصوري",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Bani Yas",
    "clubSlug": "bani-yas"
   },
@@ -2393,6 +3075,8 @@
    "id": "khamis-saleh-ismaeil-khalil-alhammadi",
    "en": "Khamis Saleh AlHammadi",
    "ar": "خميس الحمادي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Bani Yas",
    "clubSlug": "bani-yas"
   },
@@ -2400,6 +3084,8 @@
    "id": "mackenzie-james-hunt",
    "en": "Mackenzie Hunt",
    "ar": "ماكينزي هانت",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Bani Yas",
    "clubSlug": "bani-yas"
   },
@@ -2407,6 +3093,8 @@
    "id": "mahamadou-camara",
    "en": "Mahamadou Camara",
    "ar": "محمدو كامارا",
+   "nat": "ML",
+   "status": "Residence",
    "club": "Bani Yas",
    "clubSlug": "bani-yas"
   },
@@ -2414,6 +3102,8 @@
    "id": "nemanja-dekovic",
    "en": "Nemanja Dekovic",
    "ar": "نيمانجا ديكوفيك",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Bani Yas",
    "clubSlug": "bani-yas"
   },
@@ -2421,6 +3111,8 @@
    "id": "solomon-sosu",
    "en": "Solomon Sosu",
    "ar": "سولومون سوسو",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Bani Yas",
    "clubSlug": "bani-yas"
   },
@@ -2428,6 +3120,8 @@
    "id": "suhail-ahmed-alnoobi-saeed",
    "en": "Suhail Ahmed Alnoobi",
    "ar": "سهيل سعيد",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Bani Yas",
    "clubSlug": "bani-yas"
   },
@@ -2435,6 +3129,8 @@
    "id": "alassane-diallo",
    "en": "Alassane Diallo",
    "ar": "الاسان ديالو",
+   "nat": "ML",
+   "status": "Residence",
    "club": "Bani Yas",
    "clubSlug": "bani-yas"
   },
@@ -2442,6 +3138,8 @@
    "id": "azizjon-ganiev",
    "en": "Azizjon Ganiev",
    "ar": "عزيزجون جانيف",
+   "nat": "UZ",
+   "status": "Foreign",
    "club": "Bani Yas",
    "clubSlug": "bani-yas"
   },
@@ -2449,6 +3147,8 @@
    "id": "burak-ince",
    "en": "Burak Ince",
    "ar": "بوراك انسى",
+   "nat": "TR",
+   "status": "Residence",
    "club": "Bani Yas",
    "clubSlug": "bani-yas"
   },
@@ -2456,6 +3156,8 @@
    "id": "ebrahim-mohamed-omair-mohamed-alharthi",
    "en": "Ebrahim Alharthi",
    "ar": "ابراهيم الحارثي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Bani Yas",
    "clubSlug": "bani-yas"
   },
@@ -2463,6 +3165,8 @@
    "id": "fawaz-awana-ahmed-hussain-almesabi",
    "en": "Fawaz Awana Almesabi",
    "ar": "فواز المصعبي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Bani Yas",
    "clubSlug": "bani-yas"
   },
@@ -2470,6 +3174,8 @@
    "id": "jacob-gildas-awoute",
    "en": "Jacob Awoute",
    "ar": "جاكوب اووته",
+   "nat": "GH",
+   "status": "Residence",
    "club": "Bani Yas",
    "clubSlug": "bani-yas"
   },
@@ -2477,6 +3183,8 @@
    "id": "lionel-sebastian-verde",
    "en": "Lionel Verde",
    "ar": "ليونيل فيردي",
+   "nat": "AR",
+   "status": "Residence",
    "club": "Bani Yas",
    "clubSlug": "bani-yas"
   },
@@ -2484,6 +3192,8 @@
    "id": "saif-saleh-saeed-salem-saeed-al-menhali",
    "en": "Saif Saleh Al Menhali",
    "ar": "سيف المنهالي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Bani Yas",
    "clubSlug": "bani-yas"
   },
@@ -2491,6 +3201,8 @@
    "id": "ahmed-fawzi-johar-faraj",
    "en": "Ahmed Fawzi",
    "ar": "احمد عبدالله",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Bani Yas",
    "clubSlug": "bani-yas"
   },
@@ -2498,6 +3210,8 @@
    "id": "alhassan-koroma",
    "en": "Alhassan Koroma",
    "ar": "الحسن كوروما",
+   "nat": "SL",
+   "status": "Foreign",
    "club": "Bani Yas",
    "clubSlug": "bani-yas"
   },
@@ -2505,6 +3219,8 @@
    "id": "mater-salem-yousef-juma-alhosani",
    "en": "Mater Salem Alhosani",
    "ar": "مطر الحوسني",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Bani Yas",
    "clubSlug": "bani-yas"
   },
@@ -2512,6 +3228,8 @@
    "id": "mohamed-awad-alla-hassan-ibramim",
    "en": "Mohamed Awad",
    "ar": "محمد حسن",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Bani Yas",
    "clubSlug": "bani-yas"
   },
@@ -2519,6 +3237,8 @@
    "id": "rad-bader-saleh-obaid-al-massabi",
    "en": "Rad Bader Al Massabi",
    "ar": "رعد العريفي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Bani Yas",
    "clubSlug": "bani-yas"
   },
@@ -2526,6 +3246,8 @@
    "id": "rocky-marciano-tchatchoua-tchato",
    "en": "Rocky Marciano",
    "ar": "روكي تشاتو",
+   "nat": "CM",
+   "status": "Residence",
    "club": "Bani Yas",
    "clubSlug": "bani-yas"
   },
@@ -2533,6 +3255,8 @@
    "id": "saviour-amunde-godwin",
    "en": "Saviour Godwin",
    "ar": "سيفيور قودوين",
+   "nat": "NG",
+   "status": "Foreign",
    "club": "Bani Yas",
    "clubSlug": "bani-yas"
   },
@@ -2540,6 +3264,8 @@
    "id": "youssoufou-niakate",
    "en": "Youssoufou Niakate",
    "ar": "يوسفو نيكتيه",
+   "nat": "FR",
+   "status": "Foreign",
    "club": "Bani Yas",
    "clubSlug": "bani-yas"
   },
@@ -2547,6 +3273,8 @@
    "id": "ahmed-eid-obaid-salem-albadwawi",
    "en": "Ahmed Eid",
    "ar": "احمد البدواوي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2554,6 +3282,8 @@
    "id": "ibrahim-essa-ali-ibrahim-al-balooshi",
    "en": "Ibrahim Essa Al Balooshi",
    "ar": "ابراهيم عيسي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2561,6 +3291,8 @@
    "id": "marzooq-rashed-marzooq-saqer-albadwawi",
    "en": "Marzooq Rashed",
    "ar": "مرزوق البدواوي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2568,6 +3300,8 @@
    "id": "saeed-khameis-saeed-ali-almesmari",
    "en": "Saeed Khameis",
    "ar": "سعيد المسماري",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2575,6 +3309,8 @@
    "id": "abdulla-abbas-ibrahim-salem-al-balooshi",
    "en": "Abdulla Abbas Al Balooshi",
    "ar": "عبدالله البلوشي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2582,6 +3318,8 @@
    "id": "adham-khalid-ali-abdelhameed",
    "en": "Adham Khalid",
    "ar": "ادهم حجازي",
+   "nat": "EG",
+   "status": "UAE Born",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2589,6 +3327,8 @@
    "id": "atiq-walid-atiq-malalla-walid",
    "en": "Atiq Walid Atiq",
    "ar": "عتيق وليد",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2596,6 +3336,8 @@
    "id": "bruno-leonardo-dos-santos-covas",
    "en": "Bruno Leonardo",
    "ar": "برونو ليوناردو",
+   "nat": "BR",
+   "status": "Foreign",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2603,6 +3345,8 @@
    "id": "hamad-madhad-saif-madhad-al-badwawi",
    "en": "Hamad AlBedwawi",
    "ar": "حمد البدواوي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2610,6 +3354,8 @@
    "id": "hamed-juma-ali-al-balushi",
    "en": "Hamed Al Balushi",
    "ar": "حمد البلوشى",
+   "nat": "OM",
+   "status": "UAE Born",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2617,6 +3363,8 @@
    "id": "jocelyn-thuram-doumbia",
    "en": "Jocelyn Doumbia",
    "ar": "جوسلين دومبيا",
+   "nat": "CI",
+   "status": "Residence",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2624,6 +3372,8 @@
    "id": "omar-saeed-mohammed-saleem-binsouaf-alesmaili",
    "en": "Omar Saeed",
    "ar": "عمر بن سواف",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2631,6 +3381,8 @@
    "id": "saad-farid",
    "en": "Saad Farid",
    "ar": "سعد فاريد",
+   "nat": "MA",
+   "status": "Residence",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2638,6 +3390,8 @@
    "id": "saeed-suleiman-salem-mobarak",
    "en": "Saeed Suleiman Salem",
    "ar": "سعيد سليمان",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2645,6 +3399,8 @@
    "id": "anass-taouil",
    "en": "Anass Taouil",
    "ar": "أنس الطويل",
+   "nat": "MA",
+   "status": "Residence",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2652,6 +3408,8 @@
    "id": "dominique-celidor-simon",
    "en": "Dominique Simon",
    "ar": "دومينيك سيمون",
+   "nat": "FR",
+   "status": "Foreign",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2659,6 +3417,8 @@
    "id": "ghaith-ouahabi",
    "en": "Ghaith Ouahabi",
    "ar": "غيث وهابي",
+   "nat": "TN",
+   "status": "Residence",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2666,6 +3426,8 @@
    "id": "hamdan-humaid-hasan-ahmed",
    "en": "Hamdan Humaid Hasan",
    "ar": "حمدان البشر",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2673,6 +3435,8 @@
    "id": "juan-sebastian-pedroza-perdomo",
    "en": "Juan Perdomo",
    "ar": "خوان بيردومو",
+   "nat": "CO",
+   "status": "Foreign",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2680,6 +3444,8 @@
    "id": "kaua-bastian-santana",
    "en": "Kaua Bastian",
    "ar": "كاوا سانتانا",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2687,6 +3453,8 @@
    "id": "khalid-salem-khalfan-ghumail-mubarak",
    "en": "Khaled Salem",
    "ar": "خالد مبارك",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2694,6 +3462,8 @@
    "id": "khaled-mohammed-husain-mousa-alblooshi",
    "en": "Khalid Al Blooshi",
    "ar": "خالد البلوشي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2701,6 +3471,8 @@
    "id": "mohamed-firas-ben-arbi",
    "en": "M. Ben Alarbi",
    "ar": "فراس بن العربي",
+   "nat": "TN",
+   "status": "Foreign",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2708,6 +3480,8 @@
    "id": "mansoor-eid-obaid-salem-albadwawi",
    "en": "Mansoor Eid",
    "ar": "منصور البدواوي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2715,6 +3489,8 @@
    "id": "mateja-radonjic",
    "en": "Mateja Radonjic",
    "ar": "ماتيجا رادونجيك",
+   "nat": "RS",
+   "status": "Residence",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2722,6 +3498,8 @@
    "id": "mohammed-salem-jawhar-salmeen-alkhateri",
    "en": "Mohammed Salem",
    "ar": "محمد سالمين",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2729,6 +3507,8 @@
    "id": "salem-hassan-salem-joaher-farage",
    "en": "Salem Hassan Salem",
    "ar": "سالم جوهر",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2736,6 +3516,8 @@
    "id": "tahnoon-hamdan-saeed-a-badal-al-zaabi",
    "en": "Tahnoon Alzaabi",
    "ar": "طحنون الزعابي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2743,6 +3525,8 @@
    "id": "ayman-rchoq",
    "en": "Ayman Rchoq",
    "ar": "ايمن رشوق",
+   "nat": "MA",
+   "status": "Residence",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2750,6 +3534,8 @@
    "id": "bernard-babacar-faye",
    "en": "Bernard Faye",
    "ar": "بيرنارد فاى",
+   "nat": "SN",
+   "status": "Residence",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2757,6 +3543,8 @@
    "id": "drissa-coulibaly",
    "en": "Drissa Coulibaly",
    "ar": "دريسا كوليبالي",
+   "nat": "ML",
+   "status": "Residence",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2764,6 +3552,8 @@
    "id": "khalifa-khamis-saad-mubarak-saad",
    "en": "Khalifa Khamis Saad",
    "ar": "خليفه العبادله",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2771,6 +3561,8 @@
    "id": "khauan-schlickmann-carmon",
    "en": "Khauan Carmon",
    "ar": "خوان كارمون",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2778,6 +3570,8 @@
    "id": "pedro-henrique-leao-alves-lopes",
    "en": "Pedro Leao",
    "ar": "بيدرو ليو",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2785,6 +3579,8 @@
    "id": "pedro-henrique-fonseca-de-araujo-martins",
    "en": "Pedro Martins",
    "ar": "بيدرو مارتينس",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2792,6 +3588,8 @@
    "id": "rashed-salem-khalfan-ghemail-mubarak",
    "en": "Rashed Salem",
    "ar": "راشد مبارك",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2799,6 +3597,8 @@
    "id": "saif-salem-khalfan-ghamil-mubarak",
    "en": "Saif Salem",
    "ar": "سيف سالم",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2806,6 +3606,8 @@
    "id": "seifeddine-jaziri",
    "en": "Seifeddine Jaziri",
    "ar": "سيف الدين الجزيري",
+   "nat": "TN",
+   "status": "Foreign",
    "club": "Hatta",
    "clubSlug": "hatta"
   },
@@ -2813,6 +3615,8 @@
    "id": "hamad-abdulla-nasser-abdulla-almansoori",
    "en": "Hamad Al Mansoori",
    "ar": "حمد المنصوري",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Kalba",
    "clubSlug": "kalba"
   },
@@ -2820,6 +3624,8 @@
    "id": "saif-yousif-saif-ali-alzaabi",
    "en": "Saif Alzaabi",
    "ar": "سيف الزعابي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Kalba",
    "clubSlug": "kalba"
   },
@@ -2827,6 +3633,8 @@
    "id": "sultan-abdulla-saeed-al-manthari",
    "en": "Sultan Al Manthari",
    "ar": "سلطان المنذري",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Kalba",
    "clubSlug": "kalba"
   },
@@ -2834,6 +3642,8 @@
    "id": "abdul-sallam-mohameed-suliman-al-dabdoub",
    "en": "Abdul Sallam Mohameed",
    "ar": "عبدالسلام الدبدوب",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Kalba",
    "clubSlug": "kalba"
   },
@@ -2841,6 +3651,8 @@
    "id": "alejandro-vergaz-lozano",
    "en": "Alejandro Lozano",
    "ar": "اليجاندرو لوزانو",
+   "nat": "ES",
+   "status": "Residence",
    "club": "Kalba",
    "clubSlug": "kalba"
   },
@@ -2848,6 +3660,8 @@
    "id": "amirhossein-bagher-samdaliri",
    "en": "Amirhossein Samdaliri",
    "ar": "اميرحسين سام دليرى",
+   "nat": "IR",
+   "status": "Residence",
    "club": "Kalba",
    "clubSlug": "kalba"
   },
@@ -2855,6 +3669,8 @@
    "id": "bader-nasser-abaelaziz-mohammad",
    "en": "Bader Nasser Abaelaziz Mohammad",
    "ar": "بدر محمد",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Kalba",
    "clubSlug": "kalba"
   },
@@ -2862,6 +3678,8 @@
    "id": "ibrahim-cisse",
    "en": "Ibrahim Cisse",
    "ar": "إبراهيم سيسيه",
+   "nat": "FR",
+   "status": "Foreign",
    "club": "Kalba",
    "clubSlug": "kalba"
   },
@@ -2869,6 +3687,8 @@
    "id": "koray-gunter",
    "en": "Koray Gunter",
    "ar": "كوراي غونتر",
+   "nat": "DE",
+   "status": "Foreign",
    "club": "Kalba",
    "clubSlug": "kalba"
   },
@@ -2876,6 +3696,8 @@
    "id": "mamadou-abdoulaye-ndoye",
    "en": "Mamadou Ndoye",
    "ar": "مامادو ندوي",
+   "nat": "SN",
+   "status": "Residence",
    "club": "Kalba",
    "clubSlug": "kalba"
   },
@@ -2883,6 +3705,8 @@
    "id": "marwan-fahad-hamza-hassan-alwatani",
    "en": "Marwan Fahad Hamza",
    "ar": "مروان الوطنى",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Kalba",
    "clubSlug": "kalba"
   },
@@ -2890,6 +3714,8 @@
    "id": "salim-rashid-obaid-sanad-rashid",
    "en": "Salim Rashid",
    "ar": "سالم راشد",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Kalba",
    "clubSlug": "kalba"
   },
@@ -2897,6 +3723,8 @@
    "id": "waleed-rashid-sultan-ali-ahmed-almuhrizi",
    "en": "Waleed Rashid",
    "ar": "وليد المحرزي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Kalba",
    "clubSlug": "kalba"
   },
@@ -2904,6 +3732,8 @@
    "id": "yousif-ali-bakhit-nasir-almheiri",
    "en": "Yousif Ali Almheiri",
    "ar": "يوسف المهيري",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Kalba",
    "clubSlug": "kalba"
   },
@@ -2911,6 +3741,8 @@
    "id": "ahmad-noorollah-noorolahi",
    "en": "Ahmad Noorollah",
    "ar": "احمد نور اللهى",
+   "nat": "IR",
+   "status": "Foreign",
    "club": "Kalba",
    "clubSlug": "kalba"
   },
@@ -2918,6 +3750,8 @@
    "id": "ali-hassan-ali-salmin-al-bloushi",
    "en": "Ali Hassan Salmin",
    "ar": "على البلوشي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Kalba",
    "clubSlug": "kalba"
   },
@@ -2925,6 +3759,8 @@
    "id": "antonio-fialho-de-carvalho-neto",
    "en": "Antonio Fialho",
    "ar": "انتونيو نيتو",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Kalba",
    "clubSlug": "kalba"
   },
@@ -2932,6 +3768,8 @@
    "id": "caio-eduardo-germano",
    "en": "Caio Eduardo Germano",
    "ar": "كايو جيرمانو",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Kalba",
    "clubSlug": "kalba"
   },
@@ -2939,6 +3777,8 @@
    "id": "guilherme-sucigan-mafra-cunha",
    "en": "Guilherme Sucigan",
    "ar": "جويلهرم كونها",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Kalba",
    "clubSlug": "kalba"
   },
@@ -2946,6 +3786,8 @@
    "id": "khalid-ali-khamis-binmahmoud-aldarmaki",
    "en": "Khalid Ali Aldarmaki",
    "ar": "خالد الدرمكي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Kalba",
    "clubSlug": "kalba"
   },
@@ -2953,6 +3795,8 @@
    "id": "rejan-alivoda",
    "en": "Rejan Alivoda",
    "ar": "ريجان اليفودا",
+   "nat": "AL",
+   "status": "Residence",
    "club": "Kalba",
    "clubSlug": "kalba"
   },
@@ -2960,6 +3804,8 @@
    "id": "saile-samuel-da-silva-souza",
    "en": "Saile Samuel Souza",
    "ar": "سيل سوزا",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Kalba",
    "clubSlug": "kalba"
   },
@@ -2967,6 +3813,8 @@
    "id": "saman-ghoddos",
    "en": "Saman Ghoddos",
    "ar": "سامان قدوس",
+   "nat": "SE",
+   "status": "Foreign",
    "club": "Kalba",
    "clubSlug": "kalba"
   },
@@ -2974,6 +3822,8 @@
    "id": "antonio-valmor-assis-da-silva-junior",
    "en": "antonio junior",
    "ar": "انتونيو جونيور",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Kalba",
    "clubSlug": "kalba"
   },
@@ -2981,6 +3831,8 @@
    "id": "adyson-do-nascimento-soares",
    "en": "Adyson Soares",
    "ar": "اديسون سواريس",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Kalba",
    "clubSlug": "kalba"
   },
@@ -2988,6 +3840,8 @@
    "id": "ahmed-shehda-mohamed-hussin-abunamous",
    "en": "Ahmed Shehda Abunamous",
    "ar": "احمد ابوناموس",
+   "nat": "PS",
+   "status": "UAE Born",
    "club": "Kalba",
    "clubSlug": "kalba"
   },
@@ -2995,6 +3849,8 @@
    "id": "benjamin-tetteh",
    "en": "Benjamin Tetteh",
    "ar": "بنجامين تيتيه",
+   "nat": "GH",
+   "status": "Foreign",
    "club": "Kalba",
    "clubSlug": "kalba"
   },
@@ -3002,6 +3858,8 @@
    "id": "carlos-alberto-gomes-da-silva-filho",
    "en": "Carlos Filho",
    "ar": "كارلوس فيلهو",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Kalba",
    "clubSlug": "kalba"
   },
@@ -3009,6 +3867,8 @@
    "id": "nemanja-jovic",
    "en": "Nemanja Jovic",
    "ar": "نيمانجا جوفيك",
+   "nat": "RS",
+   "status": "Residence",
    "club": "Kalba",
    "clubSlug": "kalba"
   },
@@ -3016,6 +3876,8 @@
    "id": "yan-philipe-oliveira-lemos",
    "en": "Yan Lemos",
    "ar": "يان ليموس",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Kalba",
    "clubSlug": "kalba"
   },
@@ -3023,6 +3885,8 @@
    "id": "yaser-hassan-mohamed-hassan-alblooshi",
    "en": "Yaser Alblooshi",
    "ar": "ياسر البلوشي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Kalba",
    "clubSlug": "kalba"
   },
@@ -3030,6 +3894,8 @@
    "id": "ahmed-hamdan-ibrahim-saeed-alhosani",
    "en": "Ahmed Hamdan Alhosani",
    "ar": "أحمد حمدان الحوسني",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Khorfakkan",
    "clubSlug": "khorfakkan"
   },
@@ -3037,6 +3903,8 @@
    "id": "rashed-ali-salem-mubarak-alsuwaidi",
    "en": "Rashed Ali",
    "ar": "راشد السويدي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Khorfakkan",
    "clubSlug": "khorfakkan"
   },
@@ -3044,6 +3912,8 @@
    "id": "rashid-abdalla-suhail-abdalla-almusharrkh",
    "en": "Rashid Abdalla Suhail",
    "ar": "راشد المشرخ",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Khorfakkan",
    "clubSlug": "khorfakkan"
   },
@@ -3051,6 +3921,8 @@
    "id": "ahmed-dballa-mohamad-jshak",
    "en": "Ahmed Abdalla Mohamad",
    "ar": "أحمد جشك",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Khorfakkan",
    "clubSlug": "khorfakkan"
   },
@@ -3058,6 +3930,8 @@
    "id": "ahmed-barman-ali-barman-alhamoudi",
    "en": "Ahmed Barman",
    "ar": "أحمد برمان",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Khorfakkan",
    "clubSlug": "khorfakkan"
   },
@@ -3065,6 +3939,8 @@
    "id": "akram-nakach",
    "en": "Akram Nakach",
    "ar": "أكرم نقاش",
+   "nat": "MA",
+   "status": "Residence",
    "club": "Khorfakkan",
    "clubSlug": "khorfakkan"
   },
@@ -3072,6 +3948,8 @@
    "id": "ilyass-lagrimi",
    "en": "Ilyess Lagrimi",
    "ar": "الياس لكريمي",
+   "nat": "MA",
+   "status": "Residence",
    "club": "Khorfakkan",
    "clubSlug": "khorfakkan"
   },
@@ -3079,6 +3957,8 @@
    "id": "luis-fernando-haquin-lopez",
    "en": "Luis Fernando",
    "ar": "لويس فيرننادو",
+   "nat": "BO",
+   "status": "Foreign",
    "club": "Khorfakkan",
    "clubSlug": "khorfakkan"
   },
@@ -3086,6 +3966,8 @@
    "id": "pedro-javier-pavlov",
    "en": "Pedro Pavlov",
    "ar": "بيدرو بافلوف",
+   "nat": "AR",
+   "status": "Residence",
    "club": "Khorfakkan",
    "clubSlug": "khorfakkan"
   },
@@ -3093,6 +3975,8 @@
    "id": "rafael-antonio-pereira",
    "en": "Rafael Pereira",
    "ar": "رافايل انتونيو",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Khorfakkan",
    "clubSlug": "khorfakkan"
   },
@@ -3100,6 +3984,8 @@
    "id": "sultan-saeed-rashid-saif-alzaabi",
    "en": "Sultan Alzaabi",
    "ar": "سلطان الزعابي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Khorfakkan",
    "clubSlug": "khorfakkan"
   },
@@ -3107,6 +3993,8 @@
    "id": "yousef-abdulkareem-mohamed-saeed-al-ameri",
    "en": "Yousef Al Ameri",
    "ar": "يوسف العامري",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Khorfakkan",
    "clubSlug": "khorfakkan"
   },
@@ -3114,6 +4002,8 @@
    "id": "abdalla-ali-hassan-mohamed-alnaqbi",
    "en": "Abdalla Ali Hassan",
    "ar": "عبدالله النقبي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Khorfakkan",
    "clubSlug": "khorfakkan"
   },
@@ -3121,6 +4011,8 @@
    "id": "abubakar-sadick-adams",
    "en": "Abubakar Sadick Adams",
    "ar": "ابوبكر صادق ادمس",
+   "nat": "GH",
+   "status": "Residence",
    "club": "Khorfakkan",
    "clubSlug": "khorfakkan"
   },
@@ -3128,6 +4020,8 @@
    "id": "ahmadou-camara",
    "en": "Ahmadou Camara",
    "ar": "أحمدو كامارا",
+   "nat": "GN",
+   "status": "Residence",
    "club": "Khorfakkan",
    "clubSlug": "khorfakkan"
   },
@@ -3135,6 +4029,8 @@
    "id": "ahmed-mohmoud-hasan-ahmed-alhammadi",
    "en": "Ahmed Mahmoud",
    "ar": "احمد الحمادي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Khorfakkan",
    "clubSlug": "khorfakkan"
   },
@@ -3142,6 +4038,8 @@
    "id": "oumar-traore",
    "en": "Oumar Traore",
    "ar": "عمار تراوري",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Khorfakkan",
    "clubSlug": "khorfakkan"
   },
@@ -3149,6 +4047,8 @@
    "id": "selim-amallah",
    "en": "Selim Amallah",
    "ar": "سليم أملاح",
+   "nat": "BE",
+   "status": "Foreign",
    "club": "Khorfakkan",
    "clubSlug": "khorfakkan"
   },
@@ -3156,6 +4056,8 @@
    "id": "serano-franklin-pedro-seymor",
    "en": "Serano Seymor",
    "ar": "سيرانو سيمور",
+   "nat": "NL",
+   "status": "Residence",
    "club": "Khorfakkan",
    "clubSlug": "khorfakkan"
   },
@@ -3163,6 +4065,8 @@
    "id": "adama-alain-diallo",
    "en": "Adama Diallo",
    "ar": "اداما ديالو",
+   "nat": "CI",
+   "status": "Residence",
    "club": "Khorfakkan",
    "clubSlug": "khorfakkan"
   },
@@ -3170,6 +4074,8 @@
    "id": "aylton-filipe-boa-morte",
    "en": "Aylton Filipe",
    "ar": "أيلتون فيليبي",
+   "nat": "PT",
+   "status": "Foreign",
    "club": "Khorfakkan",
    "clubSlug": "khorfakkan"
   },
@@ -3177,6 +4083,8 @@
    "id": "rilwanu-haliru-sarki",
    "en": "Haliru Sarki",
    "ar": "ريلانو ساركي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Khorfakkan",
    "clubSlug": "khorfakkan"
   },
@@ -3184,6 +4092,8 @@
    "id": "kayque-soares-campos",
    "en": "Kayque Soares Campos",
    "ar": "كايكوى سواريس",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Khorfakkan",
    "clubSlug": "khorfakkan"
   },
@@ -3191,6 +4101,8 @@
    "id": "malang-sagna",
    "en": "Malang Sagna",
    "ar": "مالانج ساجنا",
+   "nat": "SN",
+   "status": "Residence",
    "club": "Khorfakkan",
    "clubSlug": "khorfakkan"
   },
@@ -3198,6 +4110,8 @@
    "id": "nguessan-jean-frederic-kouadio",
    "en": "N'Guessan Jean Kouadio",
    "ar": "نجوسيان جين فريدرك",
+   "nat": "CI",
+   "status": "Residence",
    "club": "Khorfakkan",
    "clubSlug": "khorfakkan"
   },
@@ -3205,6 +4119,8 @@
    "id": "ramiro-vaca-ponce",
    "en": "Ramiro Vaca Ponce",
    "ar": "راميرو فانكا بونسي",
+   "nat": "BO",
+   "status": "Foreign",
    "club": "Khorfakkan",
    "clubSlug": "khorfakkan"
   },
@@ -3212,6 +4128,8 @@
    "id": "tarik-tissoudali",
    "en": "Tarik Tissoudali",
    "ar": "طارق تيسودالي",
+   "nat": "NL",
+   "status": "Foreign",
    "club": "Khorfakkan",
    "clubSlug": "khorfakkan"
   },
@@ -3219,6 +4137,8 @@
    "id": "hamad-abdulla-mohamed-salim-almeqbaali",
    "en": "Hamad Abdullah Almeqbaali",
    "ar": "حمد عبدالله المقبالي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Shabab AlAhli",
    "clubSlug": "shabab-alahli"
   },
@@ -3226,6 +4146,8 @@
    "id": "khaled-saif-hamad-ali-alsenaani",
    "en": "Khaled Saif Alsenaani",
    "ar": "خالد سيف الجنيبي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Shabab AlAhli",
    "clubSlug": "shabab-alahli"
   },
@@ -3233,6 +4155,8 @@
    "id": "matheus-planelles-donelli",
    "en": "Matheus Planelles Donelli",
    "ar": "ماثيوس بلانيليس دونيلي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Shabab AlAhli",
    "clubSlug": "shabab-alahli"
   },
@@ -3240,6 +4164,8 @@
    "id": "rakaan-waleed-saleh-mubarak-almenhali",
    "en": "Rakan Waleed",
    "ar": "راكان وليد المنهالي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Shabab AlAhli",
    "clubSlug": "shabab-alahli"
   },
@@ -3247,6 +4173,8 @@
    "id": "abdulla-essa-ismail-rubaya-belabd",
    "en": "Abdulla Essa Belabd",
    "ar": "عبدالله عيسى بالعبد",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Shabab AlAhli",
    "clubSlug": "shabab-alahli"
   },
@@ -3254,6 +4182,8 @@
    "id": "igor-gomes-silva",
    "en": "Igor Gomes Silva",
    "ar": "ايجور كوميس سيلفا",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Shabab AlAhli",
    "clubSlug": "shabab-alahli"
   },
@@ -3261,6 +4191,8 @@
    "id": "jorge-filipe-oliveira-fernandes",
    "en": "Jorge Filipe Fernandes",
    "ar": "جورجي فيليب فيرنانديز",
+   "nat": "PT",
+   "status": "Foreign",
    "club": "Shabab AlAhli",
    "clubSlug": "shabab-alahli"
   },
@@ -3268,6 +4200,8 @@
    "id": "kauan-santos-silva",
    "en": "Kauan Santos Silva",
    "ar": "كون سانتوس سيلفا",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Shabab AlAhli",
    "clubSlug": "shabab-alahli"
   },
@@ -3275,6 +4209,8 @@
    "id": "mateus-henrique-alves-silva",
    "en": "Mateus Henrique Silva",
    "ar": "ماتيوس هنريقو سيلفا",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Shabab AlAhli",
    "clubSlug": "shabab-alahli"
   },
@@ -3282,6 +4218,8 @@
    "id": "mersad-fariborz-seifi",
    "en": "Mersad Seifi",
    "ar": "مرصاد سيفي",
+   "nat": "IR",
+   "status": "Residence",
    "club": "Shabab AlAhli",
    "clubSlug": "shabab-alahli"
   },
@@ -3289,6 +4227,8 @@
    "id": "oumar-keita",
    "en": "Oumar Keita",
    "ar": "عمر كيتا",
+   "nat": "GN",
+   "status": "Residence",
    "club": "Shabab AlAhli",
    "clubSlug": "shabab-alahli"
   },
@@ -3296,6 +4236,8 @@
    "id": "renan-victor-da-silva",
    "en": "Renan Victor Da Silva",
    "ar": "رينان فيكتور داسيلفا",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Shabab AlAhli",
    "clubSlug": "shabab-alahli"
   },
@@ -3303,6 +4245,8 @@
    "id": "rikelme-hernandes-amorim-rocha",
    "en": "Rikelme Hernandes Rocha",
    "ar": "ريكيلم هيرنانديز روشا",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Shabab AlAhli",
    "clubSlug": "shabab-alahli"
   },
@@ -3310,6 +4254,8 @@
    "id": "wout-felix-l-faes",
    "en": "Wout Felix Faes",
    "ar": "يوت فيليكس فانس",
+   "nat": "BE",
+   "status": "Foreign",
    "club": "Shabab AlAhli",
    "clubSlug": "shabab-alahli"
   },
@@ -3317,6 +4263,8 @@
    "id": "breno-cascardo-lemos",
    "en": "Breno Cascardo Lemos",
    "ar": "برنو كاسكاردو ليموس",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Shabab AlAhli",
    "clubSlug": "shabab-alahli"
   },
@@ -3324,6 +4272,8 @@
    "id": "eid-khamis-eid-khamis-alnuaimi",
    "en": "Eid Khamis Eid",
    "ar": "عيد خميس عيد",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Shabab AlAhli",
    "clubSlug": "shabab-alahli"
   },
@@ -3331,6 +4281,8 @@
    "id": "elian-mateo-irala",
    "en": "Elian Mateo Irala",
    "ar": "عليان ماتيو ارالا",
+   "nat": "AR",
+   "status": "Residence",
    "club": "Shabab AlAhli",
    "clubSlug": "shabab-alahli"
   },
@@ -3338,6 +4290,8 @@
    "id": "federico-nicolas-cartabia",
    "en": "FEDERICO NICOLAS CARTABIA",
    "ar": "فيديريكو نقولا كارتابيا",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Shabab AlAhli",
    "clubSlug": "shabab-alahli"
   },
@@ -3345,6 +4299,8 @@
    "id": "ghaith-bader-suhail-moosa-allootah",
    "en": "Ghaith Bader Suhail",
    "ar": "غيث بدر سهيل",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Shabab AlAhli",
    "clubSlug": "shabab-alahli"
   },
@@ -3352,6 +4308,8 @@
    "id": "guilherme-da-silva-goncalves",
    "en": "Guilherme Da Silva",
    "ar": "جويلهرم دا سيلفا",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Shabab AlAhli",
    "clubSlug": "shabab-alahli"
   },
@@ -3359,6 +4317,8 @@
    "id": "jahnoah-guevara-markelo",
    "en": "Jahnoah Guevara Markelo",
    "ar": "جانواه جويفارا ماركيلو",
+   "nat": "SR",
+   "status": "Residence",
    "club": "Shabab AlAhli",
    "clubSlug": "shabab-alahli"
   },
@@ -3366,6 +4326,8 @@
    "id": "juan-alvina-bezerra",
    "en": "Juan Alvina Bezerra",
    "ar": "جوان الفينا بيزيرا",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Shabab AlAhli",
    "clubSlug": "shabab-alahli"
   },
@@ -3373,6 +4335,8 @@
    "id": "mohammed-jumah-abdulla-darwish-almansoori",
    "en": "Mohammed Almansoori",
    "ar": "محمد جمعه المنصوري",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Shabab AlAhli",
    "clubSlug": "shabab-alahli"
   },
@@ -3380,6 +4344,8 @@
    "id": "nemanja-maksimovic",
    "en": "Nemanja Maksimović",
    "ar": "نيمانيا ماكسيموفيتش",
+   "nat": "RS",
+   "status": "Foreign",
    "club": "Shabab AlAhli",
    "clubSlug": "shabab-alahli"
   },
@@ -3387,6 +4353,8 @@
    "id": "saeid-nader-ezatolahi-afagh",
    "en": "Saeid Ezatolahi",
    "ar": "سعيد عزت اللهي",
+   "nat": "IR",
+   "status": "Foreign",
    "club": "Shabab AlAhli",
    "clubSlug": "shabab-alahli"
   },
@@ -3394,6 +4362,8 @@
    "id": "sergio-damian-garcia-grana",
    "en": "Sergio Damian Garcia",
    "ar": "سيرجيو داميان جارسيا",
+   "nat": "UY",
+   "status": "Residence",
    "club": "Shabab AlAhli",
    "clubSlug": "shabab-alahli"
   },
@@ -3401,6 +4371,8 @@
    "id": "thiago-sa-gomes-scarpino",
    "en": "Thiago Scarpino",
    "ar": "تياغو سكاربينو",
+   "nat": "IT",
+   "status": "Residence",
    "club": "Shabab AlAhli",
    "clubSlug": "shabab-alahli"
   },
@@ -3408,6 +4380,8 @@
    "id": "yuri-cesar-santos-de-oliveira-silva",
    "en": "Yuri Cesar",
    "ar": "يوري سيسار سانتوس",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Shabab AlAhli",
    "clubSlug": "shabab-alahli"
   },
@@ -3415,6 +4389,8 @@
    "id": "joao-marcelo-soares-de-freitas",
    "en": "Joao Marcelo Soares",
    "ar": "جواو مارسيلو سواريس",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Shabab AlAhli",
    "clubSlug": "shabab-alahli"
   },
@@ -3422,6 +4398,8 @@
    "id": "mateus-dias-lima",
    "en": "Mateus Lima",
    "ar": "ماتيوس دياس ليما",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Shabab AlAhli",
    "clubSlug": "shabab-alahli"
   },
@@ -3429,6 +4407,8 @@
    "id": "reza-hasan-ghandi-pour",
    "en": "Reza Ghandi Pour",
    "ar": "رضا غندي بور",
+   "nat": "IR",
+   "status": "Residence",
    "club": "Shabab AlAhli",
    "clubSlug": "shabab-alahli"
   },
@@ -3436,6 +4416,8 @@
    "id": "sardar-khalil-azmoun",
    "en": "Sardar Khalil Azmoum",
    "ar": "سردار خليل آزمون",
+   "nat": "IR",
+   "status": "Foreign",
    "club": "Shabab AlAhli",
    "clubSlug": "shabab-alahli"
   },
@@ -3443,6 +4425,8 @@
    "id": "sultan-adill-mohamed-abdalla-alamiri",
    "en": "Sultan Adill",
    "ar": "سلطان عادل الأميري",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Shabab AlAhli",
    "clubSlug": "shabab-alahli"
   },
@@ -3450,6 +4434,8 @@
    "id": "abdalla-zaal-matar-khamis-alshamsi",
    "en": "Abdalla Zaal",
    "ar": "عبدالله زعل",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3457,6 +4443,8 @@
    "id": "adel-mohamed-ali-mohamed-alhosani",
    "en": "Adel Alhosani",
    "ar": "عادل الحوسني",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3464,6 +4452,8 @@
    "id": "hamdan-mohamed-ahmed-malalla-alhammadi",
    "en": "Hamdan Alhammadi",
    "ar": "حمدان الحمادي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3471,6 +4461,8 @@
    "id": "khaled-tawhid-mohammad-taher-abdulla-almohtadi",
    "en": "Khaled Tawhid",
    "ar": "خالد توحيد",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3478,6 +4470,8 @@
    "id": "mayed-muhsin-musabeh-faraj-fayrouz",
    "en": "Mayed Muhsin",
    "ar": "مايد محسن",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3485,6 +4479,8 @@
    "id": "mayed-salim-ali-salim-akaabi",
    "en": "Mayed Salim",
    "ar": "مايد سالم",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3492,6 +4488,8 @@
    "id": "abdalla-ahmed-abdalla-ahmed-alblooshi",
    "en": "Abdalla Alblooshi",
    "ar": "عبدالله البلوشي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3499,6 +4497,8 @@
    "id": "abdelrahman-saad-bilal-mubarak-jabadi",
    "en": "Abdelrahman Saad",
    "ar": "عبدالرحمن سعد",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3506,6 +4506,8 @@
    "id": "abdollah-hassan-esmaeili",
    "en": "Abdollah Esmaeili",
    "ar": "عبدالله اسماعيلي",
+   "nat": "AE",
+   "status": "Citizen Child",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3513,6 +4515,8 @@
    "id": "ali-abdulqader-dashti-nejad",
    "en": "Ali Abdulqader",
    "ar": "علي عبد القادر",
+   "nat": "AE",
+   "status": "Citizen Child",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3520,6 +4524,8 @@
    "id": "ali-hassan-abdulla-murad",
    "en": "Ali Hassan Abdulla",
    "ar": "علي حسن",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3527,6 +4533,8 @@
    "id": "ali-tahir-ibrahim-abdalla-ali",
    "en": "Ali Tahir",
    "ar": "علي طاهر",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3534,6 +4542,8 @@
    "id": "badir-ibrahim-abdalla-juma-al-suwaidi",
    "en": "Badir Al Suwaidi",
    "ar": "بدر إبراهيم",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3541,6 +4551,8 @@
    "id": "charles-monginda-pickel",
    "en": "Charles Monginda",
    "ar": "تشارلز مونجيندا",
+   "nat": "CH",
+   "status": "Foreign",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3548,6 +4560,8 @@
    "id": "david-gondim-de-oliveira-costa",
    "en": "David Gondim",
    "ar": "دافيد جونديم",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3555,6 +4569,8 @@
    "id": "edilson-alberto-monteiro-sanches-borges",
    "en": "Edilson Alberto",
    "ar": "اديلسون البيرتو",
+   "nat": "PT",
+   "status": "Foreign",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3562,6 +4578,8 @@
    "id": "joao-pedro-chermont-crema",
    "en": "Joao Chermont",
    "ar": "جواو شيرمونت",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3569,6 +4587,8 @@
    "id": "leandro-viana-da-silva-gama",
    "en": "Leandro Gama",
    "ar": "لياندرو فيانا",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3576,6 +4596,8 @@
    "id": "maro-katinic",
    "en": "Maro Katinic",
    "ar": "مارو كاتينيك",
+   "nat": "HR",
+   "status": "Residence",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3583,6 +4605,8 @@
    "id": "nawaf-jasim-masoud-zuwaid-fairouz-baniyas",
    "en": "Nawaf Jasim",
    "ar": "نواف جاسم",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3590,6 +4614,8 @@
    "id": "omair-yousif-abdalla-yousif-alrayssi",
    "en": "Omair Yousif",
    "ar": "عمير يوسف",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3597,6 +4623,8 @@
    "id": "ousseynou-ndiaye",
    "en": "Ousseynou Ndiaye",
    "ar": "اوسينيو نديى",
+   "nat": "SN",
+   "status": "Residence",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3604,6 +4632,8 @@
    "id": "saeed-amer-ibrahim-khamis-mohammad",
    "en": "Saeed Amer",
    "ar": "سعيد عامر",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3611,6 +4641,8 @@
    "id": "shaheen-abdalla-abdelrahman-shaheen-almaazmi",
    "en": "Shaheen Abdalla",
    "ar": "شاهين عبدالله",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3618,6 +4650,8 @@
    "id": "vladimir-prijovic",
    "en": "Vladimir Prijovic",
    "ar": "فلاديمير بريجوفيك",
+   "nat": "RS",
+   "status": "Residence",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3625,6 +4659,8 @@
    "id": "abdelkarim-mostafa-ahmed-abdelhamid",
    "en": "Abdelkarim Mostafa",
    "ar": "عبدالكريم مصطفى",
+   "nat": "EG",
+   "status": "Residence",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3632,6 +4668,8 @@
    "id": "abdelrahman-yousif-hassan-abdalla-al-jesmi",
    "en": "Abdelrahman Yousif",
    "ar": "عبدالرحمن يوسف",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3639,6 +4677,8 @@
    "id": "agner-moura-izigethy-de-souza",
    "en": "Agner Souza",
    "ar": "اجنير سوزا",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3646,6 +4686,8 @@
    "id": "arshia-majid-sarshogh",
    "en": "Arshia Majid",
    "ar": "ارشيا مجيد",
+   "nat": "IR",
+   "status": "Residence",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3653,6 +4695,8 @@
    "id": "carlos-andre-silva-de-lima",
    "en": "Carlos Silva",
    "ar": "كارلوس اندري",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3660,6 +4704,8 @@
    "id": "clinton-nsiala-makengo",
    "en": "Clinton Makengo",
    "ar": "كلينتون ماكنغو",
+   "nat": "FR",
+   "status": "Residence",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3667,6 +4713,8 @@
    "id": "harib-abdulla-suhail",
    "en": "Harib Abdalla Suhail",
    "ar": "حارب عبدالله",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3674,6 +4722,8 @@
    "id": "igor-caique-coronado",
    "en": "Igor Coronado",
    "ar": "إيجور كورنادو",
+   "nat": "IT",
+   "status": "Foreign",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3681,6 +4731,8 @@
    "id": "khaled-ebraheim-helal-alghais-aldhanhani",
    "en": "Khaled Ebraheim Aldhanhani",
    "ar": "خالد الظنحاني",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3688,6 +4740,8 @@
    "id": "khalifa-abdelrahman-saleh-sembaij-al-ali",
    "en": "Khalifa Sembaij",
    "ar": "خليفه آل علي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3695,6 +4749,8 @@
    "id": "leonardo-de-azevedo-silva",
    "en": "Leonardo Silva",
    "ar": "ليوناردو سيلفا",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3702,6 +4758,8 @@
    "id": "luan-martins-pereira",
    "en": "Luan Pereira",
    "ar": "لوان مارتينس",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3709,6 +4767,8 @@
    "id": "majid-rashid-sultan-alkhabeel-almehrzi",
    "en": "Majed Almherzi",
    "ar": "ماجد راشد",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3716,6 +4776,8 @@
    "id": "majed-hassan-ahmed-abdulla-alahmadi",
    "en": "Majed Hassan Ahmed",
    "ar": "ماجد حسن",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3723,6 +4785,8 @@
    "id": "matar-zaal-matar-khamis-alshamsi",
    "en": "Matar Zaal",
    "ar": "مطر زعل",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3730,6 +4794,8 @@
    "id": "mohamed-ali-mohamed-ali-al-ali",
    "en": "Mohamed Al Ali",
    "ar": "محمد علي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3737,6 +4803,8 @@
    "id": "ousmane-camara",
    "en": "Ousmane Camara",
    "ar": "عثمان كامارا",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3744,6 +4812,8 @@
    "id": "saif-obaid-saeed-obaid-alkaabi",
    "en": "Saif Alkaabi",
    "ar": "سيف عبيد",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3751,6 +4821,8 @@
    "id": "sultan-mohamad-abdelrahman-alhamadi",
    "en": "Sultan Alhamadi",
    "ar": "سلطان الحمادي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3758,6 +4830,8 @@
    "id": "yahya-ali-said-al-ghassani",
    "en": "Yahya AlGhassani",
    "ar": "يحيى الغساني",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3765,6 +4839,8 @@
    "id": "caio-lucas-fernandes",
    "en": "Caio Lucas",
    "ar": "كايو لوكاس",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3772,6 +4848,8 @@
    "id": "cheickna-doumbia",
    "en": "Cheickna Doumbia",
    "ar": "شيكنا دومبيا",
+   "nat": "ML",
+   "status": "Residence",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3779,6 +4857,8 @@
    "id": "dhari-fahad-mousa-ibrahim-al-mazam",
    "en": "Dhari Fahad",
    "ar": "ضاري فهد",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3786,6 +4866,8 @@
    "id": "fahad-jasim-mohamed-abdalla-yousif-al-ali",
    "en": "Fahad Jasim",
    "ar": "فهد جاسم",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3793,6 +4875,8 @@
    "id": "francisco-licinio-silva-pinho",
    "en": "Francisco Licinio",
    "ar": "فرانسيسكو ليسينيو",
+   "nat": "PT",
+   "status": "Residence",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3800,6 +4884,8 @@
    "id": "ghaith-abdalla-suhail-abdalla-almusharrekh",
    "en": "Ghaith Abdalla Suhail",
    "ar": "غيث عبدالله",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3807,6 +4893,8 @@
    "id": "julimar-silva-oliveira-junior",
    "en": "Julimar Silva",
    "ar": "جوليمار سيلفا",
+   "nat": "BR",
+   "status": "Foreign",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3814,6 +4902,8 @@
    "id": "kodjo-fo-doh-laba",
    "en": "Laba Kodjo",
    "ar": "لابا كودجو",
+   "nat": "TG",
+   "status": "Foreign",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3821,6 +4911,8 @@
    "id": "lorran-lucas-pereira-de-sousa",
    "en": "Lorran De Sousa",
    "ar": "لوران دي سوسا",
+   "nat": "BR",
+   "status": "Residence",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3828,6 +4920,8 @@
    "id": "mayed-saeed-hassan-salim-saeed",
    "en": "Mayed Saeed",
    "ar": "مايد سعيد",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3835,6 +4929,8 @@
    "id": "sultan-saleh-dhahi-obaid-al-saadi",
    "en": "Sultan Alsaadi",
    "ar": "سلطان السعدي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Sharjah",
    "clubSlug": "sharjah"
   },
@@ -3842,6 +4938,8 @@
    "id": "ahmadou-toumany-dieye",
    "en": "Ahmadou Dieye",
    "ar": "أحمدو ديي",
+   "nat": "SN",
+   "status": "Residence",
    "club": "United",
    "clubSlug": "united"
   },
@@ -3849,6 +4947,8 @@
    "id": "inayatullah-noor-nawaz",
    "en": "Inayatullh Noor",
    "ar": "عنايات نور",
+   "nat": "PK",
+   "status": "UAE Born",
    "club": "United",
    "clubSlug": "united"
   },
@@ -3856,6 +4956,8 @@
    "id": "mayed-ahmed-abdulla-fardan-alfardan",
    "en": "Mayed Alfardan",
    "ar": "مايد الفردان",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "United",
    "clubSlug": "united"
   },
@@ -3863,6 +4965,8 @@
    "id": "mohammad-tareq-ayesh",
    "en": "Mohammad Ayesh",
    "ar": "محمد عايش",
+   "nat": "CA",
+   "status": "UAE Born",
    "club": "United",
    "clubSlug": "united"
   },
@@ -3870,6 +4974,8 @@
    "id": "moosa-abdulla-moosa-ali-al-balooshi",
    "en": "Moosa Abdulla Moosa",
    "ar": "موسي عبدالله",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "United",
    "clubSlug": "united"
   },
@@ -3877,6 +4983,8 @@
    "id": "rashed-salem-naser-humaid-maqdami",
    "en": "Rashed Salem Maqdami",
    "ar": "راشد مقدمي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "United",
    "clubSlug": "united"
   },
@@ -3884,6 +4992,8 @@
    "id": "salem-khairi-ahmed-khairi-muftah",
    "en": "Salam Khairi",
    "ar": "سالم خيري",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "United",
    "clubSlug": "united"
   },
@@ -3891,6 +5001,8 @@
    "id": "stojan-lekovic",
    "en": "Stojan Lekovic",
    "ar": "ستوجان ليكوفيتش",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "United",
    "clubSlug": "united"
   },
@@ -3898,6 +5010,8 @@
    "id": "aleksa-puric",
    "en": "Aleksa Puric",
    "ar": "آليكسا بوريتش",
+   "nat": "RS",
+   "status": "Residence",
    "club": "United",
    "clubSlug": "united"
   },
@@ -3905,6 +5019,8 @@
    "id": "aniss-karimi",
    "en": "Aniss Karimi",
    "ar": "انيس كريمي",
+   "nat": "MA",
+   "status": "Residence",
    "club": "United",
    "clubSlug": "united"
   },
@@ -3912,6 +5028,8 @@
    "id": "ben-exauce-likibi",
    "en": "Ben Exauce Likibi",
    "ar": "بن ليكبي",
+   "nat": "",
+   "status": "Residence",
    "club": "United",
    "clubSlug": "united"
   },
@@ -3919,6 +5037,8 @@
    "id": "hamid-yahya-mohammed-aljabri",
    "en": "Hamid Yahya",
    "ar": "حامد يحيي",
+   "nat": "AE",
+   "status": "Citizen Child",
    "club": "United",
    "clubSlug": "united"
   },
@@ -3926,6 +5046,8 @@
    "id": "hussain-abbas-juma-kharam",
    "en": "Hussain Abbas",
    "ar": "حسين عباس",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "United",
    "clubSlug": "united"
   },
@@ -3933,6 +5055,8 @@
    "id": "kouame-autonne-kouadio",
    "en": "KOUAME AUTONNE",
    "ar": "كوامي اوتون",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "United",
    "clubSlug": "united"
   },
@@ -3940,6 +5064,8 @@
    "id": "khalid-ali",
    "en": "Khalid Ali",
    "ar": "خالد علي",
+   "nat": "RU",
+   "status": "UAE Born",
    "club": "United",
    "clubSlug": "united"
   },
@@ -3947,6 +5073,8 @@
    "id": "majid-ibrahim-surour-khamis-salim",
    "en": "Majid Surour",
    "ar": "ماجد سرور",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "United",
    "clubSlug": "united"
   },
@@ -3954,6 +5082,8 @@
    "id": "marcos-souza-moraes",
    "en": "Marcos Souza",
    "ar": "ماركوس سوزا",
+   "nat": "BR",
+   "status": "Residence",
    "club": "United",
    "clubSlug": "united"
   },
@@ -3961,6 +5091,8 @@
    "id": "nagoro-brahima-dao",
    "en": "Nagoro Dao",
    "ar": "نيجيرو ضو",
+   "nat": "BF",
+   "status": "Residence",
    "club": "United",
    "clubSlug": "united"
   },
@@ -3968,6 +5100,8 @@
    "id": "othman-jamal-eddin-othman-ramadan",
    "en": "Othman Jamal Eddin Othman",
    "ar": "عثمان جمال الدين",
+   "nat": "JO",
+   "status": "UAE Born",
    "club": "United",
    "clubSlug": "united"
   },
@@ -3975,6 +5109,8 @@
    "id": "adeel-wgdan-mahmood-alchadli",
    "en": "Adeel Wgdan Alchadli",
    "ar": "عادل وجدان",
+   "nat": "YE",
+   "status": "Residence",
    "club": "United",
    "clubSlug": "united"
   },
@@ -3982,6 +5118,8 @@
    "id": "ahmad-jassim-hassan-hassan-al-balooshi",
    "en": "Ahmad Jassim Al Balooshi",
    "ar": "احمد البلوشي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "United",
    "clubSlug": "united"
   },
@@ -3989,6 +5127,8 @@
    "id": "akwasi-wiredu",
    "en": "Akwasi Wiredu",
    "ar": "اكواسي وردو",
+   "nat": "GH",
+   "status": "Residence",
    "club": "United",
    "clubSlug": "united"
   },
@@ -3996,6 +5136,8 @@
    "id": "baidy-kane-diakite",
    "en": "Baidy Kane",
    "ar": "بايدي كاني",
+   "nat": "ML",
+   "status": "Residence",
    "club": "United",
    "clubSlug": "united"
   },
@@ -4003,6 +5145,8 @@
    "id": "bandar-mohamed-mohamed-saeed-alahbabi",
    "en": "Bandar Al Ahbabi",
    "ar": "بندر الاحبابي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "United",
    "clubSlug": "united"
   },
@@ -4010,6 +5154,8 @@
    "id": "habib-fardan-abdulla-fardan-alfardan",
    "en": "Habib Al Fardan",
    "ar": "حبيب الفردان",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "United",
    "clubSlug": "united"
   },
@@ -4017,6 +5163,8 @@
    "id": "hamad-aref-ahmed-mohamed-alhammadi",
    "en": "Hamad Aref Ahmed",
    "ar": "حمد الحمادي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "United",
    "clubSlug": "united"
   },
@@ -4024,6 +5172,8 @@
    "id": "jean-david-aka",
    "en": "Jan Aka",
    "ar": "جان اكا",
+   "nat": "CI",
+   "status": "Residence",
    "club": "United",
    "clubSlug": "united"
   },
@@ -4031,6 +5181,8 @@
    "id": "jonas-naafo",
    "en": "Jonas Naafo",
    "ar": "جوناس نافو",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "United",
    "clubSlug": "united"
   },
@@ -4038,6 +5190,8 @@
    "id": "khalil-ibrahim-ali-abdulla-al-hammadi",
    "en": "Khalil Ibrahim",
    "ar": "خليل الحمادي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "United",
    "clubSlug": "united"
   },
@@ -4045,6 +5199,8 @@
    "id": "mahmoud-dahoud",
    "en": "Mahmoud Dahoud",
    "ar": "محمود داوود",
+   "nat": "DE",
+   "status": "Foreign",
    "club": "United",
    "clubSlug": "united"
   },
@@ -4052,6 +5208,8 @@
    "id": "maxwell-azafokpe",
    "en": "Maxwell Azafokpe",
    "ar": "ماكسويل أزافوكبي",
+   "nat": "GH",
+   "status": "Residence",
    "club": "United",
    "clubSlug": "united"
   },
@@ -4059,6 +5217,8 @@
    "id": "mohammad-yousuf-ghulam-murad-ali",
    "en": "Mohammed Yousuf Ghulam",
    "ar": "محمد يوسف",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "United",
    "clubSlug": "united"
   },
@@ -4066,6 +5226,8 @@
    "id": "moussa-ouattara-kouman",
    "en": "Moussa Ouattara Kouman",
    "ar": "موسي كومان",
+   "nat": "CI",
+   "status": "Residence",
    "club": "United",
    "clubSlug": "united"
   },
@@ -4073,6 +5235,8 @@
    "id": "mustafa-ahmed-raslan",
    "en": "Mustafa Raslan",
    "ar": "مصطفي رسلان",
+   "nat": "SY",
+   "status": "UAE Born",
    "club": "United",
    "clubSlug": "united"
   },
@@ -4080,6 +5244,8 @@
    "id": "moustapha-name",
    "en": "Mustapha Name",
    "ar": "مصطفي نام",
+   "nat": "SN",
+   "status": "Foreign",
    "club": "United",
    "clubSlug": "united"
   },
@@ -4087,6 +5253,8 @@
    "id": "seif-atef-mohamed-fadel",
    "en": "Saif Ataf",
    "ar": "سيف عاطف",
+   "nat": "EG",
+   "status": "UAE Born",
    "club": "United",
    "clubSlug": "united"
   },
@@ -4094,6 +5262,8 @@
    "id": "sulaiman-khaled-sulaiman-darweish-alshehhi",
    "en": "Sulaiman Alshehhi",
    "ar": "سليمان الشحي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "United",
    "clubSlug": "united"
   },
@@ -4101,6 +5271,8 @@
    "id": "sultan-abu-daken",
    "en": "Sultan Abu daken",
    "ar": "سلطان ابو ذقن",
+   "nat": "RO",
+   "status": "UAE Born",
    "club": "United",
    "clubSlug": "united"
   },
@@ -4108,6 +5280,8 @@
    "id": "willy-johosn-semedo-afonso",
    "en": "Willy Semedo",
    "ar": "ويلي سيميدو",
+   "nat": "FR",
+   "status": "Foreign",
    "club": "United",
    "clubSlug": "united"
   },
@@ -4115,6 +5289,8 @@
    "id": "al-emhdi-maouhoub",
    "en": "Alemhdi Maouhoub",
    "ar": "المهدي موهوب",
+   "nat": "MA",
+   "status": "Residence",
    "club": "United",
    "clubSlug": "united"
   },
@@ -4122,6 +5298,8 @@
    "id": "dieu-merci-ndembo-michel",
    "en": "Dieu Merci",
    "ar": "ديو ميرسي",
+   "nat": "CA",
+   "status": "Residence",
    "club": "United",
    "clubSlug": "united"
   },
@@ -4129,6 +5307,8 @@
    "id": "haris-seferovic",
    "en": "Haris Seferovic",
    "ar": "هاريس سيفيروفيش",
+   "nat": "CH",
+   "status": "Foreign",
    "club": "United",
    "clubSlug": "united"
   },
@@ -4136,6 +5316,8 @@
    "id": "pape-bacary-gueye",
    "en": "Pape Bacary Gueye",
    "ar": "بابي جوبي",
+   "nat": "SN",
+   "status": "Residence",
    "club": "United",
    "clubSlug": "united"
   },
@@ -4143,6 +5325,8 @@
    "id": "cedrick-steve-nana-gjeunou",
    "en": "Sedrick Nana",
    "ar": "سيدرك نانا",
+   "nat": "CM",
+   "status": "Residence",
    "club": "United",
    "clubSlug": "united"
   },
@@ -4150,12 +5334,10 @@
    "id": "shavy-warren-babicka",
    "en": "Shavy Babicka",
    "ar": "شافي بابيكا",
+   "nat": "GA",
+   "status": "Foreign",
    "club": "United",
    "clubSlug": "united"
   }
- ],
- "_debug": {
-  "season": "[{\"id\":\"b8785e20-745f-11f1-82d0-f556dfffd44c\",\"name\":\"ADNOC PRO LEAGUE\"},{\"id\":\"05e5f710-7460-11f1-8060-fd4f2e8e9899\",\"name\":\"ADIB Cup\"},{\"id\":\"a3f40a60-cd13-11f1-8da1-01981915f0e8\",\"name\":\"EMAAR Super Cup\"},{\"id\":\"6dda6da0-7460-11f1-b066-1d7466f815cf\",\"name\":\"Pro League U23\"},{\"id\":\"ac1e1440-e271-11f1-8362-d321af527aca\",\"name\":\"Challenge Cup (QAT - UAE)\"},{\"id\":\"38a4df30-e271-11f1-bd5c-c7721d3a7312\",\"name\":\"Super Shield (UAE - QAT)\"},{\"id\":\"13a62fd0-e274-11f1-9cba-ff6aaa65ec8d\",\"name\":\"Challenge Shield (QAT - UAE)\"},{\"id\":\"86025e60-e26a-11f1-9ea8-65b4836e4459\",\"name\":\"Super Cup (UAE - QAT)\"}]",
-  "sample": "<div class=\"managerWrap\"> <div class=\"imgWrap\"> <img src=\"https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/person/small/personSmall_1646986414.png\" alt=\"\"> </div> <span class=\"position\"> Team Manager </span> <span class=\"name\"> Goran Tufegdzic </span> <div class=\"country-start\"> <img src=\"https://www.uaeproleague.ae/flags/RS.png\" alt=\"\"> Serbia </div> </div> <div class=\"teamWrap\"> <h3 class=\"catTitle\">Goalkeepers</h3> <div class=\"teamSub-main\"> <div class=\"teamSub\"> <a href=\"https://www.uaeproleague.ae/en/player/abdaulla-mohammad-ismail-abdulghafoor-altamimi/adnoc-pro-league-5\" class=\"cell\"> <div class=\"profileWrap\"> <span class=\"jerseyNum\">40</span> <img src=\"https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/person/small/personSmall_52994741.png\" alt=\"Abdulla Altamimi\"> </div> <div class=\"dataWrap\"> <div class=\"row countrySubWrap\"> <div class=\"col-6\"> <div class=\"left\"> <img src=\"https://www.uaeproleague.ae/flags/AE.png\" alt=\"\"> U A E <span class=\"citizen-info\"> UAE Citizen </span> </div> </div> <div class=\"col-6\"> <div class=\"right\"> Age: 33 </div> </div> </div> <div class=\"row\"> <div class=\"col-6\"> <div class=\"left\"> Appearances </div> </div> <div class=\"col-6\"> <div class=\"right\"> - </div> </div> </div> <div class=\"row\"> <div class=\"col-6\"> <div class=\"left\"> Clean Sheets </div> </div> <div class=\"col-6\"> <div class=\"right\"> - </div> </div> </div> <div class=\"row\"> <div class=\"col-6\"> <div class=\"left\"> Goals </div> </div> <div class=\"col-6\"> <div class=\"right\"> - </div> </div> </div> </div> <hr> <div class=\"meta\"> <span class=\"position\"> GK </span> <span class=\"fullname\"> Abdulla Altamimi </span> </div> </a> <a href=\"https://www.uaeproleague.ae/en/player/ali-mohamed-ali-mohamed-alhosani/adnoc-pro-league-5\" class=\"cell\"> <div class=\"profileWrap\"> <span class=\"jerseyNum\">81</span> <img src=\"https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/person/small/personSmall_1051349017.png\" alt=\"Ali Al Hosani\"> </div> <div class=\"dataWrap\"> <div class=\"row countrySubWrap\"> <div class=\"col-6\"> <div class=\"left\"> <img src=\"https://www.uaeproleague.ae/flags/AE.png\" alt=\"\"> U A E <span class=\"citizen-info\"> UAE Citizen </span> </div> </div> <div class=\"col-6\"> <div class=\"right\"> Age: 38 </div> </div> </div> <div class=\"row\"> <div class=\"col-6\"> <div class=\"left\"> Appearances </div> </div> <div class=\"col-6\"> <div class=\"right\"> 10 </div> </div> </div> <div class=\"row\"> <div class=\"col-6\"> <div class=\"left\"> Clean Sheets </di\n-----\n<div class=\"managerWrap\"> <div class=\"imgWrap\"> <img src=\"https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/person/small/personSmall_1646986414.png\" alt=\"\"> </div> <span class=\"position\"> مدير الفريق </span> <span class=\"name\"> جوران توفجذريك </span> <div class=\"country-start\"> <img src=\"https://www.uaeproleague.ae/flags/RS.png\" alt=\"\"> جمهورية صربيا </div> </div> <div class=\"teamWrap\"> <h3 class=\"catTitle\"> حراسة المرمى </h3> <div class=\"teamSub-main\"> <div class=\"teamSub\"> <a href=\"https://www.uaeproleague.ae/ar/player/abdaulla-mohammad-ismail-abdulghafoor-altamimi/adnoc-pro-league-5\" class=\"cell\"> <div class=\"profileWrap\"> <span class=\"jerseyNum\">40</span> <img src=\"https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/person/small/personSmall_52994741.png\" alt=\"عبدالله التميمي\"> </div> <div class=\"dataWrap\"> <div class=\"row countrySubWrap\"> <div class=\"col-6\"> <div class=\"left\"> <img src=\"https://www.uaeproleague.ae/flags/AE.png\" alt=\"\"> الإمارات <span class=\"citizen-info\"> مواطن </span> </div> </div> <div class=\"col-6\"> <div class=\"right\"> العمر: 33 </div> </div> </div> <div class=\"row\"> <div class=\"col-6\"> <div class=\"left\"> تواجد في القائمة </div> </div> <div class=\"col-6\"> <div class=\"right\"> - </div> </div> </div> <div class=\"row\"> <div class=\"col-6\"> <div class=\"left\"> شباك نظيفة </div> </div> <div class=\"col-6\"> <div class=\"right\"> - </div> </div> </div> <div class=\"row\"> <div class=\"col-6\"> <div class=\"left\"> أهداف </div> </div> <div class="
- }
+ ]
 }
