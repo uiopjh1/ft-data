@@ -9,7 +9,11 @@ for (const u of urls) {
   try {
     const r = await fetch(u, { headers: { 'User-Agent': UA, 'Accept-Language': 'ar,en' }, signal: AbortSignal.timeout(30000) });
     const t = await r.text();
-    fs.writeFileSync(`probe-out/${String(i).padStart(2, '0')}.txt`, `${u}\n${r.status} ${r.url} ${r.headers.get('content-type')}\n\n` + t);
+    const links = [...new Set([...t.matchAll(/href=["']([^"'#]{3,200})["']/g)].map((m) => m[1]))].filter((h) => !/\.(css|js|png|jpg|svg|ico|woff2?)(\?|$)/i.test(h)).slice(0, 250);
+    const isJson = /json|xml/.test(r.headers.get('content-type') || '') || /^\s*[\[{<]\?*x?/.test(t.slice(0, 5)) && !/<html/i.test(t.slice(0, 500));
+    const text = isJson ? t.slice(0, 6000) : t.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').slice(0, 4000);
+    const scripts = isJson ? '' : [...t.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/gi)].map((m) => m[1]).filter((x) => /name/i.test(x) && x.length > 200).map((x) => x.slice(0, 2500)).slice(0, 3).join('\n---\n');
+    fs.appendFileSync('probe_summary.txt', `\n\n######## ${i} ${u}\n${r.status} ${r.url} ${r.headers.get('content-type')} len=${t.length}\nLINKS: ${links.join(' ')}\nTEXT: ${text}\nSCRIPTS: ${scripts}\n`);
     console.log(i, r.status, u, t.length);
   } catch (e) { console.log(i, 'ERR', u, String(e).slice(0, 100)); }
   await new Promise((s) => setTimeout(s, 2000));
