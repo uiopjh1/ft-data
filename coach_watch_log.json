@@ -1,54 +1,22 @@
 {
- "t": "2026-12-13T08:28:45.064503",
+ "t": "2026-12-14T00:04:26.604972",
  "seen": [
   {
-   "club": "Al Taawoun",
+   "club": "Napoli",
    "type": "sack",
    "n": 1,
    "hosts": [
-    "alarabiya.net"
-   ]
-  },
-  {
-   "club": "Málaga",
-   "type": "sack",
-   "n": 2,
-   "hosts": [
-    "es-us.noticias.yahoo.com",
-    "reuters.com"
-   ]
-  },
-  {
-   "club": "Stade Rennais",
-   "type": "hire",
-   "n": 4,
-   "hosts": [
-    "lequipe.fr",
-    "madeinfoot.ouest-france.fr",
-    "ouest-france.fr",
-    "sports.yahoo.com"
+    "calciomercato.com"
    ]
   }
  ],
  "eu": [
   {
-   "club": "Málaga",
+   "club": "Napoli",
    "type": "sack",
-   "n": 2,
+   "n": 1,
    "hosts": [
-    "es-us.noticias.yahoo.com",
-    "reuters.com"
-   ]
-  },
-  {
-   "club": "Stade Rennais",
-   "type": "hire",
-   "n": 4,
-   "hosts": [
-    "lequipe.fr",
-    "madeinfoot.ouest-france.fr",
-    "ouest-france.fr",
-    "sports.yahoo.com"
+    "calciomercato.com"
    ]
   }
  ]
