@@ -1,91 +1,90 @@
-// مراجعة لمرة واحدة: يقارن أسماء names3.json (ترجمة يدوية) بالأسماء العربية في Wikidata
-// ويبدّل الاسم فقط إذا لقينا لاعب واحد مؤكد (لاعب كرة + لعب للنادي نفسه حسب Wikidata).
-// غير كذا يبقى الاسم اليدوي. مجاني، طلب واحد في كل مرة، مع ذاكرة عشان لو انقطع نكمل.
+// مراجعة لمرة واحدة: يقارن أسماء names3.json (ترجمة يدوية) بأسماء ويكيبيديا العربية للاعبين في Wikidata.
+// بدل آلاف الطلبات الصغيرة (Wikidata يحدها)، نسوي 3 طلبات كبيرة لقاعدة Wikidata (QLever، وإذا فشل WDQS)
+// ونطابق محلياً. نبدّل الاسم بس إذا لقينا لاعب واحد مؤكد له صفحة في ويكيبيديا العربية، وعدد كلمات الاسم نفسه.
+// غير كذا يبقى الاسم اليدوي. النسخة اليدوية محفوظة في names3_hand.json.
 import fs from 'node:fs';
 
-const UA = 'FT-football-app-names-batch/1.0 (one-time batch job; serial requests, low rate)';
-const API = 'https://www.wikidata.org/w/api.php';
-const CACHE_FILE = 'names3_wd_cache.json';
-const LIMIT = +(process.env.LIMIT || 0); // للتجربة على عدد صغير
+const UA = 'FT-football-app-names-batch/1.0 (one-time batch job; 3 queries)';
 const DRY = process.env.DRY === '1';
+const ENDPOINTS = ['https://qlever.cs.uni-freiburg.de/api/wikidata', 'https://query.wikidata.org/sparql'];
+const PFX = `PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX schema: <http://schema.org/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+`;
+const sleep = (ms) => new Promise((s) => setTimeout(s, ms));
 
-const t0 = Date.now();
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-const cache = fs.existsSync(CACHE_FILE) ? JSON.parse(fs.readFileSync(CACHE_FILE, 'utf8')) : { s: {}, e: {} };
-let calls = 0;
-let fails = 0;
-
-async function api(params) {
-  const u = API + '?' + new URLSearchParams({ format: 'json', maxlag: '5', ...params });
-  for (let i = 0; i < 6; i++) {
-    calls++;
-    try {
-      const r = await fetch(u, { headers: { 'User-Agent': UA, 'Api-User-Agent': UA }, signal: AbortSignal.timeout(30000) });
-      if (r.status !== 200) {
-        if (fails++ < 20) console.log('http', r.status, params.action, (await r.text()).slice(0, 200).replace(/\s+/g, ' '));
-        if (r.status === 403) { await sleep(5000); continue; }
+async function sparql(name, q) {
+  for (const ep of ENDPOINTS) {
+    for (let i = 0; i < 3; i++) {
+      try {
+        const t = Date.now();
+        const r = await fetch(ep, {
+          method: 'POST',
+          headers: { 'User-Agent': UA, Accept: 'text/tab-separated-values', 'Content-Type': 'application/x-www-form-urlencoded' },
+          body: new URLSearchParams({ query: PFX + q }),
+          signal: AbortSignal.timeout(300000),
+        });
+        const txt = await r.text();
+        if (r.status !== 200) {
+          console.log(name, ep, 'http', r.status, txt.slice(0, 200).replace(/\s+/g, ' '));
+          await sleep(20000 * (i + 1));
+          continue;
+        }
+        const rows = txt.split('\n').slice(1).filter(Boolean).map((l) => l.split('\t').map(cell));
+        console.log(name, ep, 'rows', rows.length, 'sec', Math.round((Date.now() - t) / 1000), 'sample', JSON.stringify(rows.slice(0, 2)));
+        return rows;
+      } catch (e) {
+        console.log(name, ep, 'err', String(e).slice(0, 200));
+        await sleep(20000 * (i + 1));
       }
-      if (r.status === 429 || r.status >= 500) {
-        const ra = +(r.headers.get('retry-after') || 0);
-        await sleep(Math.max(ra * 1000, 2000 * (i + 1)));
-        continue;
-      }
-      const j = await r.json();
-      if (j.error && j.error.code === 'maxlag') {
-        await sleep(5000 * (i + 1));
-        continue;
-      }
-      await sleep(120);
-      return j;
-    } catch (e) {
-      if (fails++ < 20) console.log('err', params.action, String(e).slice(0, 200));
-      await sleep(2000 * (i + 1));
     }
   }
-  return null;
+  throw new Error('query failed: ' + name);
+}
+// خانة TSV: <http://www.wikidata.org/entity/Q1> أو "نص"@ar
+function cell(c) {
+  c = c.trim();
+  let m = c.match(/^<http:\/\/www\.wikidata\.org\/entity\/(Q\d+)>$/);
+  if (m) return m[1];
+  m = c.match(/^"(.*)"(@[\w-]+|\^\^.*)?$/s);
+  if (m) return m[1].replace(/\\"/g, '"').replace(/\\\\/g, '\\');
+  return c;
 }
 
-async function search(q) {
-  if (cache.s[q]) return cache.s[q];
-  const j = await api({ action: 'wbsearchentities', search: q, language: 'en', uselang: 'en', type: 'item', limit: '7' });
-  const res = j && j.search ? j.search.map((x) => ({ id: x.id, d: x.description || '', l: x.label || '' })) : null;
-  if (res) cache.s[q] = res;
-  return res || [];
-}
+const fold = (s) =>
+  String(s || '')
+    .normalize('NFD')
+    .replace(/[̀-ͯ]/g, '')
+    .replace(/ø/g, 'o').replace(/æ/g, 'ae').replace(/ß/g, 'ss').replace(/ł/g, 'l').replace(/đ/g, 'd').replace(/ı/g, 'i')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
+const CLUB_STOP = new Set(['fc', 'sc', 'cf', 'club', 'ac', 'as', 'cd', 'fk', 'sk', 'afc', 'cfc', 'sfc', 'de', 'the', 'saudi', 'football', 'futbol', 'clube', 'esporte', 'sport', 'sports', 'cultural', 'sporting']);
+const clubKey = (s) =>
+  fold(s)
+    .split(' ')
+    .filter((w) => w && !CLUB_STOP.has(w))
+    .join(' ')
+    .replace(/\b(al|el) /g, 'al');
 
-const P = (cl, p) => ((cl && cl[p]) || []).map((c) => c.mainsnak && c.mainsnak.datavalue && c.mainsnak.datavalue.value && c.mainsnak.datavalue.value.id).filter(Boolean);
-
-async function entities(ids) {
-  const need = [...new Set(ids)].filter((id) => !cache.e[id]);
-  for (let i = 0; i < need.length; i += 50) {
-    const part = need.slice(i, i + 50);
-    const j = await api({ action: 'wbgetentities', ids: part.join('|'), props: 'labels|claims', languages: 'ar|en' });
-    if (!j || !j.entities) continue;
-    for (const id of part) {
-      const e = j.entities[id];
-      if (!e || e.missing !== undefined) { cache.e[id] = { x: 1 }; continue; }
-      const cl = e.claims || {};
-      cache.e[id] = {
-        ar: (e.labels && e.labels.ar && e.labels.ar.value) || '',
-        en: (e.labels && e.labels.en && e.labels.en.value) || '',
-        occ: P(cl, 'P106'),
-        sport: P(cl, 'P641'),
-        inst: P(cl, 'P31'),
-        teams: P(cl, 'P54'),
-      };
-    }
+const EN_JOIN = new Set(['al', 'el', 'abdul', 'abd', 'abu', 'bin', 'ben', 'de', 'da', 'do', 'dos', 'das', 'di', 'del', 'van', 'von', 'der', 'den', 'le', 'la', 'mac', 'mc', 'ibn', 'ould']);
+const AR_JOIN = new Set(['عبد', 'أبو', 'ابو', 'بن', 'دي', 'دا', 'دو', 'دوس', 'داس', 'ديل', 'فان', 'فون', 'دير', 'دن', 'لو', 'لا', 'ولد']);
+function words(arr, join) {
+  let n = 0;
+  for (let i = 0; i < arr.length; i++) {
+    n++;
+    if (join.has(arr[i]) && i < arr.length - 1) i++;
   }
+  return n;
 }
-
-const FOOTBALL_PLAYER = new Set(['Q937857', 'Q628099', 'Q21057452']); // لاعب كرة، مدرب كرة، حارس
-const isFootballer = (e) => e && !e.x && (e.occ.some((o) => FOOTBALL_PLAYER.has(o)) || e.sport.includes('Q2736'));
-const CLUB_TYPES = new Set(['Q476028', 'Q103229495', 'Q1478437', 'Q15944511', 'Q6979593']);
-const isClub = (e) => e && !e.x && (e.inst.some((t) => CLUB_TYPES.has(t)) || e.sport.includes('Q2736'));
-const footballish = (d) => !d || /foot|soccer|club|sport/i.test(d);
+const enWords = (s) => words(fold(s).split(' ').filter(Boolean), EN_JOIN);
+const arWords = (s) => words(s.split(' ').filter(Boolean), AR_JOIN);
 
 function cleanAr(s) {
   if (!s) return '';
-  let t = s
+  const t = s
     .replace(/\(.*?\)/g, ' ')
     .replace(/[ً-ٰٟـ]/g, '')
     .replace(/ی/g, 'ي')
@@ -93,65 +92,89 @@ function cleanAr(s) {
     .replace(/[-‐–_]/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
-  if (!/^[ء-ي ]+$/.test(t)) return '';
-  if (t.length < 3) return '';
+  if (!/^[ء-ي ]+$/.test(t) || t.length < 3) return '';
   return t;
 }
-const same = (a, b) => a.replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي') === b.replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي');
+const loose = (a) => a.replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').replace(/ /g, '');
 
-function save() {
-  fs.writeFileSync(CACHE_FILE, JSON.stringify(cache));
+// ===== 1) الطلبات الثلاثة =====
+const players = await sparql(
+  'players',
+  `SELECT ?p ?ar ?en WHERE {
+  ?p wdt:P106 wd:Q937857 .
+  ?a schema:about ?p ; schema:isPartOf <https://ar.wikipedia.org/> ; schema:name ?ar .
+  { ?p rdfs:label ?en } UNION { ?p skos:altLabel ?en }
+  FILTER(LANG(?en) = "en" || LANG(?en) = "mul")
+}`
+);
+const teams = await sparql(
+  'teams',
+  `SELECT ?p ?t WHERE {
+  ?p wdt:P106 wd:Q937857 .
+  ?a schema:about ?p ; schema:isPartOf <https://ar.wikipedia.org/> .
+  ?p wdt:P54 ?t .
+}`
+);
+const clubs = await sparql(
+  'clubs',
+  `SELECT ?c ?en WHERE {
+  ?c wdt:P31/wdt:P279* wd:Q476028 .
+  { ?c rdfs:label ?en } UNION { ?c skos:altLabel ?en }
+  FILTER(LANG(?en) = "en" || LANG(?en) = "mul")
+}`
+);
+
+const arOf = {};
+const byName = {};
+for (const [p, ar, en] of players) {
+  if (!p || !ar) continue;
+  arOf[p] = ar;
+  const k = fold(en);
+  if (!k) continue;
+  (byName[k] = byName[k] || new Set()).add(p);
+}
+const teamsOf = {};
+for (const [p, t] of teams) (teamsOf[p] = teamsOf[p] || new Set()).add(t);
+const clubByKey = {};
+for (const [c, en] of clubs) {
+  const k = clubKey(en);
+  if (k) (clubByKey[k] = clubByKey[k] || new Set()).add(c);
 }
 
+// ===== 2) المطابقة =====
 const src = JSON.parse(fs.readFileSync('names3_src.json', 'utf8')); // [[اسم, نادي]]
 const file = JSON.parse(fs.readFileSync('names3.json', 'utf8'));
-let list = src.filter(([n]) => file.players[n]);
-if (LIMIT) list = list.slice(0, LIMIT);
-
-// 1) الأندية
-const clubQ = {};
-const clubNames = [...new Set(list.map((x) => x[1]).filter(Boolean))];
-for (const c of clubNames) {
-  const r = await search(c);
-  const cand = r.filter((x) => footballish(x.d)).map((x) => x.id);
-  await entities(cand);
-  clubQ[c] = new Set(cand.filter((id) => isClub(cache.e[id])));
-}
-save();
-console.log('clubs', clubNames.length, 'found', Object.values(clubQ).filter((s) => s.size).length, 'calls', calls);
-
-// 2) اللاعبين
-const report = { changed: [], same: 0, noWikidata: 0, noArabic: 0, notSure: 0, noClubMatch: 0, total: list.length };
-let n = 0;
-for (const [name, club] of list) {
-  n++;
-  if (n % 100 === 0) { save(); console.log(n, 'calls', calls, 'sec', Math.round((Date.now() - t0) / 1000)); }
-  const r = await search(name);
-  const cand = r.filter((x) => footballish(x.d)).map((x) => x.id);
-  await entities(cand);
-  const fb = cand.filter((id) => isFootballer(cache.e[id]));
-  if (!fb.length) { report.noWikidata++; continue; }
-  const cq = clubQ[club] || new Set();
-  const byClub = fb.filter((id) => cache.e[id].teams.some((t) => cq.has(t)));
-  if (byClub.length !== 1) {
-    if (byClub.length > 1) report.notSure++;
-    else report.noClubMatch++;
-    continue;
+const report = { total: 0, changed: [], same: 0, noWikidata: 0, notSure: 0, wordsDiffer: [], noArabic: 0, byClub: 0, byNameOnly: 0, clubsFound: 0, clubsTotal: 0 };
+const clubSeen = {};
+for (const [name, club] of src) {
+  if (!file.players[name]) continue;
+  report.total++;
+  const cq = clubByKey[clubKey(club)] || new Set();
+  if (!(club in clubSeen)) {
+    clubSeen[club] = cq.size > 0;
+    report.clubsTotal++;
+    if (cq.size) report.clubsFound++;
   }
-  const e = cache.e[byClub[0]];
-  const ar = cleanAr(e.ar);
+  const cand = [...(byName[fold(name)] || [])];
+  if (!cand.length) { report.noWikidata++; continue; }
+  const atClub = cand.filter((p) => [...(teamsOf[p] || [])].some((t) => cq.has(t)));
+  let pick = null;
+  let how = '';
+  if (atClub.length === 1) { pick = atClub[0]; how = 'club'; }
+  else if (atClub.length === 0 && cand.length === 1) { pick = cand[0]; how = 'name'; }
+  if (!pick) { report.notSure++; continue; }
+  const ar = cleanAr(arOf[pick]);
   if (!ar) { report.noArabic++; continue; }
   const old = file.players[name].ar;
-  if (same(ar, old)) { report.same++; continue; }
-  report.changed.push({ en: name, club, old, ar, q: byClub[0] });
+  if (loose(ar) === loose(old)) { report.same++; continue; }
+  if (arWords(ar) !== enWords(name)) { report.wordsDiffer.push({ en: name, old, ar, q: pick }); continue; }
+  how === 'club' ? report.byClub++ : report.byNameOnly++;
+  report.changed.push({ en: name, club, old, ar, q: pick, how });
   if (!DRY) file.players[name].ar = ar;
 }
-save();
-report.calls = calls;
 report.kept = report.total - report.changed.length;
+report.missingClubs = Object.keys(clubSeen).filter((c) => !clubSeen[c]);
 fs.writeFileSync('names3_wd_report.json', JSON.stringify(report, null, 1));
-if (!DRY) {
-  if (!fs.existsSync('names3_hand.json')) fs.writeFileSync('names3_hand.json', fs.readFileSync('names3.json'));
-  fs.writeFileSync('names3.json', JSON.stringify(file));
-}
-console.log(JSON.stringify({ ...report, changed: report.changed.length }));
+if (!DRY) fs.writeFileSync('names3.json', JSON.stringify(file));
+console.log(JSON.stringify({ ...report, changed: report.changed.length, wordsDiffer: report.wordsDiffer.length, missingClubs: report.missingClubs.length }));
+console.log(report.changed.slice(0, 40).map((x) => `${x.en} | ${x.old} -> ${x.ar} (${x.how})`).join('\n'));
