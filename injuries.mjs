@@ -1,6 +1,6 @@
 // إصابات وإيقافات الدوري السعودي: تُجلب كل بضع ساعات من صفحات الأندية (بيانات منظمة JSON-LD) وتُحفظ في inj.json
 import fs from 'fs';
-const SLUGS = ['al-hilal','al-nassr','al-ittihad','al-ahli','al-qadsiah','al-ettifaq','al-shabab','al-taawoun','al-fateh','al-fayha','al-khaleej','al-kholood','al-okhdood','al-riyadh','al-wehda','damac-fc','neom-sc','al-najma','al-hazem','al-orobah','al-akhdoud','al-raed','al-ahli-saudi','al-hilal-sfc','al-nassr-fc'];
+const SLUGS = ['al-hilal','al-nassr','al-ittihad','al-ahli','al-qadsiah','al-ettifaq','al-shabab','al-taawoun','al-fateh','al-fayha','al-khaleej','al-kholood','al-riyadh','neom-sc','al-hazm','al-hazem','abha','al-faisaly','al-diriyah','diriyah','al-okhdood','al-akhdoud','al-wehda','damac-fc','al-najma','al-orobah','al-raed'];
 const H = { 'user-agent': 'Mozilla/5.0 (compatible; FTBot/1.0)', 'accept-language': 'en' };
 const out = { _ts: Date.now(), teams: {}, failed: {} };
 for (const slug of SLUGS) {
