@@ -14,6 +14,11 @@
   "clusters": [],
   "ok": false
  },
+ "أحمد خير": {
+  "cands": 0,
+  "clusters": [],
+  "ok": false
+ },
  "أحمد سوكو": {
   "cands": 0,
   "clusters": [],
@@ -29,16 +34,21 @@
   "clusters": [],
   "ok": false
  },
- "بلال علام": {
+ "جابر المري": {
   "cands": 1,
   "clusters": [
    [
-    "zamalektoday.com"
+    "m.apkpure.com"
    ]
   ],
   "ok": false
  },
  "حازم عبد السلام": {
+  "cands": 0,
+  "clusters": [],
+  "ok": false
+ },
+ "حازم عبدالسلام": {
   "cands": 0,
   "clusters": [],
   "ok": false
@@ -69,20 +79,11 @@
   "ok": false
  },
  "سمير المعيرفي": {
-  "cands": 3,
-  "clusters": [
-   [
-    "news.miralnews.com"
-   ]
-  ],
-  "ok": false
- },
- "سمير اليعقوبي": {
   "cands": 0,
   "clusters": [],
   "ok": false
  },
- "طارق الملا": {
+ "سمير اليعقوبي": {
   "cands": 0,
   "clusters": [],
   "ok": false
@@ -123,12 +124,8 @@
   "ok": false
  },
  "عبد الله الغامدي": {
-  "cands": 3,
-  "clusters": [
-   [
-    "eremnews.com"
-   ]
-  ],
+  "cands": 0,
+  "clusters": [],
   "ok": false
  },
  "عبد الله المحيسن": {
@@ -154,8 +151,12 @@
   "ok": false
  },
  "عبدالله الشهري": {
-  "cands": 0,
-  "clusters": [],
+  "cands": 3,
+  "clusters": [
+   [
+    "shazam.com"
+   ]
+  ],
   "ok": false
  },
  "عبدالله المحيسن": {
@@ -197,13 +198,21 @@
   "ok": false
  },
  "فهد الدريبي": {
-  "cands": 0,
-  "clusters": [],
+  "cands": 3,
+  "clusters": [
+   [
+    "fadvisor.net"
+   ]
+  ],
   "ok": false
  },
  "فهد عريشي": {
-  "cands": 0,
-  "clusters": [],
+  "cands": 3,
+  "clusters": [
+   [
+    "alphabeta.argaam.com"
+   ]
+  ],
   "ok": false
  },
  "فيصل الهندي": {
@@ -247,7 +256,7 @@
   "ok": false
  },
  "محمد الشامسي": {
-  "cands": 9,
+  "cands": 13,
   "clusters": [
    [
     "albayan.ae"
@@ -257,6 +266,12 @@
    ],
    [
     "emaratalyoum.com"
+   ],
+   [
+    "albayan.ae"
+   ],
+   [
+    "mbrf.ae"
    ],
    [
     "emaratalyoum.com"
@@ -279,6 +294,11 @@
   "clusters": [],
   "ok": false
  },
+ "محمد معنوزة": {
+  "cands": 0,
+  "clusters": [],
+  "ok": false
+ },
  "محمد نضال": {
   "cands": 0,
   "clusters": [],
@@ -290,6 +310,11 @@
   "ok": false
  },
  "مصطفى العلوان": {
+  "cands": 0,
+  "clusters": [],
+  "ok": false
+ },
+ "مصطفى ناظم": {
   "cands": 0,
   "clusters": [],
   "ok": false
@@ -314,12 +339,22 @@
   "clusters": [],
   "ok": false
  },
+ "نور الدين أيت علي": {
+  "cands": 0,
+  "clusters": [],
+  "ok": false
+ },
  "نوفل باشي": {
   "cands": 0,
   "clusters": [],
   "ok": false
  },
  "هامر الخوذيري": {
+  "cands": 0,
+  "clusters": [],
+  "ok": false
+ },
+ "هاني الشهري": {
   "cands": 0,
   "clusters": [],
   "ok": false
