@@ -39,11 +39,13 @@
 ماهر المصطفى {'cands': 0, 'clusters': [], 'ok': False}
 مةسى عيد {'cands': 0, 'clusters': [], 'ok': False}
 محمد أبو كبدة {'cands': 0, 'clusters': [], 'ok': False}
+محمد أبوكبدة {'cands': 0, 'clusters': [], 'ok': False}
 محمد الخامسي {'cands': 0, 'clusters': [], 'ok': False}
 محمد الشاذلي {'cands': 0, 'clusters': [], 'ok': False}
-محمد الشامسي {'cands': 13, 'clusters': [['albayan.ae'], ['emaratalyoum.com'], ['emaratalyoum.com'], ['albayan.ae'], ['mbrf.ae'], ['emaratalyoum.com']], 'ok': False}
+محمد الشامسي {'cands': 12, 'clusters': [['albayan.ae'], ['emaratalyoum.com'], ['emaratalyoum.com'], ['mbrf.ae'], ['albayan.ae'], ['emaratalyoum.com']], 'ok': False}
 محمد الكواليني {'cands': 0, 'clusters': [], 'ok': False}
 محمد اليعقوبي {'cands': 0, 'clusters': [], 'ok': False}
+محمد محمود عفيفي {'cands': 0, 'clusters': [], 'ok': False}
 محمد مصباح {'cands': 0, 'clusters': [], 'ok': False}
 محمد معنوزة {'cands': 0, 'clusters': [], 'ok': False}
 محمد نضال {'cands': 0, 'clusters': [], 'ok': False}

@@ -245,6 +245,11 @@
   "clusters": [],
   "ok": false
  },
+ "محمد أبوكبدة": {
+  "cands": 0,
+  "clusters": [],
+  "ok": false
+ },
  "محمد الخامسي": {
   "cands": 0,
   "clusters": [],
@@ -256,7 +261,7 @@
   "ok": false
  },
  "محمد الشامسي": {
-  "cands": 13,
+  "cands": 12,
   "clusters": [
    [
     "albayan.ae"
@@ -268,10 +273,10 @@
     "emaratalyoum.com"
    ],
    [
-    "albayan.ae"
+    "mbrf.ae"
    ],
    [
-    "mbrf.ae"
+    "albayan.ae"
    ],
    [
     "emaratalyoum.com"
@@ -285,6 +290,11 @@
   "ok": false
  },
  "محمد اليعقوبي": {
+  "cands": 0,
+  "clusters": [],
+  "ok": false
+ },
+ "محمد محمود عفيفي": {
   "cands": 0,
   "clusters": [],
   "ok": false
