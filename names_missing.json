@@ -1,6 +1,91 @@
 {
- "updated": "2026-12-14T20:01:25.396Z",
+ "updated": "2026-12-15T22:06:27.816Z",
  "note": "names with no Arabic yet; translate weekly, see NAMES_WEEKLY.md",
- "players": [],
+ "players": [
+  {
+   "n": "Abha",
+   "first": "2026-12-15"
+  },
+  {
+   "n": "Al Ahli",
+   "first": "2026-12-15"
+  },
+  {
+   "n": "Al Diriyah",
+   "first": "2026-12-15"
+  },
+  {
+   "n": "Al Ettifaq",
+   "first": "2026-12-15"
+  },
+  {
+   "n": "Al Faisaly",
+   "first": "2026-12-15"
+  },
+  {
+   "n": "Al Fateh",
+   "first": "2026-12-15"
+  },
+  {
+   "n": "Al Fayha",
+   "first": "2026-12-15"
+  },
+  {
+   "n": "Al Hazem",
+   "first": "2026-12-15"
+  },
+  {
+   "n": "Al Hilal",
+   "first": "2026-12-15"
+  },
+  {
+   "n": "Al Ittihad",
+   "first": "2026-12-15"
+  },
+  {
+   "n": "Al Khaleej",
+   "first": "2026-12-15"
+  },
+  {
+   "n": "Al Kholood",
+   "first": "2026-12-15"
+  },
+  {
+   "n": "Al Nassr",
+   "first": "2026-12-15"
+  },
+  {
+   "n": "Al Qadsiah",
+   "first": "2026-12-15"
+  },
+  {
+   "n": "Al Riyadh",
+   "first": "2026-12-15"
+  },
+  {
+   "n": "Al Shabab",
+   "first": "2026-12-15"
+  },
+  {
+   "n": "Al Taawoun",
+   "first": "2026-12-15"
+  },
+  {
+   "n": "Basel Al Abadi",
+   "first": "2026-12-15"
+  },
+  {
+   "n": "Joan Mascaró Amer",
+   "first": "2026-12-15"
+  },
+  {
+   "n": "Neom SC",
+   "first": "2026-12-15"
+  },
+  {
+   "n": "Sultan Salem Al-Dossary",
+   "first": "2026-12-15"
+  }
+ ],
  "clubs": []
 }
