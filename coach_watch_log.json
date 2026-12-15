@@ -1,5 +1,5 @@
 {
- "t": "2026-12-14T14:45:32.638357",
+ "t": "2026-12-15T11:54:42.567279",
  "seen": [
   {
    "club": "Al Ittihad",
@@ -10,6 +10,14 @@
    ]
   },
   {
+   "club": "Liverpool",
+   "type": "sack",
+   "n": 1,
+   "hosts": [
+    "mirror.co.uk"
+   ]
+  },
+  {
    "club": "Napoli",
    "type": "sack",
    "n": 1,
@@ -20,15 +28,24 @@
   {
    "club": "Stade Rennais",
    "type": "hire",
-   "n": 2,
+   "n": 3,
    "hosts": [
     "footmercato.net",
-    "ouest-france.fr"
+    "ouest-france.fr",
+    "reuters.com"
    ]
   }
  ],
  "eu": [
   {
+   "club": "Liverpool",
+   "type": "sack",
+   "n": 1,
+   "hosts": [
+    "mirror.co.uk"
+   ]
+  },
+  {
    "club": "Napoli",
    "type": "sack",
    "n": 1,
@@ -39,10 +56,11 @@
   {
    "club": "Stade Rennais",
    "type": "hire",
-   "n": 2,
+   "n": 3,
    "hosts": [
     "footmercato.net",
-    "ouest-france.fr"
+    "ouest-france.fr",
+    "reuters.com"
    ]
   }
  ]
