@@ -64,7 +64,6 @@
  "playersN": 467,
  "noImg": [
   "RC Strasbourg Alsace:Genesis Antwi",
-  "RC Strasbourg Alsace:Hermann Malonga",
   "RC Strasbourg Alsace:Pape Demba Diop",
   "LOSC Lille:Zadig Lanssade",
   "LOSC Lille:Thomas Sajous",
@@ -99,7 +98,7 @@
   "FC Lorient:Samir Haribou",
   "Paris FC:Ibrahim Meite"
  ],
- "noImgN": 35,
+ "noImgN": 34,
  "failed": [],
  "shared": [
   "Anis Soubeir",
@@ -130,13 +129,13 @@
   "Ruben Lomet",
   "Noé Le Page",
   "Younes Idder",
-  "Mathis Clement",
   "David Boly",
+  "Mathis Clement",
   "Adam Mouak",
   "Arthur Bar",
   "Antoine Valero",
-  "Mohamed Lamine Baradji",
   "Ugo Lamare El Kadmiri",
+  "Mohamed Lamine Baradji",
   "Rayan Ouro Bang Na",
   "Hilan Hamzaoui Slimani",
   "Ibrahim Gomis",
