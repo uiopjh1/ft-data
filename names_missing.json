@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T11:36:11.168Z",
+ "updated": "2026-12-16T11:41:38.649Z",
  "note": "names with no Arabic yet; translate weekly, see NAMES_WEEKLY.md",
  "players": [
   {
@@ -72,10 +72,6 @@
   },
   {
    "n": "Neom SC",
-   "first": "2026-12-15"
-  },
-  {
-   "n": "Sultan Salem Al-Dossary",
    "first": "2026-12-15"
   }
  ],
