@@ -1,14 +1,6 @@
 {
- "t": "2026-12-17T03:26:59.362571",
+ "t": "2026-12-17T10:25:57.152016",
  "seen": [
-  {
-   "club": "Al Ittihad",
-   "type": "sack",
-   "n": 1,
-   "hosts": [
-    "goal.com"
-   ]
-  },
   {
    "club": "Al Shabab",
    "type": "sack",
@@ -52,14 +44,6 @@
    ]
   },
   {
-   "club": "Athletic Club",
-   "type": "hire",
-   "n": 1,
-   "hosts": [
-    "nytimes.com"
-   ]
-  },
-  {
    "club": "Napoli",
    "type": "sack",
    "n": 1,
@@ -68,13 +52,19 @@
    ]
   },
   {
+   "club": "Juventus",
+   "type": "sack",
+   "n": 1,
+   "hosts": [
+    "calciomercato.com"
+   ]
+  },
+  {
    "club": "Stade Rennais",
    "type": "hire",
-   "n": 4,
+   "n": 2,
    "hosts": [
-    "footmercato.net",
     "lequipe.fr",
-    "ouest-france.fr",
     "reuters.com"
    ]
   }
@@ -115,14 +105,6 @@
    ]
   },
   {
-   "club": "Athletic Club",
-   "type": "hire",
-   "n": 1,
-   "hosts": [
-    "nytimes.com"
-   ]
-  },
-  {
    "club": "Napoli",
    "type": "sack",
    "n": 1,
@@ -131,13 +113,19 @@
    ]
   },
   {
+   "club": "Juventus",
+   "type": "sack",
+   "n": 1,
+   "hosts": [
+    "calciomercato.com"
+   ]
+  },
+  {
    "club": "Stade Rennais",
    "type": "hire",
-   "n": 4,
+   "n": 2,
    "hosts": [
-    "footmercato.net",
     "lequipe.fr",
-    "ouest-france.fr",
     "reuters.com"
    ]
   }
