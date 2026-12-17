@@ -61,17 +61,18 @@
    }
   }
  ],
- "playersN": 467,
+ "playersN": 471,
  "noImg": [
   "RC Strasbourg Alsace:Genesis Antwi",
   "RC Strasbourg Alsace:Pape Demba Diop",
-  "LOSC Lille:Zadig Lanssade",
   "LOSC Lille:Thomas Sajous",
+  "LOSC Lille:Zadig Lanssade",
   "LOSC Lille:Yéli Traoré",
   "LOSC Lille:Dorinel Angel Yondjo Matah",
   "Toulouse FC:Théo Collin",
   "Toulouse FC:Niko Sigur",
   "Toulouse FC:Aymen Amaaouch",
+  "Toulouse FC:Wassim Dardake",
   "AJ Auxerre:Mohamed Coulibaly",
   "AJ Auxerre:Salimou Danfakha",
   "AJ Auxerre:Youssef Khoudda",
@@ -98,7 +99,7 @@
   "FC Lorient:Samir Haribou",
   "Paris FC:Ibrahim Meite"
  ],
- "noImgN": 34,
+ "noImgN": 35,
  "failed": [],
  "shared": [
   "Anis Soubeir",
@@ -129,15 +130,16 @@
   "Ruben Lomet",
   "Noé Le Page",
   "Younes Idder",
+  "Axel Koukaba",
   "David Boly",
-  "Mathis Clement",
   "Adam Mouak",
-  "Arthur Bar",
   "Antoine Valero",
+  "Arthur Bar",
   "Ugo Lamare El Kadmiri",
+  "Mathis Clement",
   "Mohamed Lamine Baradji",
-  "Rayan Ouro Bang Na",
   "Hilan Hamzaoui Slimani",
+  "Rayan Ouro Bang Na",
   "Ibrahim Gomis",
   "Anis Doubal"
  ],
@@ -182,7 +184,7 @@
    "slug": "toulouse",
    "en": "Toulouse FC Toulouse",
    "ar": "",
-   "n": 24
+   "n": 28
   },
   {
    "slug": "auxerre",
