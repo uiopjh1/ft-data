@@ -1,5 +1,5 @@
 {
- "t": "2026-12-17T10:25:57.152016",
+ "t": "2026-12-17T16:51:03.457806",
  "seen": [
   {
    "club": "Al Shabab",
@@ -62,10 +62,9 @@
   {
    "club": "Stade Rennais",
    "type": "hire",
-   "n": 2,
+   "n": 1,
    "hosts": [
-    "lequipe.fr",
-    "reuters.com"
+    "lequipe.fr"
    ]
   }
  ],
@@ -123,10 +122,9 @@
   {
    "club": "Stade Rennais",
    "type": "hire",
-   "n": 2,
+   "n": 1,
    "hosts": [
-    "lequipe.fr",
-    "reuters.com"
+    "lequipe.fr"
    ]
   }
  ]
