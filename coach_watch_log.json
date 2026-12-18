@@ -1,5 +1,5 @@
 {
- "t": "2026-12-18T12:19:16.747080",
+ "t": "2026-12-18T17:49:37.841243",
  "seen": [
   {
    "club": "Al Shabab",
@@ -28,18 +28,18 @@
   {
    "club": "Arsenal",
    "type": "hire",
-   "n": 1,
+   "n": 3,
    "hosts": [
-    "nytimes.com"
+    "sports.yahoo.com",
+    "nytimes.com",
+    "ca.sports.yahoo.com"
    ]
   },
   {
    "club": "Málaga",
    "type": "hire",
-   "n": 3,
+   "n": 1,
    "hosts": [
-    "elpais.com",
-    "marca.com",
     "es-us.noticias.yahoo.com"
    ]
   },
@@ -49,22 +49,6 @@
    "n": 1,
    "hosts": [
     "gazzetta.it"
-   ]
-  },
-  {
-   "club": "Juventus",
-   "type": "sack",
-   "n": 1,
-   "hosts": [
-    "calciomercato.com"
-   ]
-  },
-  {
-   "club": "Stade Rennais",
-   "type": "hire",
-   "n": 1,
-   "hosts": [
-    "lequipe.fr"
    ]
   }
  ],
@@ -88,18 +72,18 @@
   {
    "club": "Arsenal",
    "type": "hire",
-   "n": 1,
+   "n": 3,
    "hosts": [
-    "nytimes.com"
+    "sports.yahoo.com",
+    "nytimes.com",
+    "ca.sports.yahoo.com"
    ]
   },
   {
    "club": "Málaga",
    "type": "hire",
-   "n": 3,
+   "n": 1,
    "hosts": [
-    "elpais.com",
-    "marca.com",
     "es-us.noticias.yahoo.com"
    ]
   },
@@ -109,22 +93,6 @@
    "n": 1,
    "hosts": [
     "gazzetta.it"
-   ]
-  },
-  {
-   "club": "Juventus",
-   "type": "sack",
-   "n": 1,
-   "hosts": [
-    "calciomercato.com"
-   ]
-  },
-  {
-   "club": "Stade Rennais",
-   "type": "hire",
-   "n": 1,
-   "hosts": [
-    "lequipe.fr"
    ]
   }
  ]
