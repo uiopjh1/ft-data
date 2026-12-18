@@ -38,7 +38,7 @@
   {
    "name": "MLS",
    "id": 130,
-   "teams": 180
+   "teams": 240
   },
   {
    "name": "Championship",
@@ -53,7 +53,7 @@
   {
    "name": "Brasileirao",
    "id": 268,
-   "teams": 80
+   "teams": 100
   },
   {
    "name": "Liga Profesional",
@@ -101,7 +101,7 @@
   "Oman",
   "Bahrain"
  ],
- "total": 8769,
+ "total": 8767,
  "bad": 1130,
  "placeholders": 0
 }
