@@ -1,5 +1,5 @@
 {
- "t": "2026-12-18T05:48:14.940289",
+ "t": "2026-12-18T12:19:16.747080",
  "seen": [
   {
    "club": "Al Shabab",
@@ -7,6 +7,14 @@
    "n": 1,
    "hosts": [
     "aawsat.com"
+   ]
+  },
+  {
+   "club": "Leeds United",
+   "type": "sack",
+   "n": 1,
+   "hosts": [
+    "fourfourtwo.com"
    ]
   },
   {
@@ -61,6 +69,14 @@
   }
  ],
  "eu": [
+  {
+   "club": "Leeds United",
+   "type": "sack",
+   "n": 1,
+   "hosts": [
+    "fourfourtwo.com"
+   ]
+  },
   {
    "club": "Manchester United",
    "type": "sack",
