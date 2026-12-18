@@ -1,6 +1,6 @@
 {
  "steps": [],
- "pageLen": 294119,
+ "pageLen": 294116,
  "season": "2026",
  "teams": 20,
  "sub": "laliga-easports-2026",
@@ -25,6 +25,7 @@
   "rc-celta:Driouech",
   "rc-celta:Ribes",
   "rc-celta:Milla",
+  "rc-celta:Vladimir",
   "d-alaves:Valentini",
   "d-alaves:M. De Aramaiona",
   "elche-c-f:Revivo",
@@ -44,8 +45,7 @@
   "getafe-cf:M. Achraf",
   "getafe-cf:J. Martínez",
   "getafe-cf:Danfakha",
-  "getafe-cf:Mady M",
-  "getafe-cf:B. Gassama"
+  "getafe-cf:Mady M"
  ],
  "playersN": 600,
  "silhouettes": [
