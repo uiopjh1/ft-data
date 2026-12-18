@@ -1,5 +1,5 @@
 {
- "t": "2026-12-18T17:49:37.841243",
+ "t": "2026-12-18T21:45:11.119781",
  "seen": [
   {
    "club": "Al Shabab",
@@ -28,19 +28,9 @@
   {
    "club": "Arsenal",
    "type": "hire",
-   "n": 3,
-   "hosts": [
-    "sports.yahoo.com",
-    "nytimes.com",
-    "ca.sports.yahoo.com"
-   ]
-  },
-  {
-   "club": "Málaga",
-   "type": "hire",
    "n": 1,
    "hosts": [
-    "es-us.noticias.yahoo.com"
+    "sports.yahoo.com"
    ]
   },
   {
@@ -49,6 +39,14 @@
    "n": 1,
    "hosts": [
     "gazzetta.it"
+   ]
+  },
+  {
+   "club": "Stade Rennais",
+   "type": "hire",
+   "n": 1,
+   "hosts": [
+    "footmercato.net"
    ]
   }
  ],
@@ -72,19 +70,9 @@
   {
    "club": "Arsenal",
    "type": "hire",
-   "n": 3,
-   "hosts": [
-    "sports.yahoo.com",
-    "nytimes.com",
-    "ca.sports.yahoo.com"
-   ]
-  },
-  {
-   "club": "Málaga",
-   "type": "hire",
    "n": 1,
    "hosts": [
-    "es-us.noticias.yahoo.com"
+    "sports.yahoo.com"
    ]
   },
   {
@@ -93,6 +81,14 @@
    "n": 1,
    "hosts": [
     "gazzetta.it"
+   ]
+  },
+  {
+   "club": "Stade Rennais",
+   "type": "hire",
+   "n": 1,
+   "hosts": [
+    "footmercato.net"
    ]
   }
  ]
