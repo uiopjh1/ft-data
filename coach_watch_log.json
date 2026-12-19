@@ -1,5 +1,5 @@
 {
- "t": "2026-12-19T01:05:35.140973",
+ "t": "2026-12-19T06:50:08.844733",
  "seen": [
   {
    "club": "Al Shabab",
@@ -20,6 +20,22 @@
   {
    "club": "Manchester United",
    "type": "sack",
+   "n": 1,
+   "hosts": [
+    "sports.yahoo.com"
+   ]
+  },
+  {
+   "club": "Nottingham Forest",
+   "type": "sack",
+   "n": 1,
+   "hosts": [
+    "premierleague.com"
+   ]
+  },
+  {
+   "club": "Arsenal",
+   "type": "hire",
    "n": 1,
    "hosts": [
     "sports.yahoo.com"
@@ -54,6 +70,22 @@
   {
    "club": "Manchester United",
    "type": "sack",
+   "n": 1,
+   "hosts": [
+    "sports.yahoo.com"
+   ]
+  },
+  {
+   "club": "Nottingham Forest",
+   "type": "sack",
+   "n": 1,
+   "hosts": [
+    "premierleague.com"
+   ]
+  },
+  {
+   "club": "Arsenal",
+   "type": "hire",
    "n": 1,
    "hosts": [
     "sports.yahoo.com"
