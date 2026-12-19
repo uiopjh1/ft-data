@@ -61,7 +61,7 @@
    }
   }
  ],
- "playersN": 471,
+ "playersN": 472,
  "noImg": [
   "RC Strasbourg Alsace:Genesis Antwi",
   "RC Strasbourg Alsace:Pape Demba Diop",
@@ -70,17 +70,21 @@
   "LOSC Lille:Yéli Traoré",
   "LOSC Lille:Dorinel Angel Yondjo Matah",
   "Toulouse FC:Théo Collin",
+  "Toulouse FC:Michael Akinjogunla",
   "Toulouse FC:Niko Sigur",
   "Toulouse FC:Aymen Amaaouch",
   "Toulouse FC:Wassim Dardake",
-  "AJ Auxerre:Salimou Danfakha",
   "AJ Auxerre:Mohamed Coulibaly",
+  "AJ Auxerre:Salimou Danfakha",
   "AJ Auxerre:Youssef Khoudda",
   "Le Mans FC:Lenny Videira",
   "Le Mans FC:Adnane Kharroubi",
+  "OGC Nice:Abdelhak Idder",
   "OGC Nice:Nassim Laarej",
   "OGC Nice:Alidu Seidu",
   "Angers SCO:Ianis Sacko",
+  "Angers SCO:Alix Hugon",
+  "Angers SCO:Abdine Toholin",
   "Angers SCO:Jules Bouffandeau",
   "Angers SCO:Mamadou Diallo",
   "Stade Brestois 29:Evan Mailly",
@@ -98,7 +102,7 @@
   "FC Lorient:Samir Haribou",
   "Paris FC:Ibrahim Meite"
  ],
- "noImgN": 34,
+ "noImgN": 38,
  "failed": [],
  "shared": [
   "Anis Soubeir",
@@ -128,6 +132,7 @@
   "Florian Truffert",
   "Ayanda Sishuba",
   "Ruben Lomet",
+  "Thâo Mouapa",
   "Noé Le Page",
   "Younes Idder",
   "Axel Koukaba",
@@ -136,12 +141,12 @@
   "Arthur Bar",
   "Antoine Valero",
   "Ugo Lamare El Kadmiri",
+  "Mohamed Lamine Baradji",
+  "Mathis Clement",
   "Rayan Ouro Bang Na",
   "Hilan Hamzaoui Slimani",
-  "Anis Doubal",
   "Ibrahim Gomis",
-  "Mathis Clement",
-  "Mohamed Lamine Baradji"
+  "Anis Doubal"
  ],
  "teams": [
   {
@@ -238,7 +243,7 @@
    "slug": "lorient",
    "en": "FC Lorient Lorient",
    "ar": "",
-   "n": 27
+   "n": 28
   },
   {
    "slug": "monaco",
