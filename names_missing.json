@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:43:43.378Z",
+ "updated": "2026-12-19T08:31:20.110Z",
  "note": "names with no Arabic yet; translate weekly, see NAMES_WEEKLY.md",
  "players": [
   {
@@ -89,6 +89,18 @@
   {
    "n": "Nadjib Souazara Anzizi",
    "first": "2026-12-17"
+  },
+  {
+   "n": "Mathys Jean-Marie",
+   "first": "2026-12-18"
+  },
+  {
+   "n": "Mojtba Al Shaqaq",
+   "first": "2026-12-18"
+  },
+  {
+   "n": "Seydou N'To Sanogo",
+   "first": "2026-12-18"
   }
  ],
  "clubs": [
@@ -199,6 +211,106 @@
   {
    "n": "Reipertswiller",
    "first": "2026-12-17"
+  },
+  {
+   "n": "US Concarneau",
+   "first": "2026-12-18"
+  },
+  {
+   "n": "US Feurs",
+   "first": "2026-12-18"
+  },
+  {
+   "n": "Sable Sur Sarthe",
+   "first": "2026-12-18"
+  },
+  {
+   "n": "Riviera FC",
+   "first": "2026-12-18"
+  },
+  {
+   "n": "ESA Linas-Montlhéry",
+   "first": "2026-12-18"
+  },
+  {
+   "n": "Club Franciscain",
+   "first": "2026-12-18"
+  },
+  {
+   "n": "Le Poiré-sur-Vie",
+   "first": "2026-12-18"
+  },
+  {
+   "n": "St Pryvé St Hilaire FC",
+   "first": "2026-12-18"
+  },
+  {
+   "n": "CS Sedan",
+   "first": "2026-12-18"
+  },
+  {
+   "n": "Epernay",
+   "first": "2026-12-18"
+  },
+  {
+   "n": "FCF La Neuvillette-Jamin",
+   "first": "2026-12-18"
+  },
+  {
+   "n": "US Cosne",
+   "first": "2026-12-18"
+  },
+  {
+   "n": "Stade Lavallois",
+   "first": "2026-12-18"
+  },
+  {
+   "n": "Al-Bateen",
+   "first": "2026-12-18"
+  },
+  {
+   "n": "Blue Star FC",
+   "first": "2026-12-18"
+  },
+  {
+   "n": "Al-Qaisumah",
+   "first": "2026-12-18"
+  },
+  {
+   "n": "Al-Huora",
+   "first": "2026-12-18"
+  },
+  {
+   "n": "Al-Dahab",
+   "first": "2026-12-18"
+  },
+  {
+   "n": "Al-Rawdah",
+   "first": "2026-12-18"
+  },
+  {
+   "n": "Al-Washm",
+   "first": "2026-12-18"
+  },
+  {
+   "n": "Al-Entsar",
+   "first": "2026-12-18"
+  },
+  {
+   "n": "Al-Sahel",
+   "first": "2026-12-18"
+  },
+  {
+   "n": "Al-Taraji",
+   "first": "2026-12-18"
+  },
+  {
+   "n": "Afif",
+   "first": "2026-12-18"
+  },
+  {
+   "n": "Tuwaiq FC",
+   "first": "2026-12-18"
   }
  ]
 }
