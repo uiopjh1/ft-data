@@ -1,14 +1,6 @@
 {
- "t": "2026-12-19T06:50:08.844733",
+ "t": "2026-12-19T13:01:17.351666",
  "seen": [
-  {
-   "club": "Al Shabab",
-   "type": "sack",
-   "n": 1,
-   "hosts": [
-    "aawsat.com"
-   ]
-  },
   {
    "club": "Leeds United",
    "type": "sack",
@@ -47,14 +39,6 @@
    "n": 1,
    "hosts": [
     "gazzetta.it"
-   ]
-  },
-  {
-   "club": "Stade Rennais",
-   "type": "hire",
-   "n": 1,
-   "hosts": [
-    "footmercato.net"
    ]
   }
  ],
@@ -97,14 +81,6 @@
    "n": 1,
    "hosts": [
     "gazzetta.it"
-   ]
-  },
-  {
-   "club": "Stade Rennais",
-   "type": "hire",
-   "n": 1,
-   "hosts": [
-    "footmercato.net"
    ]
   }
  ]
