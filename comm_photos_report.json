@@ -30,15 +30,10 @@
   "ok": false
  },
  "بكر علوان": {
-  "cands": 0,
-  "clusters": [],
-  "ok": false
- },
- "جابر المري": {
   "cands": 1,
   "clusters": [
    [
-    "m.apkpure.com"
+    "taiztime.com"
    ]
   ],
   "ok": false
@@ -129,8 +124,11 @@
   "ok": false
  },
  "عبد الله المحيسن": {
-  "cands": 2,
+  "cands": 3,
   "clusters": [
+   [
+    "ok.ru"
+   ],
    [
     "aawsat.com"
    ],
@@ -146,15 +144,10 @@
   "ok": false
  },
  "عبدالله السعدي": {
-  "cands": 0,
-  "clusters": [],
-  "ok": false
- },
- "عبدالله الشهري": {
-  "cands": 3,
+  "cands": 2,
   "clusters": [
    [
-    "shazam.com"
+    "aletihad.ae"
    ]
   ],
   "ok": false
@@ -226,8 +219,12 @@
   "ok": false
  },
  "مؤمن حسن": {
-  "cands": 0,
-  "clusters": [],
+  "cands": 1,
+  "clusters": [
+   [
+    "dotmsr.com"
+   ]
+  ],
   "ok": false
  },
  "ماهر المصطفى": {
@@ -256,18 +253,19 @@
   "ok": false
  },
  "محمد الشاذلي": {
-  "cands": 0,
-  "clusters": [],
+  "cands": 2,
+  "clusters": [
+   [
+    "vetogate.com"
+   ]
+  ],
   "ok": false
  },
  "محمد الشامسي": {
-  "cands": 12,
+  "cands": 11,
   "clusters": [
    [
     "albayan.ae"
-   ],
-   [
-    "emaratalyoum.com"
    ],
    [
     "emaratalyoum.com"
@@ -277,6 +275,9 @@
    ],
    [
     "albayan.ae"
+   ],
+   [
+    "emaratalyoum.com"
    ],
    [
     "emaratalyoum.com"
