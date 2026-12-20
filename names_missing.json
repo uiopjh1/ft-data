@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:31:20.110Z",
+ "updated": "2026-12-20T08:43:44.824Z",
  "note": "names with no Arabic yet; translate weekly, see NAMES_WEEKLY.md",
  "players": [
   {
@@ -101,6 +101,14 @@
   {
    "n": "Seydou N'To Sanogo",
    "first": "2026-12-18"
+  },
+  {
+   "n": "Abdulrahman Nabza",
+   "first": "2026-12-19"
+  },
+  {
+   "n": "Samer Al-Marwani",
+   "first": "2026-12-19"
   }
  ],
  "clubs": [
@@ -311,6 +319,10 @@
   {
    "n": "Tuwaiq FC",
    "first": "2026-12-18"
+  },
+  {
+   "n": "Dorados de Sinaloa",
+   "first": "2026-12-19"
   }
  ]
 }
