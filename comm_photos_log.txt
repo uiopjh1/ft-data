@@ -25,7 +25,7 @@
 عبد الله المحيسن {'cands': 3, 'clusters': [['ok.ru'], ['aawsat.com'], ['aawsat.com']], 'ok': False}
 عبدالعزيز السبر {'cands': 0, 'clusters': [], 'ok': False}
 عبدالله السعدي {'cands': 2, 'clusters': [['aletihad.ae']], 'ok': False}
-عبدالله المحيسن {'cands': 3, 'clusters': [['alarabiya.net'], ['alriyadh.com']], 'ok': False}
+عبدالله المحيسن {'cands': 2, 'clusters': [['alriyadh.com']], 'ok': False}
 عصام عبده {'cands': 3, 'clusters': [['ar.m.wikipedia.org']], 'ok': False}
 عيسى الحربي {'cands': 0, 'clusters': [], 'ok': False}
 غازي العمري {'cands': 4, 'clusters': [['shazam.com'], ['urlebird.com']], 'ok': False}
@@ -33,7 +33,7 @@
 فهد عريشي {'cands': 3, 'clusters': [['alphabeta.argaam.com']], 'ok': False}
 فيصل الهندي {'cands': 0, 'clusters': [], 'ok': False}
 لم يعلن {'cands': 0, 'clusters': [], 'ok': False}
-مؤمن حسن {'cands': 1, 'clusters': [['dotmsr.com']], 'ok': False}
+مؤمن حسن {'cands': 0, 'clusters': [], 'ok': False}
 ماهر المصطفى {'cands': 0, 'clusters': [], 'ok': False}
 مةسى عيد {'cands': 0, 'clusters': [], 'ok': False}
 محمد أبو كبدة {'cands': 0, 'clusters': [], 'ok': False}
@@ -54,9 +54,3 @@
 منير العتيبي {'cands': 0, 'clusters': [], 'ok': False}
 موسى عيد {'cands': 0, 'clusters': [], 'ok': False}
 نور الدين آيت علي {'cands': 0, 'clusters': [], 'ok': False}
-نور الدين أيت علي {'cands': 0, 'clusters': [], 'ok': False}
-نوفل باشي {'cands': 0, 'clusters': [], 'ok': False}
-هامر الخوذيري {'cands': 0, 'clusters': [], 'ok': False}
-هاني الشهري {'cands': 0, 'clusters': [], 'ok': False}
-هيكل الصغير {'cands': 0, 'clusters': [], 'ok': False}
-يزن اللبابنة {'cands': 0, 'clusters': [], 'ok': False}
