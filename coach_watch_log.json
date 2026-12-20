@@ -1,5 +1,5 @@
 {
- "t": "2026-12-19T23:57:58.505922",
+ "t": "2026-12-20T04:44:23.317415",
  "seen": [
   {
    "club": "Leeds United",
@@ -12,6 +12,14 @@
   {
    "club": "Nottingham Forest",
    "type": "sack",
+   "n": 1,
+   "hosts": [
+    "premierleague.com"
+   ]
+  },
+  {
+   "club": "Crystal Palace",
+   "type": "hire",
    "n": 1,
    "hosts": [
     "premierleague.com"
@@ -38,6 +46,14 @@
   {
    "club": "Nottingham Forest",
    "type": "sack",
+   "n": 1,
+   "hosts": [
+    "premierleague.com"
+   ]
+  },
+  {
+   "club": "Crystal Palace",
+   "type": "hire",
    "n": 1,
    "hosts": [
     "premierleague.com"
