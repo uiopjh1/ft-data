@@ -53,7 +53,7 @@
   {
    "name": "Brasileirao",
    "id": 268,
-   "teams": 100
+   "teams": 80
   },
   {
    "name": "Liga Profesional",
@@ -101,7 +101,7 @@
   "Oman",
   "Bahrain"
  ],
- "total": 8764,
- "bad": 1151,
+ "total": 8735,
+ "bad": 1167,
  "placeholders": 0
 }
