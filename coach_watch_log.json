@@ -1,22 +1,16 @@
 {
- "t": "2026-12-20T20:15:08.005176",
+ "t": "2026-12-20T23:46:44.651263",
  "seen": [
   {
    "club": "Ipswich Town",
    "type": "sack",
-   "n": 3,
+   "n": 5,
    "hosts": [
     "theguardian.com",
     "bbc.com",
-    "nytimes.com"
-   ]
-  },
-  {
-   "club": "Leeds United",
-   "type": "sack",
-   "n": 1,
-   "hosts": [
-    "fourfourtwo.com"
+    "nytimes.com",
+    "independent.co.uk",
+    "telegraph.co.uk"
    ]
   },
   {
@@ -49,6 +43,14 @@
    "n": 1,
    "hosts": [
     "nytimes.com"
+   ]
+  },
+  {
+   "club": "Strasbourg",
+   "type": "sack",
+   "n": 1,
+   "hosts": [
+    "ouest-france.fr"
    ]
   }
  ],
@@ -56,19 +58,13 @@
   {
    "club": "Ipswich Town",
    "type": "sack",
-   "n": 3,
+   "n": 5,
    "hosts": [
     "theguardian.com",
     "bbc.com",
-    "nytimes.com"
-   ]
-  },
-  {
-   "club": "Leeds United",
-   "type": "sack",
-   "n": 1,
-   "hosts": [
-    "fourfourtwo.com"
+    "nytimes.com",
+    "independent.co.uk",
+    "telegraph.co.uk"
    ]
   },
   {
@@ -101,6 +97,14 @@
    "n": 1,
    "hosts": [
     "nytimes.com"
+   ]
+  },
+  {
+   "club": "Strasbourg",
+   "type": "sack",
+   "n": 1,
+   "hosts": [
+    "ouest-france.fr"
    ]
   }
  ]
