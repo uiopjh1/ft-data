@@ -1,6 +1,16 @@
 {
- "t": "2026-12-20T16:00:27.727469",
+ "t": "2026-12-20T20:15:08.005176",
  "seen": [
+  {
+   "club": "Ipswich Town",
+   "type": "sack",
+   "n": 3,
+   "hosts": [
+    "theguardian.com",
+    "bbc.com",
+    "nytimes.com"
+   ]
+  },
   {
    "club": "Leeds United",
    "type": "sack",
@@ -43,6 +53,16 @@
   }
  ],
  "eu": [
+  {
+   "club": "Ipswich Town",
+   "type": "sack",
+   "n": 3,
+   "hosts": [
+    "theguardian.com",
+    "bbc.com",
+    "nytimes.com"
+   ]
+  },
   {
    "club": "Leeds United",
    "type": "sack",

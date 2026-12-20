@@ -1,4 +1,28 @@
 {
- "updated": 1797782472768,
- "items": []
+ "updated": 1797797753330,
+ "items": [
+  {
+   "club": "Ipswich Town",
+   "club_ar": "",
+   "type": "sack",
+   "first": "2026-12-20T19:43:57",
+   "sources": [
+    {
+     "host": "theguardian.com",
+     "title": "Ipswich sack Gary O’Neil after six months with club in Premier League relegation zone - The Guardian",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV01EQ3FJclRxbW1pVmFpaVFMeEkteVphakFKeG9EV3dzZGZKY2xXTVNQaDctTk5IR2RlNmdvVE5JMFM2RFRYSm1tOXJzMkZma1ZMQmRiYmttbGhESG11QVZvVDlKS2RqdTlzS1VCeUFaSWpUeHF5a3BPd0RhS3l4UU50TWo0ZW5QMmc?oc=5"
+    },
+    {
+     "host": "bbc.com",
+     "title": "Ipswich sack manager O'Neil after just six months - BBC",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KWE5GQ196NlpRX1BoX2JzYkl3OFZlak1QT2FlcVJoSTRTTXM3MGYwZXR1SThfTFNpQlZibWJWVVVBQkppQllxa1ppUGlxeS1Da3hzdUpKUTluRnhxa1dZeWttM0xib3FB?oc=5"
+    },
+    {
+     "host": "nytimes.com",
+     "title": "Gary O’Neil sacked by Ipswich Town - The New York Times",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMVZYWjRzMld4UXZCdjgyeWFreUxmWGFKcUpRdzBzLTdhVlhTMFk3Mnp4SnVQZmFyWXNYNVR0dFNwTXRObE94YnNtR3lWR08xRzFCUC1QSmE0M0wzS29fNTR2clU3WmYwU1BkN1FYRnZkeWF0UVNXNlRyT25KMERtenZDR21ZbF8zeVZqVng3Zw?oc=5"
+    }
+   ]
+  }
+ ]
 }
