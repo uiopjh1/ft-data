@@ -1,6 +1,6 @@
 {
  "steps": [],
- "pageLen": 294116,
+ "pageLen": 294120,
  "season": "2026",
  "teams": 20,
  "sub": "laliga-easports-2026",
@@ -26,6 +26,7 @@
   "rc-celta:Ribes",
   "rc-celta:Milla",
   "rc-celta:Vladimir",
+  "rc-celta:Kibet",
   "d-alaves:Valentini",
   "d-alaves:M. De Aramaiona",
   "elche-c-f:Revivo",
@@ -44,10 +45,9 @@
   "getafe-cf:Carvajal",
   "getafe-cf:M. Achraf",
   "getafe-cf:J. Martínez",
-  "getafe-cf:Danfakha",
-  "getafe-cf:Mady M"
+  "getafe-cf:Danfakha"
  ],
- "playersN": 600,
+ "playersN": 601,
  "silhouettes": [
   "villarreal-cf:Cheikh",
   "villarreal-cf:Nizar",
@@ -149,6 +149,7 @@
   "atletico-de-madrid:Koke=32.14",
   "rc-celta:Williot=32.39",
   "rc-celta:P. Durán=32.45",
+  "levante-ud:Roson=32.49",
   "atletico-de-madrid:Cubo=32.51",
   "atletico-de-madrid:Mendoza=32.99",
   "rc-celta:Burcio=33.16",
@@ -190,8 +191,7 @@
   "levante-ud:Nacho Perez=40.74",
   "rayo-vallecano:Kumbulla=40.80",
   "malaga-cf:Martínez=40.92",
-  "real-madrid:Arda Güler=40.97",
-  "levante-ud:A. Primo=40.99"
+  "real-madrid:Arda Güler=40.97"
  ],
  "visualDropped": [
   "real-madrid:Sergio=0.00",
