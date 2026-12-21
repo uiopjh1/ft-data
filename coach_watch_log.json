@@ -1,23 +1,15 @@
 {
- "t": "2026-12-21T12:46:50.502284",
+ "t": "2026-12-21T21:33:57.369693",
  "seen": [
   {
    "club": "Ipswich Town",
    "type": "sack",
    "n": 4,
    "hosts": [
-    "theguardian.com",
     "bbc.com",
+    "theguardian.com",
     "nytimes.com",
-    "telegraph.co.uk"
-   ]
-  },
-  {
-   "club": "Nottingham Forest",
-   "type": "sack",
-   "n": 1,
-   "hosts": [
-    "premierleague.com"
+    "sports.yahoo.com"
    ]
   },
   {
@@ -26,14 +18,6 @@
    "n": 1,
    "hosts": [
     "premierleague.com"
-   ]
-  },
-  {
-   "club": "Arsenal",
-   "type": "hire",
-   "n": 1,
-   "hosts": [
-    "sports.yahoo.com"
    ]
   },
   {
@@ -59,18 +43,10 @@
    "type": "sack",
    "n": 4,
    "hosts": [
-    "theguardian.com",
     "bbc.com",
+    "theguardian.com",
     "nytimes.com",
-    "telegraph.co.uk"
-   ]
-  },
-  {
-   "club": "Nottingham Forest",
-   "type": "sack",
-   "n": 1,
-   "hosts": [
-    "premierleague.com"
+    "sports.yahoo.com"
    ]
   },
   {
@@ -79,14 +55,6 @@
    "n": 1,
    "hosts": [
     "premierleague.com"
-   ]
-  },
-  {
-   "club": "Arsenal",
-   "type": "hire",
-   "n": 1,
-   "hosts": [
-    "sports.yahoo.com"
    ]
   },
   {
