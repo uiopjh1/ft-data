@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T21:34:27.185Z",
+ "updated": "2026-12-21T10:58:01.977Z",
  "source": "uaeproleague.ae (official)",
  "players": [
   {
@@ -1131,6 +1131,15 @@
    "id": "zayed-abdulla-husain-mohamed-naser-fadaq",
    "en": "Zayed Fadaaq",
    "ar": "زايد عبد الله",
+   "nat": "AE",
+   "status": "UAE Citizen",
+   "club": "Al Jazira",
+   "clubSlug": "al-jazira"
+  },
+  {
+   "id": "ahmed-ekramy-mohamed-reda-aly-meshref",
+   "en": "Ahmed Ekramy",
+   "ar": "أحمد اكرامي",
    "nat": "AE",
    "status": "UAE Citizen",
    "club": "Al Jazira",
