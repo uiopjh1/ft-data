@@ -1,15 +1,16 @@
 {
- "t": "2026-12-21T21:33:57.369693",
+ "t": "2026-12-22T03:09:44.145503",
  "seen": [
   {
    "club": "Ipswich Town",
    "type": "sack",
-   "n": 4,
+   "n": 5,
    "hosts": [
     "bbc.com",
     "theguardian.com",
     "nytimes.com",
-    "sports.yahoo.com"
+    "sports.yahoo.com",
+    "premierleague.com"
    ]
   },
   {
@@ -41,12 +42,13 @@
   {
    "club": "Ipswich Town",
    "type": "sack",
-   "n": 4,
+   "n": 5,
    "hosts": [
     "bbc.com",
     "theguardian.com",
     "nytimes.com",
-    "sports.yahoo.com"
+    "sports.yahoo.com",
+    "premierleague.com"
    ]
   },
   {
