@@ -27,7 +27,7 @@ for (let i = 0; i < 4 && !j; i++) {
 if (!j || !Array.isArray(j.players)) throw new Error('names list unavailable');
 
 const have = new Set();
-for (const f of ['names.json', 'names2.json', 'names3.json']) {
+for (const f of ['names_all.json', 'names.json', 'names2.json', 'names3.json']) {
   try {
     const d = JSON.parse(fs.readFileSync(f, 'utf8'));
     Object.keys(d.players || {}).forEach((en) => have.add(norm(en)));
