@@ -58,6 +58,11 @@
   "clusters": [],
   "ok": false
  },
+ "زياد الدكروي": {
+  "cands": 0,
+  "clusters": [],
+  "ok": false
+ },
  "سعود الحريري": {
   "cands": 0,
   "clusters": [],
@@ -119,8 +124,12 @@
   "ok": false
  },
  "عبد الله الغامدي": {
-  "cands": 0,
-  "clusters": [],
+  "cands": 1,
+  "clusters": [
+   [
+    "eremnews.com"
+   ]
+  ],
   "ok": false
  },
  "عبد الله المحيسن": {
@@ -153,11 +162,8 @@
   "ok": false
  },
  "عبدالله المحيسن": {
-  "cands": 3,
+  "cands": 2,
   "clusters": [
-   [
-    "alarabiya.net"
-   ],
    [
     "alriyadh.com"
    ]
