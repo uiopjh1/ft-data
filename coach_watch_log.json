@@ -1,5 +1,5 @@
 {
- "t": "2026-12-22T17:54:26.299060",
+ "t": "2026-12-22T22:52:19.276984",
  "seen": [
   {
    "club": "Ipswich Town",
@@ -7,17 +7,9 @@
    "n": 5,
    "hosts": [
     "theguardian.com",
-    "bbc.com",
     "nytimes.com",
+    "bbc.com",
     "sports.yahoo.com",
-    "premierleague.com"
-   ]
-  },
-  {
-   "club": "Crystal Palace",
-   "type": "hire",
-   "n": 1,
-   "hosts": [
     "premierleague.com"
    ]
   },
@@ -53,17 +45,9 @@
    "n": 5,
    "hosts": [
     "theguardian.com",
-    "bbc.com",
     "nytimes.com",
+    "bbc.com",
     "sports.yahoo.com",
-    "premierleague.com"
-   ]
-  },
-  {
-   "club": "Crystal Palace",
-   "type": "hire",
-   "n": 1,
-   "hosts": [
     "premierleague.com"
    ]
   },
