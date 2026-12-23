@@ -1,5 +1,5 @@
 {
- "t": "2026-12-23T03:12:07.144948",
+ "t": "2026-12-23T10:43:36.672696",
  "seen": [
   {
    "club": "Ipswich Town",
@@ -7,8 +7,8 @@
    "n": 5,
    "hosts": [
     "theguardian.com",
-    "nytimes.com",
     "bbc.com",
+    "nytimes.com",
     "sports.yahoo.com",
     "premierleague.com"
    ]
@@ -27,14 +27,6 @@
    "n": 1,
    "hosts": [
     "nytimes.com"
-   ]
-  },
-  {
-   "club": "RB Leipzig",
-   "type": "hire",
-   "n": 1,
-   "hosts": [
-    "uk.sports.yahoo.com"
    ]
   },
   {
@@ -53,8 +45,8 @@
    "n": 5,
    "hosts": [
     "theguardian.com",
-    "nytimes.com",
     "bbc.com",
+    "nytimes.com",
     "sports.yahoo.com",
     "premierleague.com"
    ]
@@ -73,14 +65,6 @@
    "n": 1,
    "hosts": [
     "nytimes.com"
-   ]
-  },
-  {
-   "club": "RB Leipzig",
-   "type": "hire",
-   "n": 1,
-   "hosts": [
-    "uk.sports.yahoo.com"
    ]
   },
   {
