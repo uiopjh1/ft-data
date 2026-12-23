@@ -558,6 +558,8 @@ async function riyadiyahPhoto(l, maxPages = 70, extraTags = []) {
       if (seen[id]) continue;
       seen[id] = 1;
       if (!/تتويج|توج|توّج|لقب|رفع|الكأس|حفل|بطل|كأس|كاس|درع|سوبر|السوبر|نهائي|النهائي/.test(title + ' ' + slug)) continue; // سوبر/نهائي: مقال مثل «سوبر ثامن يدخل سجلّات رونالدو» فيه صور الكأس بلا كلمة تتويج في عنوانه؛ قبول الصورة يبقى بفحص الكأس
+      // مقالات الجوائز الفردية («جوائز السوبر»، أفضل لاعب/حارس) تحمل صور كؤوس فردية لا صور تتويج الفريق
+      if (/جوائز|جائزة|أفضل\s+(لاعب|حارس)|الحذاء|القفاز/.test(title + ' ' + slug) && !/تتويج|توج|توّج|رفع/.test(title + ' ' + slug)) continue;
       if (tried >= MAXT) break;
       tried++;
       try {
@@ -627,6 +629,7 @@ async function riyadiyahPhoto(l, maxPages = 70, extraTags = []) {
     let clipOk = false;
     for (const x0 of c.all.slice(0, 14)) {
       if (isGeneric(x0.url) || isGeneric(x0.orig)) continue;
+      if (/جائزة|جوائز|أفضل\s+(لاعب|حارس|مدافع)|هداف|القفاز|الحذاء/.test(x0.alt || '') && !/تتويج|يرفع|رفع/.test(x0.alt || '')) continue; // كأس فردي لا كأس الفريق
       const wu = await workingUrl(x0);
       if (!wu) continue;
       const x = { ...x0, url: wu };
