@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:30:40.757Z",
+ "updated": "2026-12-23T09:03:19.484Z",
  "note": "names with no Arabic yet; translate weekly, see NAMES_WEEKLY.md",
  "players": [
   {
@@ -109,6 +109,42 @@
   {
    "n": "Samer Al-Marwani",
    "first": "2026-12-19"
+  },
+  {
+   "n": "Abner Vinícius",
+   "first": "2026-12-22"
+  },
+  {
+   "n": "Ammar Al-Khaibari",
+   "first": "2026-12-22"
+  },
+  {
+   "n": "Elias Abu Bakr Sheikh",
+   "first": "2026-12-22"
+  },
+  {
+   "n": "Makaya Ibrahima Diaby",
+   "first": "2026-12-22"
+  },
+  {
+   "n": "Montadhar Al-Shqaq",
+   "first": "2026-12-22"
+  },
+  {
+   "n": "Nawaf Al-Hwairi",
+   "first": "2026-12-22"
+  },
+  {
+   "n": "Suhaib Al-Hawsawi",
+   "first": "2026-12-22"
+  },
+  {
+   "n": "Théo De Percin",
+   "first": "2026-12-22"
+  },
+  {
+   "n": "Wafi Sharif",
+   "first": "2026-12-22"
   }
  ],
  "clubs": [
@@ -323,6 +359,10 @@
   {
    "n": "Dorados de Sinaloa",
    "first": "2026-12-19"
+  },
+  {
+   "n": "JMG Bamako",
+   "first": "2026-12-22"
   }
  ]
 }
