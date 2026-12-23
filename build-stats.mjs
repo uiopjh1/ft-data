@@ -711,7 +711,8 @@ for (const id of ids) {
   try {
     ph = await riyadiyahPhoto({ id, when: Date.now() - 1 * 24 * 3600e3 }, 4, fastIds[id] ? fastTags : []);
   } catch (e) {}
-  recent[id] = ph ? { checked: Date.now(), ts: ph.ts, url: ph.url, all: ph.all, source: ph.source, credit: ph.credit } : { checked: Date.now() };
+  // لا نفقد صورة سبق التقاطها: المقال يخرج من نافذة الفحص (يومان) لكن اللقب يبقى معروضاً، والتطبيق يطابق تاريخ الصورة مع تاريخ اللقب
+  recent[id] = ph ? { checked: Date.now(), ts: ph.ts, url: ph.url, all: ph.all, source: ph.source, credit: ph.credit } : o && o.url ? { ...o, checked: Date.now() } : { checked: Date.now() };
 }
 // فحص مستقل: نعيد حساب جدول الدوري من مبارياتنا ونقارنه بجدول ESPN الرسمي (أي فرق يظهر في debug)
 try {
