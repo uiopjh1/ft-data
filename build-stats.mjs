@@ -544,7 +544,7 @@ async function riyadiyahPhoto(l, maxPages = 70) {
       const title = clean(m[3]) || slug;
       if (seen[id]) continue;
       seen[id] = 1;
-      if (!/تتويج|توج|توّج|لقب|رفع|الكأس|حفل|بطل|كأس|كاس|درع/.test(title + ' ' + slug)) continue;
+      if (!/تتويج|توج|توّج|لقب|رفع|الكأس|حفل|بطل|كأس|كاس|درع|سوبر|السوبر|نهائي|النهائي/.test(title + ' ' + slug)) continue; // سوبر/نهائي: مقال مثل «سوبر ثامن يدخل سجلّات رونالدو» فيه صور الكأس بلا كلمة تتويج في عنوانه؛ قبول الصورة يبقى بفحص الكأس
       if (tried >= MAXT) break;
       tried++;
       try {
