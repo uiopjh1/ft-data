@@ -1,28 +1,36 @@
 {
- "t": "2026-12-23T10:43:36.672696",
+ "t": "2026-12-23T17:47:36.069317",
  "seen": [
+  {
+   "club": "Al Ahli",
+   "type": "hire",
+   "n": 1,
+   "hosts": [
+    "aawsat.com"
+   ]
+  },
+  {
+   "club": "Al Fateh",
+   "type": "sack",
+   "n": 1,
+   "hosts": [
+    "aawsat.com"
+   ]
+  },
   {
    "club": "Ipswich Town",
    "type": "sack",
    "n": 5,
    "hosts": [
     "theguardian.com",
-    "bbc.com",
     "nytimes.com",
+    "bbc.com",
     "sports.yahoo.com",
     "premierleague.com"
    ]
   },
   {
    "club": "Ipswich Town",
-   "type": "hire",
-   "n": 1,
-   "hosts": [
-    "nytimes.com"
-   ]
-  },
-  {
-   "club": "Athletic Club",
    "type": "hire",
    "n": 1,
    "hosts": [
@@ -45,22 +53,14 @@
    "n": 5,
    "hosts": [
     "theguardian.com",
-    "bbc.com",
     "nytimes.com",
+    "bbc.com",
     "sports.yahoo.com",
     "premierleague.com"
    ]
   },
   {
    "club": "Ipswich Town",
-   "type": "hire",
-   "n": 1,
-   "hosts": [
-    "nytimes.com"
-   ]
-  },
-  {
-   "club": "Athletic Club",
    "type": "hire",
    "n": 1,
    "hosts": [
