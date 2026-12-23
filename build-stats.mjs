@@ -583,11 +583,22 @@ async function riyadiyahPhoto(l, maxPages = 70, extraTags = []) {
         const keys = {};
         const add = (u, alt) => {
           const h = u.match(/\/(\d+)_([0-9a-f]+)\.(jpe?g|png)/i);
-          if (!h || keys[h[2]] || Number(h[1]) < 800) return;
-          keys[h[2]] = 1;
+          if (!h || Number(h[1]) < 800) return;
+          if (keys[h[2]]) {
+            // نفس الصورة بحجم آخر (مثلاً og بعرض 800 ثم صورة المقال بعرض 1024): نحتفظ بالأكبر ونستبقي وصف المقال
+            const ex = all[keys[h[2]] - 1];
+            if (Number(h[1]) > ex.w) {
+              ex.w = Number(h[1]);
+              ex.orig = abs(u).replace('//media', '/media');
+              ex.url = abs(u).replace(/\/(\d+)_/, '/1200_').replace('//media', '/media');
+            }
+            if (alt && alt !== 'og' && (!ex.alt || ex.alt === 'og')) ex.alt = alt;
+            return;
+          }
           const fl = (imgFreq[h[2]] = imgFreq[h[2]] || []);
           if (!fl.includes(id) && fl.length < 6) fl.push(id);
-          all.push({ url: abs(u).replace(/\/(\d+)_/, '/1200_').replace('//media', '/media'), orig: abs(u).replace('//media', '/media'), alt: alt || '' });
+          all.push({ url: abs(u).replace(/\/(\d+)_/, '/1200_').replace('//media', '/media'), orig: abs(u).replace('//media', '/media'), alt: alt || '', w: Number(h[1]) });
+          keys[h[2]] = all.length;
         };
         if (og) add(og[1], 'og');
         for (const tg of art.match(/<img[^>]*>/gi) || []) {
