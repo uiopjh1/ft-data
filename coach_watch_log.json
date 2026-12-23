@@ -1,5 +1,5 @@
 {
- "t": "2026-12-23T17:47:36.069317",
+ "t": "2026-12-23T22:44:06.499829",
  "seen": [
   {
    "club": "Al Ahli",
@@ -20,11 +20,10 @@
   {
    "club": "Ipswich Town",
    "type": "sack",
-   "n": 5,
+   "n": 4,
    "hosts": [
-    "theguardian.com",
-    "nytimes.com",
     "bbc.com",
+    "ca.sports.yahoo.com",
     "sports.yahoo.com",
     "premierleague.com"
    ]
@@ -38,11 +37,19 @@
    ]
   },
   {
-   "club": "Strasbourg",
-   "type": "sack",
+   "club": "Athletic Club",
+   "type": "hire",
    "n": 1,
    "hosts": [
-    "ouest-france.fr"
+    "nytimes.com"
+   ]
+  },
+  {
+   "club": "RB Leipzig",
+   "type": "hire",
+   "n": 1,
+   "hosts": [
+    "uk.sports.yahoo.com"
    ]
   }
  ],
@@ -50,11 +57,10 @@
   {
    "club": "Ipswich Town",
    "type": "sack",
-   "n": 5,
+   "n": 4,
    "hosts": [
-    "theguardian.com",
-    "nytimes.com",
     "bbc.com",
+    "ca.sports.yahoo.com",
     "sports.yahoo.com",
     "premierleague.com"
    ]
@@ -68,11 +74,19 @@
    ]
   },
   {
-   "club": "Strasbourg",
-   "type": "sack",
+   "club": "Athletic Club",
+   "type": "hire",
    "n": 1,
    "hosts": [
-    "ouest-france.fr"
+    "nytimes.com"
+   ]
+  },
+  {
+   "club": "RB Leipzig",
+   "type": "hire",
+   "n": 1,
+   "hosts": [
+    "uk.sports.yahoo.com"
    ]
   }
  ]
