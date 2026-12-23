@@ -520,7 +520,7 @@ async function dedupePhotos(urls) {
     return urls;
   }
 }
-async function riyadiyahPhoto(l, maxPages = 70) {
+async function riyadiyahPhoto(l, maxPages = 70, extraTags = []) {
   const MAXT = process.env.TEST_PHOTO || Date.now() - (l.until || l.when) > 7 * 86400e3 ? 500 : 30; // لقب قديم (أو اختبار) يحتاج فحص مقالات أكثر للوصول لتاريخه
   const tag = AR_TAG[teams[l.id].name] || (/[\u0600-\u06FF]/.test(AR_ESPN[l.id] || '') ? AR_ESPN[l.id] : '');
   if (!tag) return null;
@@ -529,12 +529,25 @@ async function riyadiyahPhoto(l, maxPages = 70) {
   const cands = [];
   let tried = 0;
   let stop = false;
-  for (let page = 1; page <= maxPages && tried < MAXT && !stop; page++) {
+  // صفحة وسم النادي قد تتأخر في إدراج المقال الجديد؛ نفحص معها وسم البطولة (fast_check.json → tags) فيظهر المقال فوراً
+  const tagList = [tag, ...extraTags.filter(Boolean)];
+  let ti = 0;
+  for (let page = 1; ; page++) {
+    if (tried >= MAXT) break;
+    if (page > maxPages || stop) {
+      if (++ti >= tagList.length) break;
+      page = 1;
+      stop = false;
+    }
+    const curTag = tagList[ti];
+    if (!curTag) break;
     let html;
     try {
-      html = await getHtml(`https://arriyadiyah.com/tag/${encodeURIComponent(tag)}${page > 1 ? '?page=' + page : ''}`);
+      html = await getHtml(`https://arriyadiyah.com/tag/${encodeURIComponent(curTag)}${page > 1 ? '?page=' + page : ''}`);
     } catch (e) {
-      break;
+      debug.push(`tag fetch failed ${curTag} p${page}`);
+      page = maxPages; // ننتقل للوسم التالي
+      continue;
     }
     const re = /<a[^>]+href="(?:https?:\/\/arriyadiyah\.com)?\/(\d{5,7})\/([^"]*)"[^>]*>([\s\S]*?)<\/a>/g;
     let m;
@@ -671,9 +684,10 @@ try {
 const recent = {};
 // نادٍ فاز بنهائي اليوم، أو مدرج في fast_check.json (ids + until): نفحص صور تتويجه كل 10 دقائق بدل 30 ليظهر المقال فور نشره
 let fastIds = {};
+let fastTags = [];
 try {
   const fc = JSON.parse(readFileSync('fast_check.json', 'utf8'));
-  if (fc && Number(fc.until) > Date.now()) (fc.ids || []).forEach((i) => { fastIds[String(i)] = 1; });
+  if (fc && Number(fc.until) > Date.now()) { (fc.ids || []).forEach((i) => { fastIds[String(i)] = 1; }); fastTags = Array.isArray(fc.tags) ? fc.tags : []; }
 } catch (e) {}
 games.forEach((g) => { if (g.official !== false && isFinalRound(g.round) && g.won === true && Date.now() - g.when < 24 * 3600e3) fastIds[String(g.id)] = 1; });
 for (const id of ids) {
@@ -684,7 +698,7 @@ for (const id of ids) {
   }
   let ph = null;
   try {
-    ph = await riyadiyahPhoto({ id, when: Date.now() - 1 * 24 * 3600e3 }, 4);
+    ph = await riyadiyahPhoto({ id, when: Date.now() - 1 * 24 * 3600e3 }, 4, fastIds[id] ? fastTags : []);
   } catch (e) {}
   recent[id] = ph ? { checked: Date.now(), ts: ph.ts, url: ph.url, all: ph.all, source: ph.source, credit: ph.credit } : { checked: Date.now() };
 }
