@@ -26,4 +26,4 @@ jobs:
           git config user.email "ft-bot@users.noreply.github.com"
           git add stats.json
           git add cup_cache.json 2>/dev/null || true
-          git diff --cached --quiet || git commit -m "update stats" && git push
+          git diff --cached --quiet && exit 0; git commit -qm "update stats"; for i in 1 2 3 4 5 6; do git pull --rebase --autostash -q && git push -q && exit 0; sleep $((RANDOM % 8 + 2)); done; exit 1
