@@ -669,9 +669,16 @@ try {
   oldRecent = JSON.parse(readFileSync('stats.json', 'utf8')).recent || {};
 } catch (e) {}
 const recent = {};
+// نادٍ فاز بنهائي اليوم، أو مدرج في fast_check.json (ids + until): نفحص صور تتويجه كل 10 دقائق بدل 30 ليظهر المقال فور نشره
+let fastIds = {};
+try {
+  const fc = JSON.parse(readFileSync('fast_check.json', 'utf8'));
+  if (fc && Number(fc.until) > Date.now()) (fc.ids || []).forEach((i) => { fastIds[String(i)] = 1; });
+} catch (e) {}
+games.forEach((g) => { if (g.official !== false && isFinalRound(g.round) && g.won === true && Date.now() - g.when < 24 * 3600e3) fastIds[String(g.id)] = 1; });
 for (const id of ids) {
   const o = oldRecent[id];
-  if (o && Date.now() - o.checked < 30 * 60e3) {
+  if (o && Date.now() - o.checked < (fastIds[id] ? 9 : 30) * 60e3) {
     recent[id] = o;
     continue;
   }
