@@ -634,10 +634,10 @@ async function riyadiyahPhoto(l, maxPages = 70, extraTags = []) {
     const scored = [];
     let clipOk = false;
     for (const x0 of c.all.slice(0, 14)) {
-      if (isGeneric(x0.url) || isGeneric(x0.orig)) continue;
-      if (/جائزة|جوائز|أفضل\s+(لاعب|حارس|مدافع)|هداف|القفاز|الحذاء/.test(x0.alt || '') && !/تتويج|يرفع|رفع/.test(x0.alt || '')) continue; // كأس فردي لا كأس الفريق
+      if (isGeneric(x0.url) || isGeneric(x0.orig)) { debug.push(`skip generic ${c.id}`); continue; }
+      if (/جائزة|جوائز|أفضل\s+(لاعب|حارس|مدافع)|هداف|القفاز|الحذاء/.test(x0.alt || '') && !/تتويج|يرفع|رفع/.test(x0.alt || '')) { debug.push(`skip alt ${c.id}: ${(x0.alt || '').slice(0, 60)}`); continue; } // كأس فردي لا كأس الفريق
       const wu = await workingUrl(x0);
-      if (!wu) continue;
+      if (!wu) { debug.push(`skip nourl ${c.id}: ${String(x0.url).slice(-30)}`); continue; }
       const x = { ...x0, url: wu };
       const sc = await cupScore(x.url);
       if (sc !== null) clipOk = true;
