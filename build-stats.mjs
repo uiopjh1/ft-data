@@ -624,6 +624,46 @@ async function riyadiyahPhoto(l, maxPages = 70, extraTags = []) {
       } catch (e) {}
     }
   }
+  // قسم «الصورة قصة» (ألبومات من عدة صور لنهائي البطولة): لا يظهر في وسم النادي، فنفحصه مباشرة
+  try {
+    const stopAt = l.when - 1 * 24 * 3600e3;
+    const endAt = (l.until && l.until > l.when ? l.until : l.when) + 2 * 24 * 3600e3;
+    let gTried = 0;
+    gal: for (let gp = 1; gp <= 3; gp++) {
+      let gh;
+      try { gh = await getHtml(`https://arriyadiyah.com/gallery${gp > 1 ? '?&page=' + gp : ''}`); } catch (e) { debug.push(`gallery fetch failed p${gp}`); break; }
+      const gre = /<a[^>]+href="(?:https?:\/\/arriyadiyah\.com)?\/(\d{5,7})\/([^"]*)"/g;
+      let gm;
+      while ((gm = gre.exec(gh))) {
+        const id = gm[1];
+        if (seen[id]) continue;
+        seen[id] = 1;
+        if (++gTried > 25) break gal;
+        const art = await getHtml(`https://arriyadiyah.com/${id}/${gm[2]}`);
+        const d = art.match(/(\d{4})\.(\d{2})\.(\d{2})/);
+        if (!d) continue;
+        const ts = new Date(`${d[1]}-${d[2]}-${d[3]}T12:00:00Z`).getTime();
+        if (ts < stopAt) break gal;
+        if (ts > endAt) continue;
+        const body = clean(art.replace(/<script[\s\S]*?<\/script>/gi, ' '));
+        const cap = body.split('الأكثر قراءة')[0].slice(0, 4000);
+        if (!cap.includes(tag) || !/كأس|لقب|تتويج|بطل|السوبر|الدرع/.test(cap)) { debug.push(`gallery skip ${id} (no club/cup text)`); continue; }
+        const all = [];
+        const keys = {};
+        for (const tg of art.match(/<img[^>]*>/gi) || []) {
+          const src = tg.match(/(?:data-src|src)="([^"]*\/media\/thumb\/[^"]+)"/);
+          if (!src) continue;
+          const h = src[1].match(/\/(\d+)_([0-9a-f]+)\.(jpe?g|png)/i);
+          if (!h || Number(h[1]) < 800 || keys[h[2]]) continue;
+          const alt = (tg.match(/alt="([^"]*)"/) || [])[1] || '';
+          all.push({ url: abs(src[1]).replace(/\/(\d+)_/, '/1200_').replace('//media', '/media'), orig: abs(src[1]).replace('//media', '/media'), alt: clean(alt), w: Number(h[1]) });
+          keys[h[2]] = 1;
+        }
+        debug.push(`gallery cand ${id} imgs ${all.length} ${decodeURIComponent(gm[2]).slice(0, 30)}`);
+        if (all.length) cands.push({ score: 0, id, slug: gm[2], all, ts });
+      }
+    }
+  } catch (e) { debug.push('gallery err ' + String(e.message || e).slice(0, 80)); }
   if (!cands.length) return null;
   cands.sort((a, b) => b.score - a.score || b.all.length - a.all.length || a.ts - b.ts);
   // شرط أساسي: الكأس/الدرع ظاهر. لا نقبل صورة إلا إذا وصفها أو تعليقها يذكر الكأس أو الدرع أو رفعه/استلامه.
