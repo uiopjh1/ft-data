@@ -377,11 +377,15 @@ const urlOk = {};
 async function workingUrl(x) {
   for (const u of [x.url, x.orig].filter(Boolean)) {
     if (u in urlOk) { if (urlOk[u]) return u; continue; }
-    try {
-      const r = await fetch(u, { headers: { ...UA, Referer: 'https://arriyadiyah.com/' } });
-      urlOk[u] = r.ok;
-      if (r.ok) return u;
-    } catch (e) { urlOk[u] = false; }
+    for (let a = 0; a < 2; a++) {
+      try {
+        const r = await fetch(u, { headers: { ...UA, Referer: 'https://arriyadiyah.com/' } });
+        urlOk[u] = r.ok;
+        if (r.ok) return u;
+        if (r.status === 404) break; // غير موجود فعلاً: لا فائدة من الإعادة
+      } catch (e) { urlOk[u] = false; }
+      await new Promise((res) => setTimeout(res, 900));
+    }
   }
   return null;
 }
@@ -543,7 +547,7 @@ async function riyadiyahPhoto(l, maxPages = 70, extraTags = []) {
     if (!curTag) break;
     let html;
     try {
-      html = await getHtml(`https://arriyadiyah.com/tag/${encodeURIComponent(curTag)}${page > 1 ? '?page=' + page : ''}`);
+      html = await getHtml(`https://arriyadiyah.com/${/^\d+$/.test(String(curTag)) ? 'news/tags/' + curTag : 'tag/' + encodeURIComponent(curTag)}${page > 1 ? '?page=' + page : ''}`);
     } catch (e) {
       debug.push(`tag fetch failed ${curTag} p${page}`);
       page = maxPages; // ننتقل للوسم التالي
@@ -717,7 +721,14 @@ for (const id of ids) {
     ph = await riyadiyahPhoto({ id, when: Date.now() - 1 * 24 * 3600e3 }, 4, fastIds[id] ? fastTags : []);
   } catch (e) {}
   // لا نفقد صورة سبق التقاطها: المقال يخرج من نافذة الفحص (يومان) لكن اللقب يبقى معروضاً، والتطبيق يطابق تاريخ الصورة مع تاريخ اللقب
-  recent[id] = ph ? { checked: Date.now(), ts: ph.ts, url: ph.url, all: ph.all, source: ph.source, credit: ph.credit } : o && o.url ? { ...o, checked: Date.now() } : { checked: Date.now() };
+  // ندمج مع الصور المقبولة سابقاً لنفس اللقب (فشل جلب صورة مؤقتاً أو خروج مقال من صفحات الوسم لا يُسقط صورة سبق قبولها)
+  const mergedAll = ph ? (() => {
+    const keyOf = (u) => (String(u).match(/_([0-9a-f]{6,})\.\w+$/) || [])[1] || u;
+    const seen = new Set(ph.all.map(keyOf));
+    const old = o && o.all && o.ts && Math.abs(o.ts - ph.ts) < 3 * 24 * 3600e3 ? o.all.filter((u) => !seen.has(keyOf(u))) : [];
+    return ph.all.concat(old).slice(0, 8);
+  })() : null;
+  recent[id] = ph ? { checked: Date.now(), ts: ph.ts, url: ph.url, all: mergedAll, source: ph.source, credit: ph.credit } : o && o.url ? { ...o, checked: Date.now() } : { checked: Date.now() };
 }
 // فحص مستقل: نعيد حساب جدول الدوري من مبارياتنا ونقارنه بجدول ESPN الرسمي (أي فرق يظهر في debug)
 try {
