@@ -348,9 +348,11 @@ try {
 } catch (e) {}
 // صور عامة رصدناها تظهر في مقالات أندية مختلفة (قالب الموقع) وليست من مباراة بعينها
 const GENERIC_IMG = new Set(['90f96f40aa', 'f05ad83f20', 'b45cf06da0', '9e3068a88b', 'e31bf627be', '011a632f2a', 'd9da8caf8b', 'f36eb732d9']);
+// صورة تتكرر في 3 مقالات أو أكثر لا تُعد قالباً عاماً إلا إذا امتد ظهورها لأيام (فرق أرقام المقالات كبير)؛ صورة التتويج الحقيقية تتكرر في مقالات اليوم نفسه فقط
+const freqSpread = (ids) => { const n = ids.map(Number).filter((x) => x > 0); return n.length ? Math.max(...n) - Math.min(...n) : 0; };
 const isGeneric = (u) => {
   const m = String(u).match(/_([0-9a-f]{6,})\.(?:jpe?g|png)/i);
-  return !!m && (GENERIC_IMG.has(m[1]) || (imgFreq[m[1]] || []).length >= 3);
+  return !!m && (GENERIC_IMG.has(m[1]) || ((imgFreq[m[1]] || []).length >= 3 && freqSpread(imgFreq[m[1]]) > 300));
 };
 let CLIP; // undefined = لم يُحمَّل بعد، null = غير متاح
 async function loadClip() {
