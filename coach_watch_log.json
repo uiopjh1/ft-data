@@ -1,6 +1,14 @@
 {
- "t": "2026-12-25T17:19:35.789403",
+ "t": "2026-12-25T22:05:53.994237",
  "seen": [
+  {
+   "club": "Al Ahli",
+   "type": "sack",
+   "n": 1,
+   "hosts": [
+    "eremnews.com"
+   ]
+  },
   {
    "club": "Al Fateh",
    "type": "sack",
@@ -8,40 +16,7 @@
    "hosts": [
     "aawsat.com"
    ]
-  },
-  {
-   "club": "Ipswich Town",
-   "type": "hire",
-   "n": 1,
-   "hosts": [
-    "nytimes.com"
-   ]
-  },
-  {
-   "club": "Athletic Club",
-   "type": "hire",
-   "n": 1,
-   "hosts": [
-    "nytimes.com"
-   ]
   }
  ],
- "eu": [
-  {
-   "club": "Ipswich Town",
-   "type": "hire",
-   "n": 1,
-   "hosts": [
-    "nytimes.com"
-   ]
-  },
-  {
-   "club": "Athletic Club",
-   "type": "hire",
-   "n": 1,
-   "hosts": [
-    "nytimes.com"
-   ]
-  }
- ]
+ "eu": []
 }
