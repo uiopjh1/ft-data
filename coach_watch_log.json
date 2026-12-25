@@ -1,5 +1,23 @@
 {
- "t": "2026-12-25T02:56:39.137967",
- "seen": [],
- "eu": []
+ "t": "2026-12-25T10:10:48.787087",
+ "seen": [
+  {
+   "club": "Ipswich Town",
+   "type": "hire",
+   "n": 1,
+   "hosts": [
+    "nytimes.com"
+   ]
+  }
+ ],
+ "eu": [
+  {
+   "club": "Ipswich Town",
+   "type": "hire",
+   "n": 1,
+   "hosts": [
+    "nytimes.com"
+   ]
+  }
+ ]
 }
