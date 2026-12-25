@@ -1,8 +1,24 @@
 {
- "t": "2026-12-25T10:10:48.787087",
+ "t": "2026-12-25T17:19:35.789403",
  "seen": [
   {
+   "club": "Al Fateh",
+   "type": "sack",
+   "n": 1,
+   "hosts": [
+    "aawsat.com"
+   ]
+  },
+  {
    "club": "Ipswich Town",
+   "type": "hire",
+   "n": 1,
+   "hosts": [
+    "nytimes.com"
+   ]
+  },
+  {
+   "club": "Athletic Club",
    "type": "hire",
    "n": 1,
    "hosts": [
@@ -13,6 +29,14 @@
  "eu": [
   {
    "club": "Ipswich Town",
+   "type": "hire",
+   "n": 1,
+   "hosts": [
+    "nytimes.com"
+   ]
+  },
+  {
+   "club": "Athletic Club",
    "type": "hire",
    "n": 1,
    "hosts": [
