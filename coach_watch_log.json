@@ -1,11 +1,22 @@
 {
- "t": "2026-12-26T09:36:39.127869",
+ "t": "2026-12-26T16:07:30.618417",
  "seen": [
   {
-   "club": "Al Ahli",
+   "club": "Al Nassr",
    "type": "sack",
    "n": 1,
    "hosts": [
+    "alarabiya.net"
+   ]
+  },
+  {
+   "club": "Al Ahli",
+   "type": "sack",
+   "n": 4,
+   "hosts": [
+    "arriyadiyah.com",
+    "akhbaar24.com",
+    "slaati.com",
     "eremnews.com"
    ]
   },
