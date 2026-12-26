@@ -1,5 +1,5 @@
 {
- "t": "2026-12-26T16:07:30.618417",
+ "t": "2026-12-26T20:17:03.619141",
  "seen": [
   {
    "club": "Al Nassr",
@@ -27,7 +27,24 @@
    "hosts": [
     "aawsat.com"
    ]
+  },
+  {
+   "club": "Fulham",
+   "type": "sack",
+   "n": 1,
+   "hosts": [
+    "telegraph.co.uk"
+   ]
   }
  ],
- "eu": []
+ "eu": [
+  {
+   "club": "Fulham",
+   "type": "sack",
+   "n": 1,
+   "hosts": [
+    "telegraph.co.uk"
+   ]
+  }
+ ]
 }
