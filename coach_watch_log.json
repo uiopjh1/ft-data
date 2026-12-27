@@ -1,5 +1,5 @@
 {
- "t": "2026-12-27T11:58:38.083888",
+ "t": "2026-12-27T17:58:40.040449",
  "seen": [
   {
    "club": "Al Nassr",
@@ -16,8 +16,8 @@
    "hosts": [
     "arriyadiyah.com",
     "akhbaar24.com",
-    "eremnews.com",
-    "slaati.com"
+    "slaati.com",
+    "eremnews.com"
    ]
   },
   {
@@ -29,11 +29,27 @@
    ]
   },
   {
+   "club": "Al Riyadh",
+   "type": "sack",
+   "n": 1,
+   "hosts": [
+    "arriyadiyah.com"
+   ]
+  },
+  {
    "club": "Fulham",
    "type": "sack",
    "n": 1,
    "hosts": [
     "telegraph.co.uk"
+   ]
+  },
+  {
+   "club": "Arsenal",
+   "type": "hire",
+   "n": 1,
+   "hosts": [
+    "uk.sports.yahoo.com"
    ]
   }
  ],
@@ -44,6 +60,14 @@
    "n": 1,
    "hosts": [
     "telegraph.co.uk"
+   ]
+  },
+  {
+   "club": "Arsenal",
+   "type": "hire",
+   "n": 1,
+   "hosts": [
+    "uk.sports.yahoo.com"
    ]
   }
  ]
