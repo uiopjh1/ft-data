@@ -1,5 +1,5 @@
 {
- "t": "2026-12-27T17:58:40.040449",
+ "t": "2026-12-27T22:05:46.110716",
  "seen": [
   {
    "club": "Al Nassr",
@@ -43,14 +43,6 @@
    "hosts": [
     "telegraph.co.uk"
    ]
-  },
-  {
-   "club": "Arsenal",
-   "type": "hire",
-   "n": 1,
-   "hosts": [
-    "uk.sports.yahoo.com"
-   ]
   }
  ],
  "eu": [
@@ -60,14 +52,6 @@
    "n": 1,
    "hosts": [
     "telegraph.co.uk"
-   ]
-  },
-  {
-   "club": "Arsenal",
-   "type": "hire",
-   "n": 1,
-   "hosts": [
-    "uk.sports.yahoo.com"
    ]
   }
  ]
