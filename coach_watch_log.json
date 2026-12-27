@@ -1,5 +1,5 @@
 {
- "t": "2026-12-27T05:06:14.450163",
+ "t": "2026-12-27T11:58:38.083888",
  "seen": [
   {
    "club": "Al Nassr",
@@ -16,8 +16,8 @@
    "hosts": [
     "arriyadiyah.com",
     "akhbaar24.com",
-    "slaati.com",
-    "eremnews.com"
+    "eremnews.com",
+    "slaati.com"
    ]
   },
   {
@@ -33,7 +33,7 @@
    "type": "sack",
    "n": 1,
    "hosts": [
-    "sports.yahoo.com"
+    "telegraph.co.uk"
    ]
   }
  ],
@@ -43,7 +43,7 @@
    "type": "sack",
    "n": 1,
    "hosts": [
-    "sports.yahoo.com"
+    "telegraph.co.uk"
    ]
   }
  ]
