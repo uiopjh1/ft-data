@@ -764,13 +764,19 @@ for (const id of ids) {
   } catch (e) {}
   // لا نفقد صورة سبق التقاطها: المقال يخرج من نافذة الفحص (يومان) لكن اللقب يبقى معروضاً، والتطبيق يطابق تاريخ الصورة مع تاريخ اللقب
   // ندمج مع الصور المقبولة سابقاً لنفس اللقب (فشل جلب صورة مؤقتاً أو خروج مقال من صفحات الوسم لا يُسقط صورة سبق قبولها)
+  // مقال جديد عن النادي بعد اللقب (مثل مؤتمر صحفي) لا يمسح صور اللقب: نبقي صور اللقب أولاً وتاريخه الأقدم، ونضيف الجديدة بعدها
+  const keyOf = (u) => (String(u).match(/_([0-9a-f]{6,})\.\w+$/) || [])[1] || u;
+  const sameTitle = !!(ph && o && o.url && o.all && o.all.length && o.ts && Math.abs(o.ts - ph.ts) < 3 * 24 * 3600e3);
   const mergedAll = ph ? (() => {
-    const keyOf = (u) => (String(u).match(/_([0-9a-f]{6,})\.\w+$/) || [])[1] || u;
-    const seen = new Set(ph.all.map(keyOf));
-    const old = o && o.all && o.ts && Math.abs(o.ts - ph.ts) < 3 * 24 * 3600e3 ? o.all.filter((u) => !seen.has(keyOf(u))) : [];
-    return ph.all.concat(old).slice(0, 8);
+    if (!sameTitle) return ph.all.slice(0, 10);
+    const seen = new Set(o.all.map(keyOf));
+    return o.all.concat(ph.all.filter((u) => !seen.has(keyOf(u)))).slice(0, 10);
   })() : null;
-  recent[id] = ph ? { checked: Date.now(), ts: ph.ts, url: ph.url, all: mergedAll, source: ph.source, credit: ph.credit } : o && o.url ? { ...o, checked: Date.now() } : { checked: Date.now() };
+  recent[id] = ph
+    ? (sameTitle
+      ? { checked: Date.now(), ts: Math.min(o.ts, ph.ts), url: mergedAll[0], all: mergedAll, source: o.source, credit: o.credit }
+      : { checked: Date.now(), ts: ph.ts, url: ph.url, all: mergedAll, source: ph.source, credit: ph.credit })
+    : o && o.url ? { ...o, checked: Date.now() } : { checked: Date.now() };
 }
 // فحص مستقل: نعيد حساب جدول الدوري من مبارياتنا ونقارنه بجدول ESPN الرسمي (أي فرق يظهر في debug)
 try {
