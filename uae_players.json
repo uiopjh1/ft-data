@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:58:01.977Z",
+ "updated": "2026-12-28T11:59:18.744Z",
  "source": "uaeproleague.ae (official)",
  "players": [
   {
@@ -1682,6 +1682,15 @@
    "ar": "جواد موسى",
    "nat": "KM",
    "status": "UAE Born",
+   "club": "Al Nasr",
+   "clubSlug": "al-nasr"
+  },
+  {
+   "id": "khaled-saeed-hasan-ghabra-alshemeili",
+   "en": "Khaled Alshemeili",
+   "ar": "خالد الشميلي",
+   "nat": "AE",
+   "status": "UAE Citizen",
    "club": "Al Nasr",
    "clubSlug": "al-nasr"
   },
