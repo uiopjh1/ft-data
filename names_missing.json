@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T09:24:19.743Z",
+ "updated": "2026-12-28T10:19:43.940Z",
  "note": "names with no Arabic yet; translate weekly, see NAMES_WEEKLY.md",
  "players": [
   {
@@ -833,6 +833,10 @@
   {
    "n": "Ziyad Abdalrahman Alhalag",
    "first": "2026-12-26"
+  },
+  {
+   "n": "Youssef Enriquez",
+   "first": "2026-12-27"
   }
  ],
  "clubs": [
@@ -1319,6 +1323,10 @@
   {
    "n": "Singida Black Stars",
    "first": "2026-12-26"
+  },
+  {
+   "n": "Future Falcons",
+   "first": "2026-12-27"
   }
  ]
 }
