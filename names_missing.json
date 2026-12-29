@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T10:19:43.940Z",
+ "updated": "2026-12-29T09:58:46.255Z",
  "note": "names with no Arabic yet; translate weekly, see NAMES_WEEKLY.md",
  "players": [
   {
@@ -1327,6 +1327,10 @@
   {
    "n": "Future Falcons",
    "first": "2026-12-27"
+  },
+  {
+   "n": "Al-Watan",
+   "first": "2026-12-28"
   }
  ]
 }
