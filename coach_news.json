@@ -1,46 +1,4 @@
 {
- "updated": 1798546360363,
- "items": [
-  {
-   "club": "Al Nassr",
-   "club_ar": "النصر",
-   "type": "sack",
-   "first": "2026-12-26T13:17:00",
-   "sources": [
-    {
-     "host": "eremnews.com",
-     "title": "أسامة النعيمة لـ\"إرم نيوز\": أخشى إقالة إنزاغي.. ودفاع النصر ضعيف - إرم نيوز",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rdFZnbWdQbDlVQ0RBQXVBYnQ0a3l3ZFR4NjNoZG9GeDNxZHpqQVNlYlVCejJCMlNsalZmTURiUVZYR29FekFSZ3pMSWtzYVBw?oc=5"
-    },
-    {
-     "host": "alarabiya.net",
-     "title": "روي فيتوريا.. العودة إلى \"بيت النصر\" تنكأ جراح الإقالة - العربية",
-     "link": "https://news.google.com/rss/articles/CBMisANBVV95cUxPNlJoMHJxbWVrdzctclJfWWRxUXZXaXpyLVpRTV8wRktqY3NUUEJ2bndxaHFrYjlod2pHS1gtcDMzUlZsZTFaRW5pWVN2Y2dzaktiRUlGTmw0TjFFajBFb3dsQkhfWXEzMElNNUdnN3VHQTZMUEJuQzBNWTB1cFJaZUVCYlVPRU83WDEzQlUxSjBvaWJ3czE5X1l0VTlOQXFmNHNBdmRRcVZ3cUhZS0EweDBSUUZwX1YxZzUweDg5MWZENzVTNGhKc1BLbW0yVmJWZGZULWlhc3hNdVIzWTFNZDdWa01ZX1Q0eU9yRXlJWGlpUlRvSUpGUUJ5M0dxUWswTGFjaFoyT2VyNmNmOFJKUWVzaVJmZTZCTnh4TDZZR0RuY3lJZ25ndFlDc0hnMkpwSnRJdXJYNkR2ajB3bnpZYkZrYU84cjJuYUJ6VDRIcDhTYUFOSFZqQ2hwV1RDTUZzejNXTmMzMDdteDctNkRiOHBkY0o2d3B5Mkh3VWxOa0hkV2JTOGRiQnhieU9TVEZ0ME8wR3YzMUxfOTlkQ0JVMFN4dENzdk5fQ3VRQVVIaUPSAbYDQVVfeXFMUER4c19Hb1NjRDVyejREMV82WV9SamVZdjNjbDhsQTB4WDNyY2xDdVJPNzBBVUhIMUROOENkQlR3a1ZzSzdPM1NkQlhOSUlvdlAtRnZyeWdpRVktWUtkUU5UTUxya00teEpFYk8xeUtlS0dpeTNzdmhJNms3VnA2RENZR2RXaEJjSVVkNEZib1ZsMkJFcHVyQVp4RzVMa01JQ2JyakU0QUtYWWp5cGNIcF9FNXZsYWIxLTVUQTZSNThkUGgzQjljaWUtb1ZxNC10SkJPTHYydVZFVjhXMVRidkhwQmdlOGswakQ0RFNmcFF6VHVISzNFSndFcjlmaVQ1dkVkVERZRW1LeU5UR3B2Z0Y1aXdxWXI2WjdfdVlJYzdiNUx3eWNsbTZzc0VDY2FTR2RwU3MxSHpfX0dyZGdtbXJhZGNvNzZqWk5MbVdfZTdIZWNyNW9BdXFrdGkyTzJxczB0ZUtGTmpxZ2J4ODJmcVg1VW1kVU9saGRKQTg0WDBETEhMcjVHRDVyb1A4VFRRbTgxbHBjdmtKSTNiY2NlSzJxX1F3Wkd4Z0JfMGhROWhjcjQ2ZFN3?oc=5"
-    }
-   ]
-  },
-  {
-   "club": "Al Ahli",
-   "club_ar": "الأهلي",
-   "type": "sack",
-   "first": "2026-12-26T13:15:41",
-   "sources": [
-    {
-     "host": "arriyadiyah.com",
-     "title": "الأهلي.. قرار إقالة بوسيتش في انتظار ستيوارت - صحيفة الرياضية",
-     "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOUFJKQWk1dU5ES1RhekVTTV8talozaUdZcEpIdTNrNjRfWTNVN1YtTFE4RTN0bFBDbEFpQVBvbzhvWjRsSDczdFJmVTRnVFFxdENDdHhDNlRYX1Y1SnpncTFWcHJ5Z1JGd2xMRk93TWl3Uk9DM2dEaVRveUVhbTVHU1lNVXpMM3N4M0RndjF3T0wtMUd2UEI3ejJHWV9ic0lvQmhjUTA5QUJINnFVSVJRTG5JYU9BRkN2dEptME1NYjBSRnVHNFdQQWV4MTBoRjVqN0RRdTlsUnlNNHJlRjlMZDl4OGtHd1JHZWdLQ1doZkFqV1FqZmt2amlsY2RfLWtkN3ZwZVJvOU82bDVlR19WSFZUNEJrUXJPanBUamYtNG51UlhCRG5YbHJ5M2tGY2RfcXJ3VENxV2FwQzBzTHViVUpFTUoyTk1qNzZROVhlRW9jSXl5TjBnT3ZKVkVuRkFKVGs3TXMtQTRfa1ZEeFNtVQ?oc=5"
-    },
-    {
-     "host": "akhbaar24.com",
-     "title": "الأهلي يؤجل قرار إقالة بوسيتش لحين وصول ستيوارت - أخبار 24",
-     "link": "https://news.google.com/rss/articles/CBMiqgRBVV95cUxNUnBZTGw5dHVLYS1DcmtKMG56bzh6bFlrbk42TnlXZFM3NE5lUncyZGdtTGpxLXkwQ3lJbHJ6VnpNUFVNWk4zc1JtbUdSUDVYMmxhelVmSWdMa2xrLUdyTnZwYzRRMTltNXJRUUpNbmxaaXg0ZDJ1QktzT0ZXRnN4aHNqbWFVSTRpVk8ybHU4Rm9MTHhFclBPbGl1Vm85bWkxemp6dnVLUnNEcEdwUFY2c0xaVUoxZVpLVm5QQzJqNlN4bEJOWU5YSjhVeE9mbFdkclF1WWtVLW1oX2RvTlYtd1RkNVMxbUxXRkpqLXRqSDlQOTdWZWplbWZWRTlkZHozWEJVU2ZKMTZxQ0FqTkJBUVNxQXF0U0pYRW9ycHRTRWNvS1doamVxQ0c3S1ZsU2MzNk9xc0o4bzctSTVUSG00NmJPc1F2SUROQ053UVhidWJvOW12emVwMThpckJwUWxfNGU0NEg4ekVQdGdabnZmWk4wR0s3RzZ6M2pCNmdqbXVaaDVBN3Y5di04eVNsSVhEQVh1ZzdsYVk0ZG1uSnllczMwczlFSFl5TWVMbEZxLWZsTnZnVU9aeEtYaXRnMS1oM0Q0eXNTcEF3ZmlPT3JEWUZCV2VKaWVpSWVERWpWQVlVSGFGVW53aV9fZVRkRkxUWHE5UEN5aXRkVl9mSHdWZXM4cC1pRlJlUWtEeWNTRWJLTnVzanVQZDdLNm53LVl3NnFXbFBKUExVdw?oc=5"
-    },
-    {
-     "host": "slaati.com",
-     "title": "أسباب مالية تؤجل إقالة بوسيتش من تدريب الأهلي بعد خسارة السوبر - صحيفة صدى الالكترونية",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CSXY2eVFKUVVtZXVtcUcwR3daVTVpM1p5SXdLVEVackVYQzVFZFJ3VXJMaWI5NC0wY3p0cy1LbWNpMXU3cmtNT19BZDVKdWs4aHZPZVdn?oc=5"
-    }
-   ]
-  }
- ]
+ "updated": 1798575628859,
+ "items": []
 }
