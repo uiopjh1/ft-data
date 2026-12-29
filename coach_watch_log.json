@@ -1,5 +1,5 @@
 {
- "t": "2026-12-28T21:01:14.921918",
+ "t": "2026-12-29T03:55:36.794862",
  "seen": [
   {
    "club": "Al Nassr",
@@ -25,6 +25,14 @@
    "n": 1,
    "hosts": [
     "aawsat.com"
+   ]
+  },
+  {
+   "club": "Al Riyadh",
+   "type": "sack",
+   "n": 1,
+   "hosts": [
+    "arriyadiyah.com"
    ]
   },
   {
