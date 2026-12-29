@@ -1,11 +1,12 @@
 {
- "t": "2026-12-29T03:55:36.794862",
+ "t": "2026-12-29T12:11:52.411613",
  "seen": [
   {
    "club": "Al Nassr",
    "type": "sack",
-   "n": 1,
+   "n": 2,
    "hosts": [
+    "eremnews.com",
     "alarabiya.net"
    ]
   },
@@ -18,40 +19,7 @@
     "akhbaar24.com",
     "slaati.com"
    ]
-  },
-  {
-   "club": "Al Fateh",
-   "type": "sack",
-   "n": 1,
-   "hosts": [
-    "aawsat.com"
-   ]
-  },
-  {
-   "club": "Al Riyadh",
-   "type": "sack",
-   "n": 1,
-   "hosts": [
-    "arriyadiyah.com"
-   ]
-  },
-  {
-   "club": "Fulham",
-   "type": "sack",
-   "n": 1,
-   "hosts": [
-    "telegraph.co.uk"
-   ]
   }
  ],
- "eu": [
-  {
-   "club": "Fulham",
-   "type": "sack",
-   "n": 1,
-   "hosts": [
-    "telegraph.co.uk"
-   ]
-  }
- ]
+ "eu": []
 }
