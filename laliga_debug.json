@@ -1,6 +1,6 @@
 {
  "steps": [],
- "pageLen": 292605,
+ "pageLen": 292604,
  "season": "2026",
  "teams": 20,
  "sub": "laliga-easports-2026",
@@ -47,7 +47,7 @@
   "getafe-cf:J. Martínez",
   "getafe-cf:Danfakha"
  ],
- "playersN": 601,
+ "playersN": 600,
  "silhouettes": [
   "villarreal-cf:Cheikh",
   "villarreal-cf:Nizar",
@@ -187,11 +187,11 @@
   "rc-deportivo:Leo Román=40.28",
   "malaga-cf:Otu Jr=40.39",
   "athletic-club:Djalo=40.39",
-  "real-madrid:Thiago=40.65",
   "levante-ud:Nacho Perez=40.74",
   "rayo-vallecano:Kumbulla=40.80",
   "malaga-cf:Martínez=40.92",
-  "real-madrid:Arda Güler=40.97"
+  "real-madrid:Arda Güler=40.97",
+  "levante-ud:A. Primo=40.99"
  ],
  "visualDropped": [
   "real-madrid:Sergio=0.00",
