@@ -1,5 +1,5 @@
 {
- "t": "2026-12-30T08:30:27.243162",
+ "t": "2026-12-30T16:53:17.748319",
  "seen": [
   {
    "club": "Al Nassr",
@@ -7,14 +7,6 @@
    "n": 1,
    "hosts": [
     "eremnews.com"
-   ]
-  },
-  {
-   "club": "Al Ahli",
-   "type": "hire",
-   "n": 1,
-   "hosts": [
-    "aawsat.com"
    ]
   }
  ],
