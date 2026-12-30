@@ -61,7 +61,7 @@
    }
   }
  ],
- "playersN": 472,
+ "playersN": 471,
  "noImg": [
   "RC Strasbourg Alsace:Genesis Antwi",
   "RC Strasbourg Alsace:Pape Demba Diop",
@@ -92,7 +92,7 @@
   "Angers SCO:Jules Bouffandeau",
   "Angers SCO:Mamadou Diallo",
   "Stade Brestois 29:Evan Mailly",
-  "Stade Brestois 29:Samba Hane Diop",
+  "Stade Brestois 29:Samba Diop",
   "Stade Brestois 29:Noah Edjouma",
   "Stade Brestois 29:Enzo Monchatre",
   "Havre Athletic Club:Arnaud Bodart",
@@ -247,7 +247,7 @@
    "slug": "lorient",
    "en": "FC Lorient Lorient",
    "ar": "",
-   "n": 28
+   "n": 27
   },
   {
    "slug": "monaco",
