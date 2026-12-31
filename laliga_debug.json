@@ -1,6 +1,6 @@
 {
  "steps": [],
- "pageLen": 292604,
+ "pageLen": 292605,
  "season": "2026",
  "teams": 20,
  "sub": "laliga-easports-2026",
@@ -35,7 +35,6 @@
   "elche-c-f:Rubén S.",
   "elche-c-f:Piera",
   "elche-c-f:Minguez",
-  "elche-c-f:Pepe Contreras",
   "fc-barcelona:Gabriel Jesus",
   "fc-barcelona:Bisiwu",
   "fc-barcelona:Ebrima Tunkara",
@@ -45,7 +44,8 @@
   "getafe-cf:Carvajal",
   "getafe-cf:M. Achraf",
   "getafe-cf:J. Martínez",
-  "getafe-cf:Danfakha"
+  "getafe-cf:Danfakha",
+  "getafe-cf:Mady M"
  ],
  "playersN": 600,
  "silhouettes": [
