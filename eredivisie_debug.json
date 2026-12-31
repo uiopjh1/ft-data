@@ -17,7 +17,7 @@
   "sc-heerenveen sc Heerenveen links=28",
   "sparta-rotterdam Sparta Rotterdam links=27",
   "telstar Telstar links=27",
-  "willem-ii Willem II links=34"
+  "willem-ii Willem II links=35"
  ],
  "clubSlugs": [
   "ado-den-haag",
@@ -49,22 +49,22 @@
   "ado-den-haag:alejandro-pozo-pozo",
   "ado-den-haag:juho-teemu-kristian-kilo",
   "ado-den-haag:alexander-veselov",
-  "ado-den-haag:yannick-ferreira-eduardo",
   "ado-den-haag:cameron-paul-jacques-peupion",
   "ado-den-haag:ichnygel-gerzjomir-minguel-thomas",
+  "ado-den-haag:yannick-ferreira-eduardo",
   "ajax:aymean-el-hani",
-  "ajax:marc-andre-ter-stegen",
+  "ajax:maarten-vincent-paes",
   "ajax:charlie-terence-setford",
   "ajax:joeri-jesse-heerkens",
-  "ajax:maarten-vincent-paes",
+  "ajax:marc-andre-ter-stegen",
   "ajax:lucas-oliveira-rosa",
   "ajax:owen-colin-wijndal",
-  "ajax:caio-henrique-oliveira-silva",
   "ajax:jan-thilo-kehrer",
+  "ajax:caio-henrique-oliveira-silva",
   "ajax:jofre-torrents-salvat",
+  "ajax:yves-bissouma",
   "ajax:alejandro-monserrate-pueyo",
   "ajax:mohamed-jabou-abdalla",
-  "ajax:yves-bissouma",
   "ajax:kasper-dolberg-rasmussen",
   "ajax:oliver-valaker-edvardsen",
   "ajax:marcos-leonardo-santos-almeida",
@@ -74,13 +74,13 @@
   "az:saviola-mourinho-simons-saffoe",
   "az:mateo-chavez-garcia",
   "az:wesley-theodorus-hoedt",
-  "az:julian-sijbrands",
   "az:mees-jacobus-wilhelmus-de-wit",
+  "az:julian-sijbrands",
   "az:valdemar-byskov-andreasen",
   "az:enoch-mayele-kiemba-mastoras",
   "az:julian-miles-oerip",
-  "az:yoel-van-den-ban",
-  "az:weslley-pinto-batista"
+  "az:weslley-pinto-batista",
+  "az:yoel-van-den-ban"
  ],
  "playersN": 329
 }
