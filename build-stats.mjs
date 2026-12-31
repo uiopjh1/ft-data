@@ -772,11 +772,25 @@ for (const id of ids) {
     const seen = new Set(o.all.map(keyOf));
     return o.all.concat(ph.all.filter((u) => !seen.has(keyOf(u)))).slice(0, 10);
   })() : null;
-  recent[id] = ph
-    ? (sameTitle
-      ? { checked: Date.now(), ts: Math.min(o.ts, ph.ts), url: mergedAll[0], all: mergedAll, source: o.source, credit: o.credit }
-      : { checked: Date.now(), ts: ph.ts, url: ph.url, all: mergedAll, source: ph.source, credit: ph.credit })
-    : o && o.url ? { ...o, checked: Date.now() } : { checked: Date.now() };
+  // سجل الألقاب السابقة: مقال جديد عن لقب/حدث آخر يحل محل الحالي، لكن نحفظ القديم في hist ليختار التطبيق منه ما يطابق تاريخ اللقب
+  const core = (e) => ({ ts: e.ts, url: e.url, all: e.all, source: e.source, credit: e.credit });
+  const histOf = (cur, prevE) => {
+    const out = [];
+    const add = (e) => { if (e && e.url && e.all && e.all.length && e.source && e.source !== cur && !out.some((x) => x.source === e.source)) out.push(core(e)); };
+    add(prevE);
+    ((prevE && prevE.hist) || []).forEach(add);
+    return out.slice(0, 4);
+  };
+  if (ph) {
+    const cur = sameTitle ? o.source : ph.source;
+    const hist = histOf(cur, sameTitle ? { hist: o.hist } : o);
+    recent[id] = sameTitle
+      ? { checked: Date.now(), ts: Math.min(o.ts, ph.ts), url: mergedAll[0], all: mergedAll, source: o.source, credit: o.credit, hist }
+      : { checked: Date.now(), ts: ph.ts, url: ph.url, all: mergedAll, source: ph.source, credit: ph.credit, hist };
+    if (!hist.length) delete recent[id].hist;
+  } else {
+    recent[id] = o && o.url ? { ...o, checked: Date.now() } : { checked: Date.now() };
+  }
 }
 // فحص مستقل: نعيد حساب جدول الدوري من مبارياتنا ونقارنه بجدول ESPN الرسمي (أي فرق يظهر في debug)
 try {
