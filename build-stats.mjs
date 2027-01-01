@@ -779,8 +779,8 @@ for (const id of ids) {
     const add = (e) => { if (e && e.url && e.all && e.all.length && e.source && e.source !== cur && !out.some((x) => x.source === e.source)) out.push(core(e)); };
     add(prevE);
     ((prevE && prevE.hist) || []).forEach(add);
-    // نحتفظ بالألقاب السابقة حسب العمر لا حسب العدد: تبقى 400 يوم (حتى 30 سجلًا)، فلا تُزاح بمقالات جديدة عن النادي
-    return out.filter((e) => e.ts && Date.now() - e.ts < 400 * 86400e3).slice(0, 30);
+    // لا انتهاء بالعمر: صور اللقب تبقى ما دام هو آخر لقب للنادي (التطبيق يختار بتاريخ اللقب). سقف 100 سجل فقط لحماية حجم الملف
+    return out.slice(0, 100);
   };
   if (ph) {
     const cur = sameTitle ? o.source : ph.source;
