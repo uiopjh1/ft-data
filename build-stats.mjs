@@ -779,7 +779,8 @@ for (const id of ids) {
     const add = (e) => { if (e && e.url && e.all && e.all.length && e.source && e.source !== cur && !out.some((x) => x.source === e.source)) out.push(core(e)); };
     add(prevE);
     ((prevE && prevE.hist) || []).forEach(add);
-    return out.slice(0, 4);
+    // نحتفظ بالألقاب السابقة حسب العمر لا حسب العدد: تبقى 90 يومًا (حتى 12 سجلًا)، فلا تُزاح بمقالات جديدة عن النادي
+    return out.filter((e) => e.ts && Date.now() - e.ts < 90 * 86400e3).slice(0, 12);
   };
   if (ph) {
     const cur = sameTitle ? o.source : ph.source;
