@@ -1,14 +1,23 @@
 {
- "t": "2027-01-01T09:30:27.079536",
+ "t": "2027-01-01T18:00:04.960350",
  "seen": [
   {
-   "club": "Al Nassr",
-   "type": "sack",
+   "club": "Barcelona",
+   "type": "hire",
    "n": 1,
    "hosts": [
-    "eremnews.com"
+    "marca.com"
    ]
   }
  ],
- "eu": []
+ "eu": [
+  {
+   "club": "Barcelona",
+   "type": "hire",
+   "n": 1,
+   "hosts": [
+    "marca.com"
+   ]
+  }
+ ]
 }
