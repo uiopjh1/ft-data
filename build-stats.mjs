@@ -762,36 +762,22 @@ for (const id of ids) {
   try {
     ph = await riyadiyahPhoto({ id, when: Date.now() - 1 * 24 * 3600e3 }, 4, fastIds[id] ? fastTags : []);
   } catch (e) {}
-  // لا نفقد صورة سبق التقاطها: المقال يخرج من نافذة الفحص (يومان) لكن اللقب يبقى معروضاً، والتطبيق يطابق تاريخ الصورة مع تاريخ اللقب
-  // ندمج مع الصور المقبولة سابقاً لنفس اللقب (فشل جلب صورة مؤقتاً أو خروج مقال من صفحات الوسم لا يُسقط صورة سبق قبولها)
-  // مقال جديد عن النادي بعد اللقب (مثل مؤتمر صحفي) لا يمسح صور اللقب: نبقي صور اللقب أولاً وتاريخه الأقدم، ونضيف الجديدة بعدها
-  const keyOf = (u) => (String(u).match(/_([0-9a-f]{6,})\.\w+$/) || [])[1] || u;
-  const sameTitle = !!(ph && o && o.url && o.all && o.all.length && o.ts && Math.abs(o.ts - ph.ts) < 3 * 24 * 3600e3);
-  const mergedAll = ph ? (() => {
-    if (!sameTitle) return ph.all.slice(0, 10);
-    const seen = new Set(o.all.map(keyOf));
-    return o.all.concat(ph.all.filter((u) => !seen.has(keyOf(u)))).slice(0, 10);
-  })() : null;
-  // سجل الألقاب السابقة: مقال جديد عن لقب/حدث آخر يحل محل الحالي، لكن نحفظ القديم في hist ليختار التطبيق منه ما يطابق تاريخ اللقب
-  const core = (e) => ({ ts: e.ts, url: e.url, all: e.all, source: e.source, credit: e.credit });
-  const histOf = (cur, prevE) => {
-    const out = [];
-    const add = (e) => { if (e && e.url && e.all && e.all.length && e.source && e.source !== cur && !out.some((x) => x.source === e.source)) out.push(core(e)); };
-    add(prevE);
-    ((prevE && prevE.hist) || []).forEach(add);
-    // لا انتهاء بالعمر: صور اللقب تبقى ما دام هو آخر لقب للنادي (التطبيق يختار بتاريخ اللقب). سقف 100 سجل فقط لحماية حجم الملف
-    return out.slice(0, 100);
-  };
-  if (ph) {
-    const cur = sameTitle ? o.source : ph.source;
-    const hist = histOf(cur, sameTitle ? { hist: o.hist } : o);
-    recent[id] = sameTitle
-      ? { checked: Date.now(), ts: Math.min(o.ts, ph.ts), url: mergedAll[0], all: mergedAll, source: o.source, credit: o.credit, hist }
-      : { checked: Date.now(), ts: ph.ts, url: ph.url, all: mergedAll, source: ph.source, credit: ph.credit, hist };
-    if (!hist.length) delete recent[id].hist;
+  // نظام الصور: معرض اللقب الذي يبلغ 8 صور فأكثر (وفيه الكأس) يُقفل ولا يتغير أبدًا بمقال جديد.
+  // المقالات العادية (أقل من 8 صور) لا تُحفظ في السجل. التطبيق يختار المعرض المقفل المطابق لتاريخ آخر لقب رسمي.
+  const LOCK_MIN = 8;
+  const core = (e) => ({ ts: e.ts, url: e.url, all: e.all, source: e.source, credit: e.credit, at: e.at || Date.now() });
+  const locked = ((o && o.hist) || []).filter((h) => h && h.url && h.all && h.all.length >= LOCK_MIN && h.source);
+  if (o && o.url && o.all && o.all.length >= LOCK_MIN && o.source && !locked.some((x) => x.source === o.source)) locked.push(core(o));
+  const already = !!(ph && locked.some((x) => x.source === ph.source));
+  let work;
+  if (ph && !already) {
+    // كل مقال يُحكم عليه وحده (بلا دمج بين مقالين): 8 صور فأكثر = معرض لقب يُقفل
+    work = { checked: Date.now(), ts: ph.ts, url: ph.url, all: ph.all.slice(0, 10), source: ph.source, credit: ph.credit };
+    if (work.all.length >= LOCK_MIN && !locked.some((x) => x.source === work.source)) locked.push(core({ ...work, at: ph.at }));
   } else {
-    recent[id] = o && o.url ? { ...o, checked: Date.now() } : { checked: Date.now() };
+    work = o && o.url ? { checked: Date.now(), ts: o.ts, url: o.url, all: o.all, source: o.source, credit: o.credit } : { checked: Date.now() };
   }
+  recent[id] = locked.length ? { ...work, hist: locked } : work;
 }
 // فحص مستقل: نعيد حساب جدول الدوري من مبارياتنا ونقارنه بجدول ESPN الرسمي (أي فرق يظهر في debug)
 try {
