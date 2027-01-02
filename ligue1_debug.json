@@ -61,12 +61,13 @@
    }
   }
  ],
- "playersN": 471,
+ "playersN": 469,
  "noImg": [
   "RC Strasbourg Alsace:Genesis Antwi",
   "RC Strasbourg Alsace:Pape Demba Diop",
   "LOSC Lille:Zadig Lanssade",
   "LOSC Lille:Thomas Sajous",
+  "LOSC Lille:Ignacio Miramon",
   "LOSC Lille:Yéli Traoré",
   "LOSC Lille:Dorinel Angel Yondjo Matah",
   "Toulouse FC:Théo Collin",
@@ -88,6 +89,8 @@
   "OGC Nice:Alidu Seidu",
   "Angers SCO:Ianis Sacko",
   "Angers SCO:Alix Hugon",
+  "Angers SCO:Faitout Maouassa",
+  "Angers SCO:Formose Mendy",
   "Angers SCO:Abdine Toholin",
   "Angers SCO:Jules Bouffandeau",
   "Angers SCO:Mamadou Diallo",
@@ -99,25 +102,21 @@
   "Havre Athletic Club:Alex Teixeira",
   "Havre Athletic Club:Mouhamed Lamine Ndiaye",
   "Havre Athletic Club:Bocar Wade",
-  "Havre Athletic Club:Thomas Rousseau",
-  "Havre Athletic Club:Hakim Dongopandji",
-  "Havre Athletic Club:Ebroni Gnoan",
-  "Havre Athletic Club:Félix Mambimbi"
+  "Havre Athletic Club:Thomas Rousseau"
  ],
- "noImgN": 43,
+ "noImgN": 47,
  "failed": [],
  "shared": [
   "Anis Soubeir",
-  "Iliès Belmokhtar",
   "Pape Cabral",
+  "Iliès Belmokhtar",
   "Aymen Assab",
-  "Melvin Gomes",
   "Loïc Tiamuna",
-  "Franjo Ivanovic",
+  "Melvin Gomes",
   "Moussa Diarra",
   "Leopold Joursky",
-  "Ibrahim Traore",
   "Idrissa Soukouna",
+  "Ibrahim Traore",
   "Jérémy Le Douaron",
   "Yanis Kharbouch",
   "Christ Batola",
@@ -128,11 +127,12 @@
   "Cluver Sambi Mbungu",
   "Tiago Goncalves",
   "Angel Daniel Garcia",
+  "Matt Turner",
   "Yvann Konan",
   "Matthias Da Silva",
   "Elias Legendre Quinonez",
-  "Melvin Jambry",
   "Boulaye Dia",
+  "Melvin Jambry",
   "Florian Truffert",
   "Ayanda Sishuba",
   "Ruben Lomet",
@@ -145,8 +145,8 @@
   "Arthur Bar",
   "Antoine Valero",
   "Ugo Lamare El Kadmiri",
-  "Mathis Clement",
   "Mohamed Lamine Baradji",
+  "Mathis Clement",
   "Rayan Ouro Bang Na",
   "Hilan Hamzaoui Slimani",
   "Ibrahim Gomis",
@@ -193,7 +193,7 @@
    "slug": "toulouse",
    "en": "Toulouse FC Toulouse",
    "ar": "",
-   "n": 28
+   "n": 27
   },
   {
    "slug": "auxerre",
@@ -229,7 +229,7 @@
    "slug": "brest",
    "en": "Stade Brestois 29 Brest",
    "ar": "",
-   "n": 23
+   "n": 22
   },
   {
    "slug": "le-havre",
